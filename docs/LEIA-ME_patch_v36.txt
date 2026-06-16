@@ -1,0 +1,43 @@
+Patch v36 — Motor de Explicação e Recomendação Decisória
+
+Objetivo:
+Transformar a matriz de decisão em apoio mais claro ao Plano Diretor, respondendo:
+- o que priorizar;
+- por que priorizar;
+- qual fator puxou o risco;
+- qual dimensão é crítica;
+- qual ação inicial discutir;
+- o que validar antes de decidir.
+
+Arquivos alterados:
+- r_modelagem/12_gerar_matriz_decisao_plano_diretor.R
+- modules/decisao_plano_diretor.py
+
+Arquivos novos:
+- docs/LEIA-ME_patch_v36.txt
+
+Novas colunas geradas nas matrizes:
+- fator_principal_risco
+- fator_secundario_risco
+- evidencia_1
+- evidencia_2
+- evidencia_3
+- causa_provavel
+- acao_mitigacao_sugerida
+- validar_antes_de_decidir
+- tipo_decisao_recomendada
+- mensagem_executiva
+- posicao_ranking
+- percentil_risco
+
+Critério de decisão:
+Score = 45% pressão futura + 40% vazio assistencial atual + 15% porte populacional projetado.
+Classificação relativa por ano/cenário:
+- Top 10%: Prioridade 1 — Crítica
+- 10% a 25%: Prioridade 2 — Alta
+- 25% a 50%: Prioridade 3 — Moderada
+- Demais: Prioridade 4 — Monitorar
+
+Após substituir, rode:
+Rscript r_modelagem/99_pipeline_completo.R
+streamlit run app.py

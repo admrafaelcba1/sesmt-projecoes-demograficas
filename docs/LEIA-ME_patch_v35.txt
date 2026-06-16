@@ -1,0 +1,14 @@
+Patch v35 — Matriz de Decisão e Priorização do Plano Diretor
+
+Arquivos novos:
+- r_modelagem/12_gerar_matriz_decisao_plano_diretor.R
+- modules/decisao_plano_diretor.py
+- docs/LEIA-ME_patch_v35.txt
+
+Arquivos alterados:
+- app.py
+- r_modelagem/99_pipeline_completo.R
+- README.md
+
+Objetivo:
+Transformar rankings e indicadores em uma matriz útil para decisão: o que priorizar, por que, qual a causa provável, qual ação de mitigação e qual validação técnica é necessária.

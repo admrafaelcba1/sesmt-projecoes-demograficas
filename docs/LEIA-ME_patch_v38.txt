@@ -1,0 +1,23 @@
+Patch v38 — Correção da leitura executiva por território
+
+Objetivo:
+Corrigir a tela Decisão e Priorização, onde a leitura executiva repetia o nome de Acorizal em itens de outros municípios.
+
+Causa técnica:
+A função R que gerava a coluna mensagem_executiva usava ifelse() com argumento de nível escalar. Com isso, ao gerar texto para a matriz municipal, a função retornava o primeiro município do data frame para várias linhas, mesmo quando o ranking e os indicadores estavam corretos.
+
+Arquivos alterados:
+- r_modelagem/12_gerar_matriz_decisao_plano_diretor.R
+- modules/decisao_plano_diretor.py
+
+O que foi corrigido:
+- mensagem_executiva agora é vetorizada no R;
+- o Streamlit passa a montar a leitura executiva com o município/região da própria linha selecionada;
+- evita repetir Acorizal ou qualquer primeiro registro do CSV;
+- não altera o cálculo do score, prioridade, ranking, cenários ou bases processadas.
+
+Após aplicar:
+1. Rodar o pipeline R.
+2. Rodar o Streamlit.
+3. Abrir Decisão e Priorização.
+4. Conferir Poxoréu, Santo Antônio de Leverger, Sinop e Baixada Cuiabana.

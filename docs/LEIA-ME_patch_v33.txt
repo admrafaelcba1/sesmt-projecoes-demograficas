@@ -1,0 +1,21 @@
+Patch v33 — Importação e cruzamento das bases do Estudo de Vazios Assistenciais
+
+Substituir/adicionar na raiz do projeto.
+
+Arquivos novos:
+- r_modelagem/09_tratar_estudo_vazios.R
+- r_modelagem/10_calcular_indice_vazios_atuais.R
+- r_modelagem/11_cruzar_demografia_vazios.R
+- modules/vazios_assistenciais.py
+- data/raw/estudo_vazios/LEIA-ME_estudo_vazios.txt
+- data/raw/estudo_vazios/*.xlsx
+
+Arquivos alterados:
+- app.py
+- r_modelagem/99_pipeline_completo.R
+- modules/metodologia.py
+- README.md
+
+Comandos:
+Rscript r_modelagem/99_pipeline_completo.R
+streamlit run app.py

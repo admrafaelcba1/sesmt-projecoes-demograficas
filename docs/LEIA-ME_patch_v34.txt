@@ -1,0 +1,23 @@
+Patch v34 — Correção da leitura territorial das bases do Estudo de Vazios Assistenciais
+
+Arquivos alterados:
+- r_modelagem/09_tratar_estudo_vazios.R
+- r_modelagem/10_calcular_indice_vazios_atuais.R
+
+Objetivo:
+Corrigir a interpretação indevida de linhas internas das planilhas como regiões de saúde.
+Na v33, alguns códigos, capítulos CID, procedimentos ou textos internos podiam aparecer como região.
+A v34 valida municípios e regiões exclusivamente contra a regionalização oficial do sistema.
+
+Resultado esperado:
+- regioes_com_algum_dado <= 16
+- regioes_no_indice <= 16
+- codigo_5100025_presente = FALSE
+- boa_esperanca_5101837_presente = TRUE
+- 142 municípios preservados na base demográfica/prospectiva
+
+Após substituir, rode:
+Rscript r_modelagem/99_pipeline_completo.R
+
+Ou:
+& "C:\Users\rafaeloliveira\AppData\Local\Programs\R\R-4.5.1\bin\x64\Rscript.exe" "r_modelagem\99_pipeline_completo.R"

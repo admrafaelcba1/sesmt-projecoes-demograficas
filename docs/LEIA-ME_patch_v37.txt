@@ -1,0 +1,19 @@
+Patch v37 — Correção da dimensão crítica e leitura decisória
+
+Objetivo:
+Corrigir a situação em que a matriz v36 exibia "dimensão crítica = Não definida" mesmo quando a base de vazios já trazia uma predominância metodológica.
+
+Arquivos alterados:
+- r_modelagem/12_gerar_matriz_decisao_plano_diretor.R
+- modules/decisao_plano_diretor.py
+
+Correções:
+- Usa fallback da dimensão crítica original quando as três dimensões normalizadas não estão completas.
+- Preserva a leitura "Epidemiológica", "Estrutural" ou "Operacional" quando já vier da base de vazios.
+- Adiciona a coluna dimensoes_disponiveis para explicar quais dimensões foram usadas na decisão.
+- A validação passa a contar linhas que ainda ficaram como dimensão não definida.
+- A tela de decisão mostra as dimensões disponíveis no raio-x do território.
+
+Após substituir, rode:
+Rscript r_modelagem/99_pipeline_completo.R
+streamlit run app.py
