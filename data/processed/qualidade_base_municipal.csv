@@ -1,0 +1,7 @@
+indicador,valor,status,observacao
+municípios_unicos,142,OK,Contagem esperada para MT na configuração atual do sistema: 142 municípios.
+municípios_sem_regionalizacao,0,OK,"Enquanto houver municípios sem região, os painéis regionais devem ser interpretados com cautela."
+nomes_municipais_suspeitos,0,OK,Nomes suspeitos podem indicar leitura imperfeita do XLS/CSV bruto.
+nomes_corrigidos_automaticamente,0,OK,"Correções automáticas aplicadas por código IBGE, quando possível."
+municípios_com_dado_simulado,0,OK,A base municipal deve ficar sem simulação após carregar estimativas oficiais IBGE.
+regionalizacao_csv_encontrada,1,OK,Arquivo esperado: data/raw/regionalizacao/regionalizacao_mt.csv. O sistema gerou um template para preenchimento.

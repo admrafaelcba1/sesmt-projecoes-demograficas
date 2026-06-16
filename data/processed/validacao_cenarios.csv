@@ -1,0 +1,18 @@
+indicador,valor
+anos_reais_disponiveis,"2019, 2020, 2021, 2022, 2024, 2025"
+quantidade_anos_reais,6
+municipios_unicos_na_serie,142
+municipios_com_serie_suficiente,141
+municipios_sem_serie_suficiente,1
+municipios_novos_serie_insuficiente,1
+boa_esperanca_status_serie,serie_insuficiente_municipio_novo
+boa_esperanca_metodo_projecao,media_regional
+cenarios_diferenciados,TRUE
+maior_diferenca_municipal_2041,213239
+maior_diferenca_pct_municipal_2041,49.59
+total_mt_2041_conservador,4684079
+total_mt_2041_provavel,4684079
+total_mt_2041_acelerado,4684079
+trava_municipio_novo_aplicada,TRUE
+boa_esperanca_queda_pos_trava,FALSE
+observacao,Cenários calculados com tendência histórica municipal e calibrados ao total estadual IBGE. A soma estadual é igual nos cenários; a distribuição municipal é que se diferencia.

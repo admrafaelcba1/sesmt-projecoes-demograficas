@@ -1,0 +1,14 @@
+indicador,valor
+arquivos_xlsx_encontrados,5
+arquivos_esperados_encontrados,5
+abas_processadas,24
+linhas_longas_processadas,36006
+indicadores_distintos,231
+municipios_com_algum_dado,140
+regioes_com_algum_dado,16
+regioes_validas_referencia,16
+dimensoes_carregadas,"epidemiologica, estrutural, operacional"
+codigo_5100025_presente,FALSE
+boa_esperanca_5101837_presente,TRUE
+status,OK
+observacao,"Bases do estudo tratadas como camada de vazios atuais. Patch v34 valida municípios e regiões contra a regionalização oficial, evitando que capítulos CID, códigos de procedimento ou textos internos sejam interpretados como regiões de saúde. Conferir indicadores antes de uso decisório."

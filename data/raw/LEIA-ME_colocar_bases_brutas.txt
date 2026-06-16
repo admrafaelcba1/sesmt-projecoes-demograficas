@@ -1,0 +1,37 @@
+Coloque aqui as bases brutas para o pipeline em R.
+
+1) Projeção oficial UF/MT — IBGE Revisão 2024
+   Caminho esperado:
+   data/raw/ibge_projecao_uf/projecoes_2024_tab1_idade_simples.xlsx
+
+2) Estimativas populacionais municipais do IBGE
+   Caminho esperado:
+   data/raw/ibge_estimativas_municipais/
+
+   Podem ser inseridos arquivos .xlsx, .xls ou .csv.
+   Preferencialmente, use um arquivo por ano e mantenha o ano no nome do arquivo, por exemplo:
+   estimativa_municipal_2019.xlsx
+   estimativa_municipal_2020.xlsx
+   estimativa_municipal_2021.xlsx
+   estimativa_municipal_2023.xlsx
+   estimativa_municipal_2024.xlsx
+   estimativa_municipal_2025.xlsx
+
+   O script tenta identificar automaticamente colunas como COD.UF, COD.MUNIC, município e população estimada.
+   O ano pode estar em uma coluna chamada ano/referência ou no nome do arquivo.
+
+3) Regionalização oficial da SES/MT
+   Caminho esperado:
+   data/raw/regionalizacao/regionalizacao_mt.csv
+   Colunas recomendadas: codigo_ibge, municipio, regiao_saude, macrorregiao, polo_regional, fator_economico.
+
+4) Censo 2010 e 2022
+   data/raw/censo_2010_2022/
+
+5) Base hospitalar, CNES, HPP, leitos e UTI
+   data/raw/hospitalar/
+
+6) Produção hospitalar, ambulatorial ou regulação
+   data/raw/atendimentos/
+
+Enquanto as bases oficiais não forem inseridas, o pipeline gera dados simulados para demonstração.

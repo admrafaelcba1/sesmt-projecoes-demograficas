@@ -1,0 +1,12 @@
+indicador,valor
+matriz_regional_linhas,768
+matriz_municipal_linhas,6816
+regioes_na_matriz,16
+municipios_na_matriz,142
+alertas_decisao_gerados,160
+criterio_ranking,45% pressão futura + 40% vazio atual + 15% porte populacional; prioridade relativa por ano/cenário.
+colunas_explicativas,fator_principal_risco; fator_secundario_risco; evidencia_1; evidencia_2; evidencia_3; causa_provavel; acao_mitigacao_sugerida; validar_antes_de_decidir; tipo_decisao_recomendada; mensagem_executiva
+linhas_com_dimensao_nao_definida,0
+classificacao_relativa,Top 10% crítica; 10-25% alta; 25-50% moderada; demais monitorar.
+status,OK
+observacao,"A matriz de decisão v38 prioriza utilidade: mostra o ranking, explica por que entrou, identifica o fator que puxou o risco, sugere ação inicial e aponta validação técnica antes de decisão formal. Corrige fallback da dimensão crítica quando o cruzamento não traz as três dimensões numéricas completas."

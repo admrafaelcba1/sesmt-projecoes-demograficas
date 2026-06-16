@@ -1,0 +1,17 @@
+regiao_saude,macrorregiao,municipios,pop_2010,pop_2022,crescimento_abs_2010_2022,crescimento_pct_2010_2022,taxa_media_anual_2010_2022,dado_simulado,classificacao_intercensitaria
+Teles Pires,Norte,15,334222,538910,204688,61.24312582654643,4.061504542938121,TRUE,Crescimento regional muito acelerado
+Médio Araguaia,Leste,8,81649,118277,36628,44.86031672157651,3.136515023237041,FALSE,Crescimento regional acelerado
+Sul Matogrossense,Sul,19,452585,569886,117301,25.918004352773515,1.939066598624395,FALSE,Crescimento regional moderado
+Médio Norte Matogrossense,Centro Norte,10,206834,253894,47060,22.752545519595422,1.7230114915580463,FALSE,Crescimento regional moderado
+Garças Araguaia,Leste,10,118219,141350,23131,19.566228778791906,1.5003120931852854,FALSE,Crescimento regional moderado
+Norte Araguaia Karajá,Leste,5,21464,25660,4196,19.549012299664547,1.4990940838865319,FALSE,Crescimento regional moderado
+Baixada Cuiabana,Centro Norte,11,911605,1056139,144534,15.854893292599325,1.2339536713986243,FALSE,Crescimento regional moderado
+Araguaia Xingu,Leste,7,76579,87796,11217,14.647618798887429,1.1456213305339524,FALSE,Crescimento regional moderado
+Sudoeste Matogrossense,Oeste,10,108961,124245,15284,14.027037196795188,1.0998830797656733,FALSE,Crescimento regional moderado
+Alto Tapajós,Norte,6,99161,111154,11993,12.09447262532648,0.9559724635509248,FALSE,Crescimento regional moderado
+Noroeste Matogrossense,Centro Noroeste,7,134057,141995,7938,5.921361808782821,0.4805406030494952,FALSE,Crescimento regional baixo
+Vale do Peixoto,Norte,5,95821,100965,5144,5.3683430563237655,0.43671796637076987,FALSE,Crescimento regional baixo
+Vale do Arinos,Norte,4,51923,53666,1743,3.3568938620649913,0.2755272300739575,FALSE,Crescimento regional baixo
+Norte Matogrossense,Norte,6,67877,68322,445,0.6555976251160223,0.05446965688717942,FALSE,Crescimento regional baixo
+Oeste Matogrossense,Oeste,12,185991,184452,-1539,-0.8274593931964502,-0.06921785350817444,FALSE,Redução populacional regional
+Centro Norte,Centro Noroeste,7,93088,87608,-5480,-5.886902715709863,-0.5043319902326981,FALSE,Redução populacional regional

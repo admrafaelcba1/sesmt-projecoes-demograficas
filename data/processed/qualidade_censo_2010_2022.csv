@@ -1,0 +1,12 @@
+indicador,valor
+origem_censo_2010_2022,API_SIDRA_4709
+api_sidra_4709_utilizada,TRUE
+arquivos_censo_encontrados,0
+municipios_censo_2010_2022,142
+municipios_com_2010,142
+municipios_com_2022,142
+municipios_com_ambos_os_anos,142
+municipios_com_dado_oficial_api_ou_arquivo,141
+municipios_com_complemento_analitico,1
+dado_censo_totalmente_simulado,FALSE
+fonte_principal,"IBGE/SIDRA API - Censo Demográfico 2022, Tabela 4709; 2010 compatibilizado pela variação absoluta"

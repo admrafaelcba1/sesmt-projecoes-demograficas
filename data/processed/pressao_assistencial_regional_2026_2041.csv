@@ -1,0 +1,769 @@
+regiao_saude,macrorregiao,cenario,ano,populacao_projetada,pop_60mais,pop_80mais,demanda_equipes_aps,deficit_equipes_aps,necessidade_novas_ubs,leitos_2026,uti_2026,demanda_leitos,deficit_leitos,demanda_uti,deficit_uti,demanda_exames_ano,demanda_consultas_especializadas_ano,pressao_aps,pressao_hospitalar,pressao_especializada,indice_pressao_assistencial,pontuacao_prioridade,municipios_prioridade_1,municipios_prioridade_2,municipios,base_municipal_completa,base_municipal_simulada,ranking_prioridade_regional,prioridade_estrategica,prioridade_numero,classificacao_pressao
+Alto Tapajós,Norte,acelerado,2026,116597,15205,1839,42,15,8,132,0,218,86,16,16,234715,73558,15.2,19.9,54.2,34.4,22.5,1,0,6,TRUE,FALSE,4,Prioridade 2 — Alta,2,Alto
+Alto Tapajós,Norte,acelerado,2027,116921,15710,1921,42,15,8,132,0,220,88,16,16,235944,74156,15,19.9,54.2,34.6,20,1,0,6,TRUE,FALSE,8,Prioridade 2 — Alta,2,Alto
+Alto Tapajós,Norte,acelerado,2028,117131,16204,2007,42,15,8,132,0,220,88,16,16,236951,74686,14.8,19.9,54.2,34.8,19.7,1,0,6,TRUE,FALSE,8,Prioridade 2 — Alta,2,Alto
+Alto Tapajós,Norte,acelerado,2029,117227,16682,2100,42,15,8,132,0,221,89,16,16,237726,75141,14.6,19.9,54.3,35,19.6,0,1,6,TRUE,FALSE,8,Prioridade 3 — Moderada,3,Moderado
+Alto Tapajós,Norte,acelerado,2030,117208,17146,2198,43,16,8,132,0,221,89,17,17,238270,75525,14.5,20.1,54.3,35.3,19.7,0,1,6,TRUE,FALSE,8,Prioridade 3 — Moderada,3,Moderado
+Alto Tapajós,Norte,acelerado,2031,117058,17591,2303,42,15,8,132,0,221,89,17,17,238549,75825,14.2,20.1,54.3,35.6,19.4,0,1,6,TRUE,FALSE,8,Prioridade 3 — Moderada,3,Moderado
+Alto Tapajós,Norte,acelerado,2032,116772,18018,2414,41,14,8,132,0,221,89,17,17,238553,76040,14,20.1,54.3,35.8,19.1,0,1,6,TRUE,FALSE,8,Prioridade 3 — Moderada,3,Moderado
+Alto Tapajós,Norte,acelerado,2033,116342,18424,2525,42,15,9,132,0,221,89,16,16,238266,76161,13.8,20,54.2,36,18.8,0,1,6,TRUE,FALSE,10,Prioridade 3 — Moderada,3,Moderado
+Alto Tapajós,Norte,acelerado,2034,115778,18804,2641,42,15,9,132,0,220,88,16,16,237697,76191,13.6,20,54.2,36.4,18.6,0,1,6,TRUE,FALSE,11,Prioridade 3 — Moderada,3,Moderado
+Alto Tapajós,Norte,acelerado,2035,115071,19169,2760,41,14,8,132,0,219,87,16,16,236845,76134,13.2,20,54.2,36.6,18.4,0,1,6,TRUE,FALSE,11,Prioridade 3 — Moderada,3,Moderado
+Alto Tapajós,Norte,acelerado,2036,114231,19523,2882,40,13,7,132,0,219,87,16,16,235734,75997,13,20,54.2,36.9,18.2,0,1,6,TRUE,FALSE,11,Prioridade 3 — Moderada,3,Moderado
+Alto Tapajós,Norte,acelerado,2037,113253,19873,3005,41,14,7,132,0,217,85,16,16,234363,75787,12.8,20,54.2,37.3,18.2,0,1,6,TRUE,FALSE,11,Prioridade 3 — Moderada,3,Moderado
+Alto Tapajós,Norte,acelerado,2038,112140,20214,3128,41,14,7,132,0,216,84,16,16,232729,75497,12.6,20,54.3,37.6,18.1,0,1,6,TRUE,FALSE,11,Prioridade 3 — Moderada,3,Moderado
+Alto Tapajós,Norte,acelerado,2039,110899,20544,3250,40,13,6,132,0,213,81,17,17,230846,75133,12.2,20.1,54.2,38,18.2,0,1,6,TRUE,FALSE,11,Prioridade 3 — Moderada,3,Moderado
+Alto Tapajós,Norte,acelerado,2040,109537,20850,3373,40,13,6,132,0,213,81,16,16,228708,74685,12,20,54.2,38.4,18.1,0,1,6,TRUE,FALSE,11,Prioridade 3 — Moderada,3,Moderado
+Alto Tapajós,Norte,acelerado,2041,108053,21121,3492,40,13,6,132,0,210,78,16,16,226303,74143,11.7,20,54.2,38.7,18.1,0,1,6,TRUE,FALSE,11,Prioridade 3 — Moderada,3,Moderado
+Alto Tapajós,Norte,conservador,2026,116597,15205,1839,42,15,8,132,0,218,86,16,16,234715,73558,15.2,19.9,54.2,34.4,22.5,1,0,6,TRUE,FALSE,4,Prioridade 2 — Alta,2,Alto
+Alto Tapajós,Norte,conservador,2027,117566,15797,1933,42,15,8,132,0,220,88,16,16,237246,74564,15.1,19.9,54.2,34.7,20.6,1,0,6,TRUE,FALSE,8,Prioridade 2 — Alta,2,Alto
+Alto Tapajós,Norte,conservador,2028,118487,16391,2032,42,15,8,132,0,222,90,16,16,239693,75549,15.1,19.9,54.2,35.1,20.6,1,0,6,TRUE,FALSE,8,Prioridade 2 — Alta,2,Alto
+Alto Tapajós,Norte,conservador,2029,119360,16986,2139,43,16,8,132,0,223,91,16,16,242051,76508,15.2,20,54.3,35.5,20.5,1,0,6,TRUE,FALSE,8,Prioridade 2 — Alta,2,Alto
+Alto Tapajós,Norte,conservador,2030,120188,17582,2255,43,16,8,132,0,226,94,16,16,244329,77446,15.1,20,54.3,35.9,20.6,1,0,6,TRUE,FALSE,8,Prioridade 2 — Alta,2,Alto
+Alto Tapajós,Norte,conservador,2031,120959,18177,2380,44,17,8,132,0,229,97,17,17,246498,78353,15.1,20.2,54.3,36.3,20.7,1,0,6,TRUE,FALSE,8,Prioridade 2 — Alta,2,Alto
+Alto Tapajós,Norte,conservador,2032,121661,18774,2514,44,17,8,132,0,231,99,17,17,248543,79225,15.1,20.2,54.3,36.8,20.6,1,0,6,TRUE,FALSE,8,Prioridade 2 — Alta,2,Alto
+Alto Tapajós,Norte,conservador,2033,122299,19366,2655,44,17,8,132,0,231,99,17,17,250463,80060,15,20.2,54.3,37.2,20.8,1,0,6,TRUE,FALSE,8,Prioridade 2 — Alta,2,Alto
+Alto Tapajós,Norte,conservador,2034,122869,19956,2803,45,18,9,132,0,233,101,17,17,252257,80858,15.1,20.2,54.3,37.7,20.8,1,0,6,TRUE,FALSE,8,Prioridade 2 — Alta,2,Alto
+Alto Tapajós,Norte,conservador,2035,123373,20552,2960,45,18,9,132,0,235,103,17,17,253932,81625,15,20.3,54.3,38.1,20.8,0,1,6,TRUE,FALSE,8,Prioridade 3 — Moderada,3,Moderado
+Alto Tapajós,Norte,conservador,2036,123812,21162,3123,45,18,9,132,0,237,105,17,17,255507,82373,14.9,20.3,54.3,38.6,20.9,0,1,6,TRUE,FALSE,8,Prioridade 3 — Moderada,3,Moderado
+Alto Tapajós,Norte,conservador,2037,124182,21791,3295,45,18,9,132,0,236,104,17,17,256979,83101,14.8,20.3,54.3,39.1,21,0,1,6,TRUE,FALSE,7,Prioridade 3 — Moderada,3,Moderado
+Alto Tapajós,Norte,conservador,2038,124487,22441,3473,46,19,9,132,0,239,107,17,17,258355,83810,14.8,20.4,54.4,39.6,21,0,1,6,TRUE,FALSE,7,Prioridade 3 — Moderada,3,Moderado
+Alto Tapajós,Norte,conservador,2039,124725,23105,3656,46,19,9,132,0,241,109,18,18,259626,84499,14.7,20.6,54.4,40.2,21.1,0,1,6,TRUE,FALSE,7,Prioridade 3 — Moderada,3,Moderado
+Alto Tapajós,Norte,conservador,2040,124897,23774,3846,46,19,9,132,0,243,111,18,18,260779,85156,14.7,20.6,54.4,40.7,21.2,0,1,6,TRUE,FALSE,7,Prioridade 3 — Moderada,3,Moderado
+Alto Tapajós,Norte,conservador,2041,125008,24435,4040,45,18,9,132,0,243,111,18,18,261812,85776,14.6,20.6,54.4,41.3,21.3,0,1,6,TRUE,FALSE,7,Prioridade 3 — Moderada,3,Moderado
+Alto Tapajós,Norte,provavel,2026,116597,15205,1839,42,15,8,132,0,218,86,16,16,234715,73558,15.2,19.9,54.2,34.4,22.5,1,0,6,TRUE,FALSE,4,Prioridade 2 — Alta,2,Alto
+Alto Tapajós,Norte,provavel,2027,117119,15737,1925,42,15,8,132,0,219,87,16,16,236344,74281,15,19.9,54.2,34.6,20.5,1,0,6,TRUE,FALSE,8,Prioridade 2 — Alta,2,Alto
+Alto Tapajós,Norte,provavel,2028,117564,16263,2016,43,16,8,132,0,221,89,16,16,237825,74960,15,19.9,54.2,34.9,20.3,1,0,6,TRUE,FALSE,8,Prioridade 2 — Alta,2,Alto
+Alto Tapajós,Norte,provavel,2029,117932,16783,2111,43,16,8,132,0,223,91,16,16,239156,75594,14.8,20,54.3,35.2,20.1,1,0,6,TRUE,FALSE,8,Prioridade 2 — Alta,2,Alto
+Alto Tapajós,Norte,provavel,2030,118226,17295,2218,43,16,8,132,0,223,91,16,16,240340,76181,14.7,20,54.3,35.5,20,0,1,6,TRUE,FALSE,8,Prioridade 3 — Moderada,3,Moderado
+Alto Tapajós,Norte,provavel,2031,118434,17799,2331,44,17,8,132,0,224,92,17,17,241355,76718,14.6,20.1,54.3,35.9,20.3,1,0,6,TRUE,FALSE,7,Prioridade 2 — Alta,2,Alto
+Alto Tapajós,Norte,provavel,2032,118543,18292,2450,44,17,8,132,0,224,92,17,17,242172,77192,14.5,20.1,54.3,36.1,20.1,0,1,6,TRUE,FALSE,7,Prioridade 3 — Moderada,3,Moderado
+Alto Tapajós,Norte,provavel,2033,118555,18772,2574,43,16,8,132,0,225,93,17,17,242794,77608,14.2,20.2,54.3,36.5,20,0,1,6,TRUE,FALSE,7,Prioridade 3 — Moderada,3,Moderado
+Alto Tapajós,Norte,provavel,2034,118473,19242,2703,44,17,9,132,0,225,93,17,17,243230,77964,14.1,20.2,54.3,36.8,19.8,0,1,6,TRUE,FALSE,7,Prioridade 3 — Moderada,3,Moderado
+Alto Tapajós,Norte,provavel,2035,118297,19705,2839,41,14,8,132,0,226,94,17,17,243483,78268,13.9,20.2,54.3,37.2,19.6,0,1,6,TRUE,FALSE,9,Prioridade 3 — Moderada,3,Moderado
+Alto Tapajós,Norte,provavel,2036,118026,20172,2977,41,14,8,132,0,225,93,17,17,243565,78522,13.7,20.2,54.3,37.5,19.5,0,1,6,TRUE,FALSE,9,Prioridade 3 — Moderada,3,Moderado
+Alto Tapajós,Norte,provavel,2037,117659,20645,3122,42,15,8,132,0,227,95,17,17,243479,78733,13.6,20.2,54.3,38,19.5,0,1,6,TRUE,FALSE,9,Prioridade 3 — Moderada,3,Moderado
+Alto Tapajós,Norte,provavel,2038,117199,21127,3268,41,14,7,132,0,226,94,16,16,243230,78904,13.3,20.1,54.3,38.4,19.3,0,1,6,TRUE,FALSE,11,Prioridade 3 — Moderada,3,Moderado
+Alto Tapajós,Norte,provavel,2039,116648,21609,3419,41,14,7,132,0,224,92,17,17,242812,79027,13.2,20.3,54.3,38.8,19.4,0,1,6,TRUE,FALSE,11,Prioridade 3 — Moderada,3,Moderado
+Alto Tapajós,Norte,provavel,2040,116006,22082,3571,41,14,7,132,0,224,92,17,17,242217,79095,13,20.3,54.3,39.3,19.4,0,1,6,TRUE,FALSE,10,Prioridade 3 — Moderada,3,Moderado
+Alto Tapajós,Norte,provavel,2041,115279,22534,3725,41,14,7,132,0,224,92,17,17,241435,79103,12.8,20.3,54.3,39.7,19.4,0,1,6,TRUE,FALSE,10,Prioridade 3 — Moderada,3,Moderado
+Araguaia Xingu,Leste,acelerado,2026,92319,11315,1368,35,12,7,69,0,174,105,14,14,184937,57627,13.5,18.8,53.5,33.9,21.2,1,1,7,TRUE,FALSE,11,Prioridade 2 — Alta,2,Alto
+Araguaia Xingu,Leste,acelerado,2027,92425,11650,1426,35,12,7,69,0,172,103,14,14,185551,57967,13.4,18.8,53.5,34.1,19.2,1,0,7,TRUE,FALSE,12,Prioridade 2 — Alta,2,Alto
+Araguaia Xingu,Leste,acelerado,2028,92467,11975,1484,35,12,7,69,0,174,105,14,14,186036,58264,13.3,18.8,53.5,34.4,19,1,0,7,TRUE,FALSE,12,Prioridade 2 — Alta,2,Alto
+Araguaia Xingu,Leste,acelerado,2029,92443,12291,1547,34,11,7,69,0,173,104,13,13,186388,58521,13.2,18.7,53.5,34.6,18.7,1,0,7,TRUE,FALSE,12,Prioridade 2 — Alta,2,Alto
+Araguaia Xingu,Leste,acelerado,2030,92354,12597,1616,34,11,7,69,0,174,105,14,14,186604,58736,13.1,18.8,53.5,34.9,18.8,1,0,7,TRUE,FALSE,12,Prioridade 2 — Alta,2,Alto
+Araguaia Xingu,Leste,acelerado,2031,92191,12892,1689,35,12,8,69,0,174,105,14,14,186671,58901,13,18.8,53.5,35.2,18.6,1,0,7,TRUE,FALSE,12,Prioridade 2 — Alta,2,Alto
+Araguaia Xingu,Leste,acelerado,2032,91944,13174,1764,35,12,8,69,0,174,105,14,14,186567,59012,12.8,18.8,53.5,35.5,18.5,0,1,7,TRUE,FALSE,13,Prioridade 4 — Monitoramento,4,Baixo
+Araguaia Xingu,Leste,acelerado,2033,91614,13443,1843,33,10,6,69,0,174,106,14,14,186293,59070,12.6,18.8,53.5,35.8,18.3,0,1,7,TRUE,FALSE,13,Prioridade 4 — Monitoramento,4,Baixo
+Araguaia Xingu,Leste,acelerado,2034,91202,13700,1925,34,11,6,69,0,173,105,14,14,185852,59074,12.5,18.8,53.5,36.2,18.1,0,1,7,TRUE,FALSE,13,Prioridade 4 — Monitoramento,4,Baixo
+Araguaia Xingu,Leste,acelerado,2035,90704,13947,2007,34,11,6,69,0,173,106,14,14,185240,59024,12.4,18.8,53.5,36.5,18,0,1,7,TRUE,FALSE,12,Prioridade 3 — Moderada,3,Moderado
+Araguaia Xingu,Leste,acelerado,2036,90128,14190,2095,33,10,5,69,0,172,105,14,14,184478,58931,12.2,18.8,53.5,36.8,17.9,0,1,7,TRUE,FALSE,12,Prioridade 3 — Moderada,3,Moderado
+Araguaia Xingu,Leste,acelerado,2037,89467,14433,2181,32,10,4,69,0,172,106,15,15,183557,58794,12,19,53.5,37.2,18,0,1,7,TRUE,FALSE,12,Prioridade 3 — Moderada,3,Moderado
+Araguaia Xingu,Leste,acelerado,2038,88723,14674,2270,31,9,3,69,0,171,106,15,15,182482,58614,11.8,19,53.5,37.6,17.9,0,1,7,TRUE,FALSE,12,Prioridade 3 — Moderada,3,Moderado
+Araguaia Xingu,Leste,acelerado,2039,87899,14910,2361,31,9,3,69,0,170,105,15,15,181254,58384,11.6,19,53.5,37.9,17.9,0,1,7,TRUE,FALSE,12,Prioridade 3 — Moderada,3,Moderado
+Araguaia Xingu,Leste,acelerado,2040,86998,15134,2448,31,9,3,69,0,168,104,14,14,179867,58104,11.4,18.9,53.5,38.3,17.9,0,1,7,TRUE,FALSE,12,Prioridade 3 — Moderada,3,Moderado
+Araguaia Xingu,Leste,acelerado,2041,86022,15339,2536,31,9,3,69,0,167,103,14,14,178317,57773,11.3,18.9,53.5,38.7,17.9,0,1,7,TRUE,FALSE,12,Prioridade 3 — Moderada,3,Moderado
+Araguaia Xingu,Leste,conservador,2026,92319,11315,1368,35,12,7,69,0,174,105,14,14,184937,57627,13.5,18.8,53.5,33.9,21.2,1,1,7,TRUE,FALSE,11,Prioridade 2 — Alta,2,Alto
+Araguaia Xingu,Leste,conservador,2027,92934,11727,1434,35,12,7,69,0,174,105,14,14,186589,58297,13.5,18.8,53.5,34.2,19.8,1,0,7,TRUE,FALSE,12,Prioridade 2 — Alta,2,Alto
+Araguaia Xingu,Leste,conservador,2028,93514,12136,1505,36,13,8,69,0,175,106,14,14,188174,58946,13.6,18.8,53.5,34.6,19.9,1,0,7,TRUE,FALSE,12,Prioridade 2 — Alta,2,Alto
+Araguaia Xingu,Leste,conservador,2029,94064,12545,1579,37,14,8,69,0,177,108,14,14,189703,59580,13.6,18.8,53.5,35,19.7,1,0,7,TRUE,FALSE,12,Prioridade 2 — Alta,2,Alto
+Araguaia Xingu,Leste,conservador,2030,94584,12955,1663,36,13,8,69,0,179,110,14,14,191177,60200,13.6,18.8,53.5,35.4,19.9,1,0,7,TRUE,FALSE,12,Prioridade 2 — Alta,2,Alto
+Araguaia Xingu,Leste,conservador,2031,95065,13365,1750,36,13,8,69,0,179,110,15,15,192580,60797,13.6,19,53.5,35.9,20,1,0,7,TRUE,FALSE,12,Prioridade 2 — Alta,2,Alto
+Araguaia Xingu,Leste,conservador,2032,95500,13771,1845,36,13,8,69,0,181,112,15,15,193893,61370,13.6,19,53.5,36.3,19.9,1,0,7,TRUE,FALSE,12,Prioridade 2 — Alta,2,Alto
+Araguaia Xingu,Leste,conservador,2033,95890,14174,1943,37,14,9,69,0,182,113,14,14,195117,61915,13.6,18.9,53.5,36.8,19.9,1,0,7,TRUE,FALSE,12,Prioridade 2 — Alta,2,Alto
+Araguaia Xingu,Leste,conservador,2034,96233,14579,2049,37,14,9,69,0,183,114,14,14,196259,62436,13.6,18.9,53.5,37.2,19.9,1,0,7,TRUE,FALSE,11,Prioridade 2 — Alta,2,Alto
+Araguaia Xingu,Leste,conservador,2035,96534,14984,2158,37,14,9,69,0,184,115,14,14,197320,62937,13.6,18.9,53.5,37.7,20,1,0,7,TRUE,FALSE,11,Prioridade 2 — Alta,2,Alto
+Araguaia Xingu,Leste,conservador,2036,96791,15401,2274,37,14,9,69,0,184,115,14,14,198318,63426,13.6,18.9,53.6,38.2,20.1,1,0,7,TRUE,FALSE,11,Prioridade 2 — Alta,2,Alto
+Araguaia Xingu,Leste,conservador,2037,96999,15828,2393,38,15,9,69,0,186,117,14,14,199236,63898,13.6,18.9,53.5,38.7,20.2,1,0,7,TRUE,FALSE,11,Prioridade 2 — Alta,2,Alto
+Araguaia Xingu,Leste,conservador,2038,97166,16273,2519,38,15,9,69,0,188,119,14,14,200102,64363,13.5,19,53.5,39.2,20.3,0,1,7,TRUE,FALSE,11,Prioridade 3 — Moderada,3,Moderado
+Araguaia Xingu,Leste,conservador,2039,97287,16728,2647,37,14,8,69,0,189,120,14,14,200894,64812,13.5,19,53.6,39.8,20.3,0,1,7,TRUE,FALSE,11,Prioridade 3 — Moderada,3,Moderado
+Araguaia Xingu,Leste,conservador,2040,97365,17184,2779,36,13,8,69,0,189,120,14,14,201609,65240,13.4,19,53.5,40.3,20.3,0,1,7,TRUE,FALSE,12,Prioridade 3 — Moderada,3,Moderado
+Araguaia Xingu,Leste,conservador,2041,97401,17639,2917,37,14,8,69,0,190,121,15,15,202243,65646,13.4,19.1,53.6,40.8,20.6,0,1,7,TRUE,FALSE,11,Prioridade 3 — Moderada,3,Moderado
+Araguaia Xingu,Leste,provavel,2026,92319,11315,1368,35,12,7,69,0,174,105,14,14,184937,57627,13.5,18.8,53.5,33.9,21.2,1,1,7,TRUE,FALSE,11,Prioridade 2 — Alta,2,Alto
+Araguaia Xingu,Leste,provavel,2027,92480,11663,1426,35,12,7,69,0,173,104,14,14,185671,58008,13.5,18.8,53.5,34.1,19.7,1,0,7,TRUE,FALSE,12,Prioridade 2 — Alta,2,Alto
+Araguaia Xingu,Leste,provavel,2028,92599,12003,1489,35,12,8,69,0,173,104,14,14,186315,58358,13.4,18.8,53.5,34.5,19.5,1,0,7,TRUE,FALSE,12,Prioridade 2 — Alta,2,Alto
+Araguaia Xingu,Leste,provavel,2029,92679,12337,1551,36,13,8,69,0,174,105,13,13,186881,58682,13.4,18.7,53.5,34.8,19.3,1,0,7,TRUE,FALSE,12,Prioridade 2 — Alta,2,Alto
+Araguaia Xingu,Leste,provavel,2030,92719,12668,1624,36,13,8,69,0,175,106,14,14,187368,58986,13.3,18.8,53.5,35.1,19.3,1,0,7,TRUE,FALSE,11,Prioridade 2 — Alta,2,Alto
+Araguaia Xingu,Leste,provavel,2031,92712,12991,1701,35,12,8,69,0,176,107,14,14,187760,59255,13.2,18.8,53.5,35.5,19.4,1,0,7,TRUE,FALSE,11,Prioridade 2 — Alta,2,Alto
+Araguaia Xingu,Leste,provavel,2032,92649,13309,1782,36,13,9,69,0,177,108,14,14,188041,59492,13.1,18.8,53.5,35.8,19.4,1,0,7,TRUE,FALSE,11,Prioridade 2 — Alta,2,Alto
+Araguaia Xingu,Leste,provavel,2033,92535,13618,1869,35,12,8,69,0,175,106,14,14,188216,59698,13,18.8,53.5,36.2,19.3,1,0,7,TRUE,FALSE,11,Prioridade 2 — Alta,2,Alto
+Araguaia Xingu,Leste,provavel,2034,92364,13921,1955,35,12,8,69,0,176,107,14,14,188279,59865,12.9,18.9,53.5,36.6,19.1,0,1,7,TRUE,FALSE,11,Prioridade 3 — Moderada,3,Moderado
+Araguaia Xingu,Leste,provavel,2035,92142,14220,2047,35,12,7,69,0,176,107,14,14,188242,60003,12.8,18.9,53.5,37,19,0,1,7,TRUE,FALSE,12,Prioridade 3 — Moderada,3,Moderado
+Araguaia Xingu,Leste,provavel,2036,91867,14524,2145,35,12,7,69,0,175,106,14,14,188112,60120,12.7,18.9,53.5,37.3,19,0,1,7,TRUE,FALSE,12,Prioridade 3 — Moderada,3,Moderado
+Araguaia Xingu,Leste,provavel,2037,91537,14834,2243,35,12,7,69,0,176,107,14,14,187889,60212,12.6,18.9,53.5,37.8,19,0,1,7,TRUE,FALSE,12,Prioridade 3 — Moderada,3,Moderado
+Araguaia Xingu,Leste,provavel,2038,91155,15152,2345,34,12,7,69,0,176,107,14,14,187579,60283,12.5,18.9,53.5,38.2,19,0,1,7,TRUE,FALSE,12,Prioridade 3 — Moderada,3,Moderado
+Araguaia Xingu,Leste,provavel,2039,90722,15472,2447,35,13,7,69,0,174,106,15,15,187180,60331,12.4,19,53.5,38.7,19.1,0,1,7,TRUE,FALSE,12,Prioridade 3 — Moderada,3,Moderado
+Araguaia Xingu,Leste,provavel,2040,90236,15791,2554,34,12,6,69,0,174,106,15,15,186678,60349,12.3,19,53.5,39.2,19.1,0,1,7,TRUE,FALSE,12,Prioridade 3 — Moderada,3,Moderado
+Araguaia Xingu,Leste,provavel,2041,89701,16096,2660,34,12,6,69,0,175,107,15,15,186069,60330,12.1,19,53.5,39.6,19.1,0,1,7,TRUE,FALSE,12,Prioridade 3 — Moderada,3,Moderado
+Baixada Cuiabana,Centro Norte,acelerado,2026,1126489,149560,18093,382,140,53,2237,295,2083,353,135,19,2270960,712905,17.1,19.7,55.2,34.7,25.2,2,3,11,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Baixada Cuiabana,Centro Norte,acelerado,2027,1128694,154426,18893,382,140,52,2237,295,2094,354,135,19,2281123,718188,17,19.8,55.3,34.9,22.7,2,3,11,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Baixada Cuiabana,Centro Norte,acelerado,2028,1129254,159066,19712,383,141,53,2237,295,2098,350,136,19,2287957,722423,16.8,19.8,55.3,35.2,22.5,2,1,11,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Baixada Cuiabana,Centro Norte,acelerado,2029,1128157,163479,20578,382,140,53,2237,295,2105,351,136,19,2291445,725602,16.7,19.8,55.3,35.4,22.4,2,1,11,TRUE,FALSE,4,Prioridade 2 — Alta,2,Alto
+Baixada Cuiabana,Centro Norte,acelerado,2030,1125395,167645,21502,382,140,52,2237,295,2103,345,136,19,2291541,727708,16.5,19.9,55.3,35.7,22.3,2,1,11,TRUE,FALSE,4,Prioridade 2 — Alta,2,Alto
+Baixada Cuiabana,Centro Norte,acelerado,2031,1120877,171538,22466,379,137,52,2237,295,2100,340,136,18,2288049,728667,16.2,19.8,55.3,35.9,22,2,1,11,TRUE,FALSE,4,Prioridade 2 — Alta,2,Alto
+Baixada Cuiabana,Centro Norte,acelerado,2032,1114506,175143,23458,377,135,50,2237,295,2092,333,135,17,2280769,728421,16,19.7,55.3,36.1,21.5,2,1,11,TRUE,FALSE,5,Prioridade 2 — Alta,2,Alto
+Baixada Cuiabana,Centro Norte,acelerado,2033,1106320,178417,24460,375,133,48,2237,295,2082,326,134,17,2269720,726945,15.7,19.8,55.3,36.4,21.2,2,1,11,TRUE,FALSE,5,Prioridade 2 — Alta,2,Alto
+Baixada Cuiabana,Centro Norte,acelerado,2034,1096363,181363,25472,370,128,47,2237,295,2067,316,132,15,2254979,724273,15.4,19.6,55.3,36.7,20.6,2,1,11,TRUE,FALSE,5,Prioridade 2 — Alta,2,Alto
+Baixada Cuiabana,Centro Norte,acelerado,2035,1084683,184036,26500,366,124,45,2237,295,2053,309,132,15,2236713,720471,15.1,19.6,55.3,37,20.2,2,1,11,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Baixada Cuiabana,Centro Norte,acelerado,2036,1071319,186509,27532,363,121,43,2237,295,2033,298,131,15,2215083,715623,14.9,19.7,55.3,37.3,19.9,2,1,11,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Baixada Cuiabana,Centro Norte,acelerado,2037,1056325,188810,28552,357,115,41,2237,295,2009,286,131,15,2190218,709783,14.5,19.7,55.2,37.6,19.7,2,1,11,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Baixada Cuiabana,Centro Norte,acelerado,2038,1039782,190929,29544,352,110,38,2237,295,1983,273,129,14,2162265,702982,14.2,19.6,55.2,37.9,19.5,2,1,11,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Baixada Cuiabana,Centro Norte,acelerado,2039,1021776,192811,30507,346,104,36,2237,295,1954,259,128,14,2131305,695218,13.8,19.6,55.1,38.3,19.3,1,2,11,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Baixada Cuiabana,Centro Norte,acelerado,2040,1002404,194373,31437,339,98,34,2237,295,1922,245,126,13,2097419,686473,13.5,19.5,55.1,38.6,19.2,1,2,11,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Baixada Cuiabana,Centro Norte,acelerado,2041,981779,195507,32316,332,93,32,2237,295,1891,233,125,13,2060680,676713,13.2,19.5,55,39,19.1,1,2,11,TRUE,FALSE,9,Prioridade 2 — Alta,2,Alto
+Baixada Cuiabana,Centro Norte,conservador,2026,1126489,149560,18093,382,140,53,2237,295,2083,353,135,19,2270960,712905,17.1,19.7,55.2,34.7,25.2,2,3,11,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Baixada Cuiabana,Centro Norte,conservador,2027,1138169,155718,19052,386,144,54,2237,295,2111,362,136,19,2300265,724212,17.2,19.8,55.3,35.1,23.4,2,3,11,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Baixada Cuiabana,Centro Norte,conservador,2028,1149295,161882,20061,389,147,55,2237,295,2136,369,137,19,2328554,735238,17.2,19.9,55.4,35.5,23.4,2,3,11,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Baixada Cuiabana,Centro Norte,conservador,2029,1159868,168064,21155,393,151,57,2237,295,2161,376,139,20,2355841,745992,17.3,20,55.4,35.9,23.4,2,2,11,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Baixada Cuiabana,Centro Norte,conservador,2030,1169890,174260,22348,396,154,57,2237,295,2185,382,140,20,2382126,756468,17.4,20.1,55.5,36.4,23.5,2,2,11,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Baixada Cuiabana,Centro Norte,conservador,2031,1179251,180455,23634,399,157,57,2237,295,2208,389,142,21,2407187,766602,17.4,20.3,55.5,36.8,23.6,2,1,11,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Baixada Cuiabana,Centro Norte,conservador,2032,1187841,186648,24997,402,160,59,2237,295,2231,396,143,21,2430821,776334,17.4,20.4,55.6,37.3,23.6,2,1,11,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Baixada Cuiabana,Centro Norte,conservador,2033,1195662,192801,26433,405,163,60,2237,295,2251,401,145,22,2452981,785632,17.4,20.6,55.7,37.8,23.8,2,1,11,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Baixada Cuiabana,Centro Norte,conservador,2034,1202721,198932,27940,408,166,60,2237,295,2270,406,146,22,2473704,794511,17.5,20.7,55.7,38.3,23.8,2,1,11,TRUE,FALSE,4,Prioridade 2 — Alta,2,Alto
+Baixada Cuiabana,Centro Norte,conservador,2035,1209019,205101,29536,410,168,61,2237,295,2286,409,147,22,2493065,803032,17.4,20.8,55.8,38.7,23.9,2,1,11,TRUE,FALSE,4,Prioridade 2 — Alta,2,Alto
+Baixada Cuiabana,Centro Norte,conservador,2036,1214540,211409,31209,411,169,61,2237,295,2303,413,149,23,2511166,811264,17.4,21,55.8,39.2,24.1,2,1,11,TRUE,FALSE,4,Prioridade 2 — Alta,2,Alto
+Baixada Cuiabana,Centro Norte,conservador,2037,1219269,217896,32950,414,172,62,2237,295,2319,417,150,23,2528023,819236,17.4,21.1,55.9,39.8,24.1,2,1,11,TRUE,FALSE,4,Prioridade 2 — Alta,2,Alto
+Baixada Cuiabana,Centro Norte,conservador,2038,1223213,224571,34750,414,172,61,2237,295,2332,419,150,23,2543662,826963,17.3,21.2,55.9,40.3,24.2,2,1,11,TRUE,FALSE,4,Prioridade 2 — Alta,2,Alto
+Baixada Cuiabana,Centro Norte,conservador,2039,1226384,231374,36610,415,173,62,2237,295,2345,422,152,24,2558034,834394,17.3,21.4,56,40.9,24.2,2,1,11,TRUE,FALSE,4,Prioridade 2 — Alta,2,Alto
+Baixada Cuiabana,Centro Norte,conservador,2040,1228783,238225,38531,414,172,61,2237,295,2357,424,153,24,2571035,841462,17.2,21.5,56,41.4,24.1,2,1,11,TRUE,FALSE,4,Prioridade 2 — Alta,2,Alto
+Baixada Cuiabana,Centro Norte,conservador,2041,1230439,244968,40491,415,173,61,2237,295,2365,424,153,24,2582526,848056,17.1,21.6,56,42,24.2,2,1,11,TRUE,FALSE,4,Prioridade 2 — Alta,2,Alto
+Baixada Cuiabana,Centro Norte,provavel,2026,1126489,149560,18093,382,140,53,2237,295,2083,353,135,19,2270960,712905,17.1,19.7,55.2,34.7,25.2,2,3,11,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Baixada Cuiabana,Centro Norte,provavel,2027,1135369,155338,19006,385,143,54,2237,295,2105,358,136,19,2294612,722434,17.1,19.8,55.3,35,23.3,2,3,11,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Baixada Cuiabana,Centro Norte,provavel,2028,1143181,161028,19956,388,146,54,2237,295,2124,361,137,19,2316173,731333,17,19.9,55.3,35.3,23.1,2,2,11,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Baixada Cuiabana,Centro Norte,provavel,2029,1149918,166632,20975,391,149,55,2237,295,2144,366,139,20,2335644,739602,17,20,55.4,35.6,23.1,2,1,11,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Baixada Cuiabana,Centro Norte,provavel,2030,1155574,172139,22078,392,150,55,2237,295,2160,368,140,20,2352990,747222,16.9,20.1,55.4,36,23,2,1,11,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Baixada Cuiabana,Centro Norte,provavel,2031,1160035,177529,23250,393,151,55,2237,295,2172,368,140,20,2367981,754122,16.8,20.1,55.5,36.3,23,2,1,11,TRUE,FALSE,4,Prioridade 2 — Alta,2,Alto
+Baixada Cuiabana,Centro Norte,provavel,2032,1163194,182791,24480,394,152,55,2237,295,2184,369,141,20,2380400,760238,16.7,20.2,55.5,36.6,22.9,2,1,11,TRUE,FALSE,4,Prioridade 2 — Alta,2,Alto
+Baixada Cuiabana,Centro Norte,provavel,2033,1165058,187888,25758,394,152,54,2237,295,2193,369,143,21,2390223,765539,16.5,20.3,55.5,37,23,2,1,11,TRUE,FALSE,4,Prioridade 2 — Alta,2,Alto
+Baixada Cuiabana,Centro Norte,provavel,2034,1165637,192822,27083,394,152,54,2237,295,2199,368,142,20,2397461,770035,16.4,20.3,55.6,37.4,22.6,2,1,11,TRUE,FALSE,4,Prioridade 2 — Alta,2,Alto
+Baixada Cuiabana,Centro Norte,provavel,2035,1164941,197650,28461,395,153,55,2237,295,2204,367,141,18,2402210,773776,16.3,20.2,55.6,37.7,22.2,2,1,11,TRUE,FALSE,5,Prioridade 2 — Alta,2,Alto
+Baixada Cuiabana,Centro Norte,provavel,2036,1162969,202463,29888,394,152,55,2237,295,2206,364,141,18,2404577,776844,16.1,20.3,55.6,38.1,22.1,2,1,11,TRUE,FALSE,5,Prioridade 2 — Alta,2,Alto
+Baixada Cuiabana,Centro Norte,provavel,2037,1159721,207286,31348,392,150,55,2237,295,2205,360,141,18,2404598,779254,15.9,20.4,55.6,38.5,21.9,2,1,11,TRUE,FALSE,5,Prioridade 2 — Alta,2,Alto
+Baixada Cuiabana,Centro Norte,provavel,2038,1155223,212121,32826,391,149,54,2237,295,2203,356,141,18,2402319,781023,15.7,20.4,55.6,38.9,21.7,2,1,11,TRUE,FALSE,5,Prioridade 2 — Alta,2,Alto
+Baixada Cuiabana,Centro Norte,provavel,2039,1149500,216908,34320,390,148,53,2237,295,2198,351,141,18,2397715,782116,15.5,20.5,55.6,39.4,21.6,2,1,11,TRUE,FALSE,5,Prioridade 2 — Alta,2,Alto
+Baixada Cuiabana,Centro Norte,provavel,2040,1142583,221551,35834,387,145,52,2237,295,2193,347,141,18,2390722,782468,15.3,20.5,55.7,39.8,21.4,2,1,11,TRUE,FALSE,5,Prioridade 2 — Alta,2,Alto
+Baixada Cuiabana,Centro Norte,provavel,2041,1134523,225916,37343,383,141,49,2237,295,2182,339,141,18,2381266,781985,15.1,20.6,55.6,40.3,21.3,2,1,11,TRUE,FALSE,5,Prioridade 2 — Alta,2,Alto
+Centro Norte,Centro Noroeste,acelerado,2026,85457,11144,1347,31,11,7,66,0,161,95,12,12,172029,53914,15.3,19.4,54.9,34.3,20.9,0,1,7,TRUE,FALSE,12,Prioridade 3 — Moderada,3,Moderado
+Centro Norte,Centro Noroeste,acelerado,2027,83334,11198,1371,31,11,7,66,0,156,90,12,12,168168,52856,15,19.4,54.9,34.3,17.7,0,0,7,TRUE,FALSE,15,Prioridade 4 — Monitoramento,4,Baixo
+Centro Norte,Centro Noroeste,acelerado,2028,81143,11226,1390,31,11,7,66,0,155,89,12,12,164151,51741,14.7,19.4,54.9,34.4,17.4,0,0,7,TRUE,FALSE,15,Prioridade 4 — Monitoramento,4,Baixo
+Centro Norte,Centro Noroeste,acelerado,2029,78896,11227,1415,30,10,7,66,0,151,85,12,12,159995,50572,14.3,19.3,54.9,34.6,17.3,0,0,7,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Centro Norte,Centro Noroeste,acelerado,2030,76598,11205,1438,29,9,7,66,0,145,79,12,12,155716,49359,14,19.3,54.8,34.7,17.1,0,0,7,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Centro Norte,Centro Noroeste,acelerado,2031,74250,11157,1462,28,8,7,66,0,142,76,12,12,151313,48098,13.6,19.3,54.8,34.8,16.9,0,0,7,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Centro Norte,Centro Noroeste,acelerado,2032,71854,11089,1485,26,6,5,66,0,138,72,12,12,146794,46794,13.2,19.3,54.8,34.9,16.6,0,0,7,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Centro Norte,Centro Noroeste,acelerado,2033,69419,10991,1507,26,6,5,66,0,133,68,12,12,142168,45444,12.9,19.2,54.8,35.1,16.5,0,0,7,TRUE,FALSE,15,Prioridade 4 — Monitoramento,4,Baixo
+Centro Norte,Centro Noroeste,acelerado,2034,66955,10874,1527,26,6,5,66,0,129,65,12,12,137464,44063,12.6,19.2,54.8,35.3,16.3,0,0,7,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Centro Norte,Centro Noroeste,acelerado,2035,64470,10739,1547,26,6,5,66,0,126,63,12,12,132698,42654,12.2,19.2,54.8,35.5,16.2,0,0,7,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Centro Norte,Centro Noroeste,acelerado,2036,61973,10593,1563,25,5,5,66,0,121,59,12,12,127894,41234,11.9,19.2,54.8,35.7,16.1,0,0,7,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Centro Norte,Centro Noroeste,acelerado,2037,59475,10436,1578,24,4,4,66,0,115,54,12,12,123077,39801,11.5,19.2,54.7,36,16.1,0,0,7,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Centro Norte,Centro Noroeste,acelerado,2038,56981,10272,1589,22,3,3,66,0,112,52,10,10,118257,38365,11.1,18.9,54.7,36.2,15.9,0,0,7,TRUE,FALSE,15,Prioridade 4 — Monitoramento,4,Baixo
+Centro Norte,Centro Noroeste,acelerado,2039,54499,10096,1598,22,3,3,66,0,106,47,9,9,113447,36925,10.8,18.7,54.7,36.5,15.8,0,0,7,TRUE,FALSE,15,Prioridade 4 — Monitoramento,4,Baixo
+Centro Norte,Centro Noroeste,acelerado,2040,52042,9907,1603,21,2,2,66,0,103,45,9,9,108664,35487,10.4,18.7,54.7,36.8,15.9,0,0,7,TRUE,FALSE,15,Prioridade 4 — Monitoramento,4,Baixo
+Centro Norte,Centro Noroeste,acelerado,2041,49611,9696,1603,20,1,1,66,0,99,42,9,9,103903,34041,10.1,18.7,54.7,37.1,15.9,0,0,7,TRUE,FALSE,15,Prioridade 4 — Monitoramento,4,Baixo
+Centro Norte,Centro Noroeste,conservador,2026,85457,11144,1347,31,11,7,66,0,161,95,12,12,172029,53914,15.3,19.4,54.9,34.3,20.9,0,1,7,TRUE,FALSE,12,Prioridade 3 — Moderada,3,Moderado
+Centro Norte,Centro Noroeste,conservador,2027,84951,11415,1397,31,11,7,66,0,161,95,12,12,171431,53881,15.2,19.4,54.9,34.5,18.3,0,0,7,TRUE,FALSE,15,Prioridade 4 — Monitoramento,4,Baixo
+Centro Norte,Centro Noroeste,conservador,2028,84403,11677,1446,31,11,7,66,0,160,94,12,12,170746,53818,15.1,19.4,54.9,34.8,18.2,0,0,7,TRUE,FALSE,15,Prioridade 4 — Monitoramento,4,Baixo
+Centro Norte,Centro Noroeste,conservador,2029,83815,11927,1502,31,11,7,66,0,158,92,12,12,169971,53726,15,19.4,54.9,35.2,18.1,0,0,7,TRUE,FALSE,15,Prioridade 4 — Monitoramento,4,Baixo
+Centro Norte,Centro Noroeste,conservador,2030,83189,12170,1561,31,11,7,66,0,158,92,12,12,169115,53608,14.9,19.4,54.9,35.5,18.2,0,0,7,TRUE,FALSE,15,Prioridade 4 — Monitoramento,4,Baixo
+Centro Norte,Centro Noroeste,conservador,2031,82516,12400,1623,31,11,7,66,0,158,92,12,12,168157,53452,14.8,19.4,54.9,35.8,18.1,0,0,7,TRUE,FALSE,15,Prioridade 4 — Monitoramento,4,Baixo
+Centro Norte,Centro Noroeste,conservador,2032,81798,12622,1690,31,11,7,66,0,156,90,12,12,167107,53268,14.7,19.4,54.9,36.2,18.1,0,0,7,TRUE,FALSE,15,Prioridade 4 — Monitoramento,4,Baixo
+Centro Norte,Centro Noroeste,conservador,2033,81030,12830,1758,31,11,7,66,0,156,90,12,12,165947,53046,14.6,19.4,54.9,36.5,18.2,0,0,7,TRUE,FALSE,15,Prioridade 4 — Monitoramento,4,Baixo
+Centro Norte,Centro Noroeste,conservador,2034,80221,13028,1829,31,11,7,66,0,154,88,12,12,164697,52792,14.5,19.4,54.9,36.9,18.2,0,0,7,TRUE,FALSE,15,Prioridade 4 — Monitoramento,4,Baixo
+Centro Norte,Centro Noroeste,conservador,2035,79370,13223,1905,30,10,7,66,0,152,86,12,12,163366,52516,14.3,19.4,54.9,37.3,18.2,0,0,7,TRUE,FALSE,15,Prioridade 4 — Monitoramento,4,Baixo
+Centro Norte,Centro Noroeste,conservador,2036,78480,13413,1979,30,10,7,66,0,152,86,12,12,161957,52215,14.2,19.4,54.9,37.7,18.3,0,0,7,TRUE,FALSE,15,Prioridade 4 — Monitoramento,4,Baixo
+Centro Norte,Centro Noroeste,conservador,2037,77551,13608,2058,29,9,6,66,0,151,85,12,12,160483,51897,14,19.4,54.9,38.1,18.3,0,0,7,TRUE,FALSE,15,Prioridade 4 — Monitoramento,4,Baixo
+Centro Norte,Centro Noroeste,conservador,2038,76586,13804,2136,28,8,5,66,0,150,84,12,12,158942,51562,13.8,19.4,54.9,38.6,18.4,0,0,7,TRUE,FALSE,15,Prioridade 4 — Monitoramento,4,Baixo
+Centro Norte,Centro Noroeste,conservador,2039,75588,14002,2215,28,8,5,66,0,148,82,12,12,157344,51211,13.7,19.4,54.8,39,18.4,0,0,7,TRUE,FALSE,15,Prioridade 4 — Monitoramento,4,Baixo
+Centro Norte,Centro Noroeste,conservador,2040,74559,14192,2295,28,8,5,66,0,146,80,12,12,155677,50839,13.5,19.4,54.8,39.5,18.4,0,0,7,TRUE,FALSE,15,Prioridade 4 — Monitoramento,4,Baixo
+Centro Norte,Centro Noroeste,conservador,2041,73503,14369,2374,28,8,5,66,0,144,78,12,12,153944,50439,13.4,19.4,54.8,40,18.6,0,0,7,TRUE,FALSE,15,Prioridade 4 — Monitoramento,4,Baixo
+Centro Norte,Centro Noroeste,provavel,2026,85457,11144,1347,31,11,7,66,0,161,95,12,12,172029,53914,15.3,19.4,54.9,34.3,20.9,0,1,7,TRUE,FALSE,12,Prioridade 3 — Moderada,3,Moderado
+Centro Norte,Centro Noroeste,provavel,2027,83834,11265,1380,31,11,7,66,0,157,91,12,12,169176,53172,15.1,19.4,54.9,34.4,18.1,0,0,7,TRUE,FALSE,15,Prioridade 4 — Monitoramento,4,Baixo
+Centro Norte,Centro Noroeste,provavel,2028,82168,11368,1408,31,11,7,66,0,156,90,12,12,166223,52393,14.8,19.4,54.9,34.5,17.9,0,0,7,TRUE,FALSE,15,Prioridade 4 — Monitoramento,4,Baixo
+Centro Norte,Centro Noroeste,provavel,2029,80470,11451,1441,31,11,7,66,0,154,88,12,12,163186,51582,14.5,19.4,54.9,34.7,17.7,0,0,7,TRUE,FALSE,15,Prioridade 4 — Monitoramento,4,Baixo
+Centro Norte,Centro Noroeste,provavel,2030,78739,11519,1477,31,11,7,66,0,149,83,12,12,160070,50739,14.3,19.4,54.9,34.9,17.6,0,0,7,TRUE,FALSE,15,Prioridade 4 — Monitoramento,4,Baixo
+Centro Norte,Centro Noroeste,provavel,2031,76973,11567,1516,30,10,7,66,0,148,82,12,12,156863,49862,14,19.4,54.9,35.1,17.6,0,0,7,TRUE,FALSE,15,Prioridade 4 — Monitoramento,4,Baixo
+Centro Norte,Centro Noroeste,provavel,2032,75173,11600,1553,28,8,5,66,0,144,78,12,12,153574,48954,13.7,19.3,54.8,35.3,17.4,0,0,7,TRUE,FALSE,15,Prioridade 4 — Monitoramento,4,Baixo
+Centro Norte,Centro Noroeste,provavel,2033,73341,11614,1592,27,7,5,66,0,140,74,12,12,150202,48013,13.4,19.3,54.8,35.5,17.3,0,0,7,TRUE,FALSE,15,Prioridade 4 — Monitoramento,4,Baixo
+Centro Norte,Centro Noroeste,provavel,2034,71485,11612,1630,26,6,5,66,0,138,72,12,12,146765,47046,13.1,19.3,54.8,35.8,17.2,0,0,7,TRUE,FALSE,15,Prioridade 4 — Monitoramento,4,Baixo
+Centro Norte,Centro Noroeste,provavel,2035,69606,11595,1670,26,6,5,66,0,134,68,12,12,143269,46054,12.8,19.3,54.8,36.1,17,0,0,7,TRUE,FALSE,15,Prioridade 4 — Monitoramento,4,Baixo
+Centro Norte,Centro Noroeste,provavel,2036,67715,11573,1709,26,6,5,66,0,132,66,12,12,139743,45052,12.5,19.3,54.8,36.3,17,0,0,7,TRUE,FALSE,15,Prioridade 4 — Monitoramento,4,Baixo
+Centro Norte,Centro Noroeste,provavel,2037,65809,11548,1747,25,5,4,66,0,127,61,12,12,136184,44041,12.2,19.2,54.8,36.6,16.9,0,0,7,TRUE,FALSE,15,Prioridade 4 — Monitoramento,4,Baixo
+Centro Norte,Centro Noroeste,provavel,2038,63896,11519,1782,25,5,4,66,0,125,59,12,12,132609,43021,12,19.2,54.8,36.9,16.9,0,0,7,TRUE,FALSE,15,Prioridade 4 — Monitoramento,4,Baixo
+Centro Norte,Centro Noroeste,provavel,2039,61982,11481,1816,24,5,4,66,0,121,56,11,11,129021,41993,11.7,19.1,54.8,37.3,16.9,0,0,7,TRUE,FALSE,15,Prioridade 4 — Monitoramento,4,Baixo
+Centro Norte,Centro Noroeste,provavel,2040,60068,11435,1849,24,5,4,66,0,118,53,11,11,125423,40960,11.4,19,54.8,37.7,16.9,0,0,7,TRUE,FALSE,15,Prioridade 4 — Monitoramento,4,Baixo
+Centro Norte,Centro Noroeste,provavel,2041,58161,11367,1878,23,4,3,66,0,116,52,10,10,121810,39908,11.1,18.9,54.7,38,16.8,0,0,7,TRUE,FALSE,15,Prioridade 4 — Monitoramento,4,Baixo
+Garças Araguaia,Leste,acelerado,2026,152761,21103,2552,56,19,10,171,0,287,116,22,22,308990,97377,13.5,20,55.7,36.3,22.2,2,1,10,TRUE,FALSE,7,Prioridade 2 — Alta,2,Alto
+Garças Araguaia,Leste,acelerado,2027,156042,22220,2719,57,20,11,171,0,295,124,22,22,316457,100035,13.7,20,55.7,36.9,22.3,1,4,10,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Garças Araguaia,Leste,acelerado,2028,159204,23342,2894,57,20,12,171,0,302,131,23,23,323710,102631,13.9,20.2,55.8,37.5,22.4,1,4,10,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Garças Araguaia,Leste,acelerado,2029,162241,24478,3081,59,22,12,171,0,308,137,24,24,330748,105178,14.2,20.3,55.8,38.1,22.6,1,4,10,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Garças Araguaia,Leste,acelerado,2030,165137,25615,3285,59,22,12,171,0,315,144,24,24,337526,107649,14.3,20.3,55.8,38.8,22.7,1,4,10,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Garças Araguaia,Leste,acelerado,2031,167867,26753,3503,60,23,12,171,0,320,149,24,24,344001,110036,14.6,20.4,55.8,39.5,22.6,1,4,10,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Garças Araguaia,Leste,acelerado,2032,170405,27891,3736,61,24,12,171,0,324,153,25,25,350118,112322,14.7,20.5,55.8,40.1,22.7,1,4,10,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Garças Araguaia,Leste,acelerado,2033,172739,29016,3980,62,25,13,171,0,331,160,25,25,355843,114493,14.9,20.6,55.8,40.8,22.7,1,4,10,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Garças Araguaia,Leste,acelerado,2034,174861,30132,4232,64,27,14,171,0,335,164,25,25,361162,116546,15.1,20.6,55.9,41.5,22.6,2,4,10,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Garças Araguaia,Leste,acelerado,2035,176766,31246,4500,64,27,14,171,0,341,170,25,25,366079,118483,15.3,20.6,55.9,42.1,22.6,2,4,10,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Garças Araguaia,Leste,acelerado,2036,178437,32364,4778,64,27,13,171,0,345,174,25,25,370569,120300,15.4,20.6,55.9,42.8,22.6,2,4,10,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Garças Araguaia,Leste,acelerado,2037,179866,33494,5067,64,27,13,171,0,350,179,25,25,374626,122005,15.5,20.7,55.9,43.5,22.6,2,4,10,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Garças Araguaia,Leste,acelerado,2038,181051,34637,5358,66,29,14,171,0,350,179,26,26,378245,123593,15.7,20.8,55.9,44.3,22.8,2,4,10,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Garças Araguaia,Leste,acelerado,2039,181990,35779,5662,66,29,14,171,0,354,183,26,26,381408,125052,15.8,20.8,55.9,45,22.9,2,4,10,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Garças Araguaia,Leste,acelerado,2040,182674,36903,5967,67,30,14,171,0,356,185,26,26,384080,126364,15.9,20.9,55.9,45.7,23,2,4,10,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Garças Araguaia,Leste,acelerado,2041,183112,37987,6280,67,30,14,171,0,359,188,27,27,386245,127512,15.9,21,55.9,46.4,23.1,2,4,10,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Garças Araguaia,Leste,conservador,2026,152761,21103,2552,56,19,10,171,0,287,116,22,22,308990,97377,13.5,20,55.7,36.3,22.2,2,1,10,TRUE,FALSE,7,Prioridade 2 — Alta,2,Alto
+Garças Araguaia,Leste,conservador,2027,155435,22129,2709,57,20,11,171,0,293,122,22,22,315220,99641,13.7,20,55.7,36.8,22.7,1,4,10,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Garças Araguaia,Leste,conservador,2028,158070,23169,2872,58,21,12,171,0,301,130,23,23,321396,101894,13.9,20.2,55.8,37.4,23,1,4,10,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Garças Araguaia,Leste,conservador,2029,160665,24230,3050,58,21,12,171,0,305,134,23,23,327522,104147,14,20.2,55.8,38,23,1,4,10,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Garças Araguaia,Leste,conservador,2030,163219,25305,3245,59,22,12,171,0,310,139,24,24,333591,106389,14.2,20.3,55.8,38.7,23.4,1,4,10,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Garças Araguaia,Leste,conservador,2031,165712,26394,3457,60,23,12,171,0,314,143,24,24,339564,108611,14.4,20.4,55.8,39.3,23.4,1,4,10,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Garças Araguaia,Leste,conservador,2032,168129,27498,3682,61,24,12,171,0,319,148,24,24,345416,110806,14.6,20.4,55.8,39.9,23.4,1,4,10,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Garças Araguaia,Leste,conservador,2033,170468,28615,3922,61,24,12,171,0,325,154,25,25,351140,112973,14.7,20.5,55.8,40.5,23.7,1,4,10,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Garças Araguaia,Leste,conservador,2034,172730,29742,4178,63,26,13,171,0,333,162,25,25,356732,115106,14.9,20.6,55.9,41.2,23.9,1,4,10,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Garças Araguaia,Leste,conservador,2035,174912,30892,4449,64,27,14,171,0,338,167,25,25,362206,117218,15.1,20.6,55.9,41.9,24,1,4,10,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Garças Araguaia,Leste,conservador,2036,177011,32079,4735,64,27,14,171,0,341,170,25,25,367573,119318,15.2,20.6,55.9,42.6,24.2,1,4,10,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Garças Araguaia,Leste,conservador,2037,179021,33311,5037,64,27,14,171,0,346,175,25,25,372832,121411,15.3,20.7,55.9,43.3,24.3,1,4,10,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Garças Araguaia,Leste,conservador,2038,180941,34589,5353,64,27,14,171,0,351,180,25,25,377981,123495,15.4,20.7,55.9,44,24.5,1,4,10,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Garças Araguaia,Leste,conservador,2039,182772,35907,5682,65,28,15,171,0,353,182,26,26,383018,125567,15.6,20.8,55.9,44.8,24.6,1,4,10,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Garças Araguaia,Leste,conservador,2040,184512,37249,6025,66,29,15,171,0,358,187,26,26,387912,127612,15.7,20.9,55.9,45.6,24.8,1,4,10,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Garças Araguaia,Leste,conservador,2041,186159,38596,6379,68,31,15,171,0,363,192,26,26,392643,129615,15.9,20.9,55.9,46.3,25,1,4,10,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Garças Araguaia,Leste,provavel,2026,152761,21103,2552,56,19,10,171,0,287,116,22,22,308990,97377,13.5,20,55.7,36.3,22.2,2,1,10,TRUE,FALSE,7,Prioridade 2 — Alta,2,Alto
+Garças Araguaia,Leste,provavel,2027,155768,22180,2712,57,20,11,171,0,294,123,22,22,315900,99859,13.7,20,55.7,36.9,22.7,1,4,10,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Garças Araguaia,Leste,provavel,2028,158692,23265,2884,58,21,12,171,0,302,131,23,23,322667,102301,13.9,20.2,55.8,37.5,22.8,1,4,10,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Garças Araguaia,Leste,provavel,2029,161528,24363,3067,58,21,12,171,0,307,136,24,24,329285,104709,14.1,20.3,55.8,38.1,22.9,1,4,10,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Garças Araguaia,Leste,provavel,2030,164269,25474,3266,59,22,12,171,0,312,141,24,24,335746,107076,14.3,20.3,55.8,38.7,23,1,4,10,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Garças Araguaia,Leste,provavel,2031,166895,26590,3482,59,22,12,171,0,318,147,24,24,341998,109390,14.4,20.4,55.8,39.4,23.2,1,4,10,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Garças Araguaia,Leste,provavel,2032,169391,27715,3711,60,23,12,171,0,322,151,24,24,348022,111647,14.7,20.4,55.8,40,23.2,1,4,10,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Garças Araguaia,Leste,provavel,2033,171746,28840,3953,61,24,12,171,0,327,156,25,25,353786,113825,14.8,20.5,55.8,40.7,23.4,1,4,10,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Garças Araguaia,Leste,provavel,2034,173961,29964,4210,62,25,13,171,0,333,162,25,25,359287,115935,15,20.6,55.9,41.4,23.3,1,4,10,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Garças Araguaia,Leste,provavel,2035,176028,31102,4479,62,25,13,171,0,338,167,25,25,364533,117977,15.2,20.6,55.9,42,23.4,1,4,10,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Garças Araguaia,Leste,provavel,2036,177942,32261,4764,64,27,14,171,0,344,173,25,25,369524,119955,15.3,20.6,55.9,42.7,23.4,1,4,10,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Garças Araguaia,Leste,provavel,2037,179697,33450,5058,65,28,14,171,0,347,176,25,25,374257,121878,15.5,20.7,55.9,43.4,23.5,1,4,10,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Garças Araguaia,Leste,provavel,2038,181288,34669,5365,65,28,14,171,0,352,181,25,25,378723,123743,15.6,20.7,55.9,44.2,23.6,1,4,10,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Garças Araguaia,Leste,provavel,2039,182716,35911,5681,65,28,14,171,0,356,185,26,26,382918,125541,15.7,20.8,55.9,44.9,23.7,2,4,10,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Garças Araguaia,Leste,provavel,2040,183976,37155,6011,66,29,14,171,0,359,188,26,26,386803,127254,15.8,20.9,55.9,45.7,23.8,2,4,10,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Garças Araguaia,Leste,provavel,2041,185069,38384,6345,67,30,13,171,0,362,191,26,26,390361,128867,15.9,20.9,55.9,46.4,23.9,2,4,10,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Médio Araguaia,Leste,acelerado,2026,135065,16404,1986,50,17,10,121,0,252,131,19,19,270379,84182,14.3,18.9,53.3,34.7,22.3,1,2,8,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Médio Araguaia,Leste,acelerado,2027,140714,17592,2152,51,18,11,121,0,263,142,20,20,282314,88128,14.7,19,53.3,35.4,22.9,2,2,8,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Médio Araguaia,Leste,acelerado,2028,146475,18832,2333,52,19,11,121,0,273,152,21,21,294523,92179,15,19.2,53.3,36,23.1,2,3,8,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Médio Araguaia,Leste,acelerado,2029,152339,20126,2534,55,22,11,121,0,286,165,21,21,306988,96326,15.4,19.3,53.4,36.7,23.2,2,3,8,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Médio Araguaia,Leste,acelerado,2030,158299,21473,2754,56,23,12,121,0,297,176,24,24,319698,100572,15.7,19.7,53.4,37.5,23.8,2,3,8,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Médio Araguaia,Leste,acelerado,2031,164332,22875,2996,59,26,12,121,0,307,186,24,24,332612,104900,16.1,19.8,53.4,38.2,23.8,2,3,8,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Médio Araguaia,Leste,acelerado,2032,170411,24329,3259,62,29,13,121,0,321,200,24,24,345676,109297,16.5,19.9,53.5,38.9,23.9,2,4,8,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Médio Araguaia,Leste,acelerado,2033,176525,25833,3543,64,31,14,121,0,333,212,25,25,358865,113755,16.8,20.1,53.5,39.6,23.9,2,4,8,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Médio Araguaia,Leste,acelerado,2034,182664,27389,3847,64,31,13,121,0,344,223,25,25,372169,118269,17.1,20.2,53.6,40.4,23.8,2,4,8,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Médio Araguaia,Leste,acelerado,2035,188809,29004,4176,66,33,15,121,0,357,236,26,26,385555,122837,17.4,20.4,53.6,41.2,23.9,2,4,8,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Médio Araguaia,Leste,acelerado,2036,194948,30691,4529,70,37,15,121,0,369,248,26,26,399022,127466,17.8,20.5,53.6,41.9,23.9,2,4,8,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Médio Araguaia,Leste,acelerado,2037,201064,32462,4910,71,38,16,121,0,384,263,28,28,412550,132150,18,20.8,53.7,42.7,24.1,2,4,8,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Médio Araguaia,Leste,acelerado,2038,207140,34317,5310,74,41,16,121,0,394,273,28,28,426109,136886,18.4,20.9,53.7,43.5,24.1,2,4,8,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Médio Araguaia,Leste,acelerado,2039,213164,36250,5734,75,42,17,121,0,407,286,29,29,439671,141663,18.6,21.1,53.7,44.3,24.3,2,4,8,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Médio Araguaia,Leste,acelerado,2040,219122,38247,6186,78,45,17,121,0,419,298,29,29,453188,146457,18.9,21.2,53.8,45.1,24.4,2,4,8,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Médio Araguaia,Leste,acelerado,2041,225003,40286,6659,80,47,19,121,0,431,310,30,30,466618,151248,19.2,21.4,53.8,46,24.6,2,4,8,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Médio Araguaia,Leste,conservador,2026,135065,16404,1986,50,17,10,121,0,252,131,19,19,270379,84182,14.3,18.9,53.3,34.7,22.3,1,2,8,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Médio Araguaia,Leste,conservador,2027,138661,17345,2122,51,18,11,121,0,259,138,19,19,278207,86851,14.6,18.9,53.3,35.3,23,2,2,8,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Médio Araguaia,Leste,conservador,2028,142285,18313,2270,52,19,11,121,0,266,145,20,20,286122,89558,14.8,19.1,53.3,35.8,23.4,1,3,8,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Médio Araguaia,Leste,conservador,2029,145936,19314,2431,52,19,11,121,0,274,153,21,21,294129,92306,15.1,19.2,53.4,36.5,23.5,1,4,8,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Médio Araguaia,Leste,conservador,2030,149615,20342,2610,53,20,11,121,0,281,160,22,22,302220,95094,15.3,19.4,53.4,37.1,23.9,1,4,8,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Médio Araguaia,Leste,conservador,2031,153308,21403,2804,55,22,11,121,0,288,167,22,22,310375,97917,15.6,19.5,53.4,37.7,24,2,3,8,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Médio Araguaia,Leste,conservador,2032,156999,22496,3012,56,23,12,121,0,296,175,22,22,318573,100765,15.8,19.5,53.4,38.4,24,1,4,8,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Médio Araguaia,Leste,conservador,2033,160684,23615,3237,57,24,12,121,0,303,182,24,24,326787,103631,16,19.8,53.4,39.1,24.5,2,3,8,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Médio Araguaia,Leste,conservador,2034,164364,24761,3478,58,25,12,121,0,309,188,24,24,335027,106521,16.3,19.9,53.5,39.8,24.6,2,3,8,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Médio Araguaia,Leste,conservador,2035,168038,25951,3736,61,28,12,121,0,319,198,24,24,343313,109442,16.6,19.9,53.5,40.4,24.8,2,3,8,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Médio Araguaia,Leste,conservador,2036,171698,27193,4014,61,28,12,121,0,324,203,24,24,351637,112400,16.8,20,53.5,41.1,25,2,3,8,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Médio Araguaia,Leste,conservador,2037,175341,28495,4308,62,29,13,121,0,333,212,25,25,360004,115402,17,20.1,53.5,41.8,25.3,2,3,8,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Médio Araguaia,Leste,conservador,2038,178964,29862,4622,63,30,14,121,0,341,220,25,25,368414,118448,17.2,20.2,53.5,42.6,25.4,2,3,8,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Médio Araguaia,Leste,conservador,2039,182569,31288,4951,64,31,14,121,0,348,227,25,25,376867,121535,17.4,20.3,53.6,43.3,25.5,2,3,8,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Médio Araguaia,Leste,conservador,2040,186149,32763,5299,67,34,15,121,0,356,235,26,26,385333,124651,17.7,20.5,53.6,44.1,25.7,2,3,8,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Médio Araguaia,Leste,conservador,2041,189708,34270,5664,67,34,15,121,0,365,244,27,27,393801,127781,17.8,20.7,53.6,44.9,26,2,4,8,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Médio Araguaia,Leste,provavel,2026,135065,16404,1986,50,17,10,121,0,252,131,19,19,270379,84182,14.3,18.9,53.3,34.7,22.3,1,2,8,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Médio Araguaia,Leste,provavel,2027,139754,17476,2139,51,18,11,121,0,262,141,20,20,280393,87531,14.6,19,53.3,35.3,23.3,2,2,8,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Médio Araguaia,Leste,provavel,2028,144506,18589,2306,52,19,11,121,0,269,148,20,20,290577,90949,14.9,19.1,53.3,36,23.2,1,3,8,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Médio Araguaia,Leste,provavel,2029,149318,19743,2485,53,20,11,121,0,280,159,21,21,300922,94431,15.2,19.3,53.4,36.6,23.4,2,2,8,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Médio Araguaia,Leste,provavel,2030,154186,20937,2685,56,23,12,121,0,289,168,22,22,311419,97976,15.6,19.4,53.4,37.3,23.7,2,3,8,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Médio Araguaia,Leste,provavel,2031,159098,22176,2904,56,23,12,121,0,299,178,24,24,322056,101585,15.8,19.8,53.4,38,24.2,2,3,8,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Médio Araguaia,Leste,provavel,2032,164030,23456,3142,58,25,12,121,0,308,187,24,24,332780,105236,16.1,19.8,53.4,38.7,24.3,2,3,8,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Médio Araguaia,Leste,provavel,2033,168978,24775,3396,61,28,12,121,0,320,199,24,24,343581,108931,16.5,19.9,53.5,39.4,24.5,2,3,8,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Médio Araguaia,Leste,provavel,2034,173939,26135,3671,62,29,13,121,0,328,207,25,25,354459,112667,16.7,20.1,53.5,40.1,24.5,2,3,8,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Médio Araguaia,Leste,provavel,2035,178906,27546,3967,64,31,14,121,0,339,218,25,25,365412,116449,17,20.2,53.5,40.9,24.5,2,3,8,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Médio Araguaia,Leste,provavel,2036,183872,29022,4284,65,32,14,121,0,349,228,25,25,376444,120286,17.3,20.3,53.6,41.6,24.5,2,4,8,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Médio Araguaia,Leste,provavel,2037,188826,30574,4623,67,34,16,121,0,359,238,26,26,387550,124182,17.6,20.4,53.6,42.3,24.7,2,4,8,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Médio Araguaia,Leste,provavel,2038,193768,32201,4983,69,36,16,121,0,368,247,26,26,398727,128135,17.9,20.5,53.6,43.1,24.7,2,4,8,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Médio Araguaia,Leste,provavel,2039,198688,33899,5364,71,38,16,121,0,380,259,29,29,409949,132135,18.1,20.9,53.7,43.9,25.1,2,4,8,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Médio Araguaia,Leste,provavel,2040,203579,35658,5767,72,39,16,121,0,389,268,29,29,421197,136174,18.4,21,53.7,44.7,25.1,2,4,8,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Médio Araguaia,Leste,provavel,2041,208444,37461,6192,73,40,16,121,0,398,277,29,29,432452,140237,18.6,21.1,53.7,45.5,25.2,2,4,8,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Médio Norte Matogrossense,Centro Norte,acelerado,2026,274377,34781,4208,98,32,15,353,23,508,173,37,23,551080,172244,13.8,19.1,53.7,33.7,22.1,2,1,10,TRUE,FALSE,8,Prioridade 2 — Alta,2,Alto
+Médio Norte Matogrossense,Centro Norte,acelerado,2027,277927,36240,4433,99,33,16,353,23,518,182,37,23,559470,175331,13.8,19.2,53.7,34,20.6,1,2,10,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Médio Norte Matogrossense,Centro Norte,acelerado,2028,281454,37714,4675,99,33,16,353,23,527,191,39,25,567837,178418,13.8,19.4,53.8,34.4,20.7,2,1,10,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Médio Norte Matogrossense,Centro Norte,acelerado,2029,284959,39205,4937,100,34,16,353,23,532,196,38,24,576186,181508,13.8,19.3,53.8,34.8,20.6,2,1,10,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Médio Norte Matogrossense,Centro Norte,acelerado,2030,288446,40714,5221,102,36,16,353,23,540,204,39,25,584522,184604,13.8,19.5,53.8,35.2,20.7,2,1,10,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Médio Norte Matogrossense,Centro Norte,acelerado,2031,291887,42240,5532,101,35,15,353,23,548,213,39,25,592795,187690,13.8,19.5,53.8,35.6,20.6,2,1,10,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Médio Norte Matogrossense,Centro Norte,acelerado,2032,295262,43781,5863,103,37,15,353,23,557,223,40,26,600967,190755,13.9,19.7,53.8,36,20.6,1,2,10,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Médio Norte Matogrossense,Centro Norte,acelerado,2033,298568,45336,6213,104,38,15,353,23,564,232,41,27,609026,193795,13.9,19.9,53.9,36.5,20.5,1,2,10,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Médio Norte Matogrossense,Centro Norte,acelerado,2034,301807,46903,6588,105,39,16,353,23,570,240,40,27,616976,196813,13.9,19.9,53.9,36.9,20.3,1,2,10,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Médio Norte Matogrossense,Centro Norte,acelerado,2035,304980,48501,6985,106,40,16,353,23,577,249,42,29,624846,199820,13.9,20.1,53.9,37.4,20.4,1,2,10,TRUE,FALSE,5,Prioridade 2 — Alta,2,Alto
+Médio Norte Matogrossense,Centro Norte,acelerado,2036,308083,50155,7402,107,41,17,353,23,585,259,43,30,632652,202840,13.9,20.3,53.9,37.9,20.4,1,2,10,TRUE,FALSE,5,Prioridade 2 — Alta,2,Alto
+Médio Norte Matogrossense,Centro Norte,acelerado,2037,311108,51875,7845,108,43,17,353,23,591,268,43,30,640400,205876,13.9,20.4,53.9,38.4,20.4,1,2,10,TRUE,FALSE,5,Prioridade 2 — Alta,2,Alto
+Médio Norte Matogrossense,Centro Norte,acelerado,2038,314060,53670,8306,110,45,17,353,23,597,277,43,30,648104,208936,13.9,20.4,54,38.9,20.4,1,2,10,TRUE,FALSE,5,Prioridade 2 — Alta,2,Alto
+Médio Norte Matogrossense,Centro Norte,acelerado,2039,316935,55521,8785,110,46,18,353,23,605,288,44,31,655736,212005,13.9,20.6,54,39.5,20.4,1,2,10,TRUE,FALSE,5,Prioridade 2 — Alta,2,Alto
+Médio Norte Matogrossense,Centro Norte,acelerado,2040,319728,57413,9285,113,49,19,353,23,611,298,43,31,663268,215064,13.9,20.7,54,40,20.5,1,2,10,TRUE,FALSE,5,Prioridade 2 — Alta,2,Alto
+Médio Norte Matogrossense,Centro Norte,acelerado,2041,322453,59319,9806,113,50,19,353,23,618,309,44,32,670692,218102,13.9,20.8,54,40.6,20.6,1,2,10,TRUE,FALSE,5,Prioridade 2 — Alta,2,Alto
+Médio Norte Matogrossense,Centro Norte,conservador,2026,274377,34781,4208,98,32,15,353,23,508,173,37,23,551080,172244,13.8,19.1,53.7,33.7,22.1,2,1,10,TRUE,FALSE,8,Prioridade 2 — Alta,2,Alto
+Médio Norte Matogrossense,Centro Norte,conservador,2027,277829,36264,4436,98,32,15,353,23,517,179,37,23,559319,175301,13.8,19.1,53.7,34.1,20.9,1,2,10,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Médio Norte Matogrossense,Centro Norte,conservador,2028,281236,37763,4680,100,34,16,353,23,525,184,38,24,567495,178346,13.9,19.3,53.7,34.5,21.1,2,1,10,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Médio Norte Matogrossense,Centro Norte,conservador,2029,284600,39281,4944,100,34,16,353,23,532,189,39,25,575615,181386,14,19.4,53.8,35,21.1,2,1,10,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Médio Norte Matogrossense,Centro Norte,conservador,2030,287920,40817,5235,101,35,16,353,23,540,195,39,25,583679,184418,14,19.4,53.8,35.4,21.3,2,1,10,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Médio Norte Matogrossense,Centro Norte,conservador,2031,291174,42372,5549,101,35,15,353,23,548,200,39,25,591640,187431,14.1,19.5,53.8,35.9,21.2,2,0,10,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Médio Norte Matogrossense,Centro Norte,conservador,2032,294338,43945,5888,102,36,16,353,23,554,204,39,24,599462,190413,14.1,19.4,53.9,36.3,21.1,2,0,10,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Médio Norte Matogrossense,Centro Norte,conservador,2033,297406,45531,6242,103,37,16,353,23,561,209,40,25,607120,193358,14.2,19.6,53.9,36.9,21.4,1,1,10,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Médio Norte Matogrossense,Centro Norte,conservador,2034,300385,47129,6619,105,39,16,353,23,567,214,40,25,614627,196264,14.3,19.6,53.9,37.4,21.4,1,1,10,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Médio Norte Matogrossense,Centro Norte,conservador,2035,303274,48760,7023,107,41,18,353,23,575,222,40,25,622012,199153,14.3,19.7,53.9,37.9,21.5,2,0,10,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Médio Norte Matogrossense,Centro Norte,conservador,2036,306069,50449,7448,106,40,18,353,23,581,228,41,26,629293,202042,14.3,19.8,53.9,38.4,21.8,2,1,10,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Médio Norte Matogrossense,Centro Norte,conservador,2037,308766,52205,7897,107,41,18,353,23,587,234,41,26,636478,204937,14.4,19.9,53.9,39,21.9,2,1,10,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Médio Norte Matogrossense,Centro Norte,conservador,2038,311364,54033,8361,109,43,19,353,23,595,242,41,26,643570,207842,14.4,19.9,54,39.6,22,2,1,10,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Médio Norte Matogrossense,Centro Norte,conservador,2039,313869,55923,8847,110,44,20,353,23,601,248,43,28,650567,210750,14.5,20.2,54,40.2,22.2,2,1,10,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Médio Norte Matogrossense,Centro Norte,conservador,2040,316276,57855,9357,111,45,19,353,23,606,253,43,28,657434,213644,14.5,20.2,54,40.8,22.3,2,1,10,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Médio Norte Matogrossense,Centro Norte,conservador,2041,318592,59792,9883,112,46,19,353,23,614,261,43,28,664142,216495,14.5,20.3,54,41.5,22.4,1,2,10,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Médio Norte Matogrossense,Centro Norte,provavel,2026,274377,34781,4208,98,32,15,353,23,508,173,37,23,551080,172244,13.8,19.1,53.7,33.7,22.1,2,1,10,TRUE,FALSE,8,Prioridade 2 — Alta,2,Alto
+Médio Norte Matogrossense,Centro Norte,provavel,2027,277543,36211,4430,99,33,16,353,23,517,179,37,23,558722,175107,13.8,19.1,53.7,34,20.9,1,2,10,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Médio Norte Matogrossense,Centro Norte,provavel,2028,280673,37650,4664,99,33,16,353,23,525,186,38,24,566313,177957,13.8,19.3,53.8,34.4,20.8,2,1,10,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Médio Norte Matogrossense,Centro Norte,provavel,2029,283769,39108,4923,100,34,15,353,23,530,189,38,24,573863,180807,13.8,19.3,53.8,34.8,20.7,2,1,10,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Médio Norte Matogrossense,Centro Norte,provavel,2030,286832,40579,5205,101,35,16,353,23,536,194,38,24,581367,183650,13.8,19.3,53.8,35.2,20.7,2,0,10,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Médio Norte Matogrossense,Centro Norte,provavel,2031,289837,42066,5507,101,35,16,353,23,545,202,39,25,588786,186477,13.8,19.5,53.8,35.6,20.9,1,2,10,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Médio Norte Matogrossense,Centro Norte,provavel,2032,292756,43569,5836,103,37,16,353,23,551,207,39,25,596066,189273,13.9,19.5,53.8,36,20.9,2,0,10,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Médio Norte Matogrossense,Centro Norte,provavel,2033,295590,45079,6180,104,38,17,353,23,557,212,40,26,603193,192028,13.9,19.7,53.8,36.5,21,2,0,10,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Médio Norte Matogrossense,Centro Norte,provavel,2034,298338,46602,6544,104,38,15,353,23,563,218,40,26,610183,194752,13.9,19.7,53.9,36.9,20.9,1,2,10,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Médio Norte Matogrossense,Centro Norte,provavel,2035,301002,48152,6934,105,39,16,353,23,569,224,40,26,617049,197454,13.9,19.8,53.9,37.4,20.8,1,2,10,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Médio Norte Matogrossense,Centro Norte,provavel,2036,303573,49753,7345,106,40,16,353,23,575,230,41,27,623805,200154,13.9,19.9,53.9,37.9,20.9,1,2,10,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Médio Norte Matogrossense,Centro Norte,provavel,2037,306046,51419,7777,108,42,17,353,23,581,236,42,28,630462,202855,13.9,20,53.9,38.4,20.9,1,2,10,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Médio Norte Matogrossense,Centro Norte,provavel,2038,308423,53152,8223,107,42,17,353,23,588,244,43,29,637026,205562,13.9,20.2,53.9,39,21,1,2,10,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Médio Norte Matogrossense,Centro Norte,provavel,2039,310702,54937,8693,108,43,17,353,23,594,250,42,28,643474,208266,13.9,20.2,54,39.5,21,1,2,10,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Médio Norte Matogrossense,Centro Norte,provavel,2040,312883,56759,9181,109,45,18,353,23,600,257,43,29,649788,210950,13.9,20.3,54,40.1,21,1,2,10,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Médio Norte Matogrossense,Centro Norte,provavel,2041,314966,58582,9684,111,47,18,353,23,604,263,42,28,655920,213582,13.9,20.3,54,40.7,21,1,2,10,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Noroeste Matogrossense,Centro Noroeste,acelerado,2026,145351,19724,2387,53,18,8,142,0,271,129,20,20,293557,92351,14.8,18.8,52.4,33.4,22.7,0,4,7,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Noroeste Matogrossense,Centro Noroeste,acelerado,2027,144608,20243,2476,53,18,8,142,0,271,129,20,20,292831,92406,14.6,18.8,52.4,33.6,20,0,2,7,TRUE,FALSE,9,Prioridade 3 — Moderada,3,Moderado
+Noroeste Matogrossense,Centro Noroeste,acelerado,2028,143749,20736,2569,53,18,8,142,0,270,128,20,20,291859,92379,14.4,18.9,52.3,33.7,19.7,0,2,7,TRUE,FALSE,9,Prioridade 3 — Moderada,3,Moderado
+Noroeste Matogrossense,Centro Noroeste,acelerado,2029,142776,21205,2669,51,16,8,142,0,269,127,21,21,290645,92270,14.1,19,52.4,34,19.6,0,2,7,TRUE,FALSE,9,Prioridade 3 — Moderada,3,Moderado
+Noroeste Matogrossense,Centro Noroeste,acelerado,2030,141691,21656,2777,51,16,8,142,0,268,126,19,19,289201,92090,13.9,18.7,52.4,34.2,19.2,0,2,7,TRUE,FALSE,11,Prioridade 3 — Moderada,3,Moderado
+Noroeste Matogrossense,Centro Noroeste,acelerado,2031,140483,22078,2890,48,13,7,142,0,266,124,19,19,287493,91822,13.6,18.7,52.4,34.5,18.8,0,2,7,TRUE,FALSE,11,Prioridade 3 — Moderada,3,Moderado
+Noroeste Matogrossense,Centro Noroeste,acelerado,2032,139140,22471,3010,50,15,9,142,0,266,124,19,19,285501,91458,13.5,18.7,52.4,34.7,18.7,0,2,7,TRUE,FALSE,11,Prioridade 3 — Moderada,3,Moderado
+Noroeste Matogrossense,Centro Noroeste,acelerado,2033,137663,22837,3131,50,15,9,142,0,262,120,19,19,283227,90999,13.2,18.7,52.4,35,18.4,0,2,7,TRUE,FALSE,12,Prioridade 3 — Moderada,3,Moderado
+Noroeste Matogrossense,Centro Noroeste,acelerado,2034,136058,23171,3255,50,15,9,142,0,261,119,19,19,280676,90449,13,18.7,52.4,35.3,18.2,0,2,7,TRUE,FALSE,12,Prioridade 3 — Moderada,3,Moderado
+Noroeste Matogrossense,Centro Noroeste,acelerado,2035,134329,23485,3382,49,14,8,142,0,258,116,19,19,277868,89815,12.7,18.7,52.4,35.6,18,0,2,7,TRUE,FALSE,13,Prioridade 3 — Moderada,3,Moderado
+Noroeste Matogrossense,Centro Noroeste,acelerado,2036,132479,23786,3511,48,13,7,142,0,256,114,18,18,274823,89110,12.5,18.6,52.3,35.9,17.7,0,2,7,TRUE,FALSE,13,Prioridade 3 — Moderada,3,Moderado
+Noroeste Matogrossense,Centro Noroeste,acelerado,2037,130508,24077,3642,48,13,7,142,0,253,111,18,18,271539,88334,12.2,18.6,52.3,36.2,17.7,0,2,7,TRUE,FALSE,13,Prioridade 3 — Moderada,3,Moderado
+Noroeste Matogrossense,Centro Noroeste,acelerado,2038,128425,24360,3770,45,11,5,142,0,249,107,18,18,268040,87491,11.9,18.6,52.3,36.6,17.6,0,2,7,TRUE,FALSE,13,Prioridade 3 — Moderada,3,Moderado
+Noroeste Matogrossense,Centro Noroeste,acelerado,2039,126232,24625,3896,45,11,5,142,0,245,103,18,18,264314,86575,11.7,18.5,52.3,37,17.5,0,2,7,TRUE,FALSE,13,Prioridade 3 — Moderada,3,Moderado
+Noroeste Matogrossense,Centro Noroeste,acelerado,2040,123940,24864,4020,45,11,5,142,0,241,99,18,18,260372,85587,11.4,18.5,52.3,37.4,17.6,0,2,7,TRUE,FALSE,13,Prioridade 3 — Moderada,3,Moderado
+Noroeste Matogrossense,Centro Noroeste,acelerado,2041,121557,25063,4141,45,11,5,142,0,238,96,18,18,256213,84517,11.2,18.5,52.3,37.8,17.6,0,2,7,TRUE,FALSE,13,Prioridade 3 — Moderada,3,Moderado
+Noroeste Matogrossense,Centro Noroeste,conservador,2026,145351,19724,2387,53,18,8,142,0,271,129,20,20,293557,92351,14.8,18.8,52.4,33.4,22.7,0,4,7,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Noroeste Matogrossense,Centro Noroeste,conservador,2027,145675,20383,2493,53,18,8,142,0,273,131,20,20,294983,93080,14.8,18.9,52.4,33.7,20.3,0,2,7,TRUE,FALSE,9,Prioridade 3 — Moderada,3,Moderado
+Noroeste Matogrossense,Centro Noroeste,conservador,2028,145945,21034,2608,53,18,8,142,0,275,133,20,20,296295,93773,14.7,18.9,52.4,34,20.2,0,2,7,TRUE,FALSE,9,Prioridade 3 — Moderada,3,Moderado
+Noroeste Matogrossense,Centro Noroeste,conservador,2029,146164,21685,2729,53,18,8,142,0,276,134,21,21,297513,94442,14.6,19,52.4,34.4,20.2,0,2,7,TRUE,FALSE,9,Prioridade 3 — Moderada,3,Moderado
+Noroeste Matogrossense,Centro Noroeste,conservador,2030,146332,22329,2865,53,18,8,142,0,275,133,21,21,298629,95076,14.6,19,52.4,34.8,20.3,0,2,7,TRUE,FALSE,9,Prioridade 3 — Moderada,3,Moderado
+Noroeste Matogrossense,Centro Noroeste,conservador,2031,146441,22967,3008,51,16,8,142,0,278,136,21,21,299627,95674,14.4,19.1,52.4,35.2,20.1,0,2,7,TRUE,FALSE,11,Prioridade 3 — Moderada,3,Moderado
+Noroeste Matogrossense,Centro Noroeste,conservador,2032,146475,23602,3161,51,16,8,142,0,279,137,21,21,300484,96232,14.3,19.1,52.4,35.5,20,0,2,7,TRUE,FALSE,11,Prioridade 3 — Moderada,3,Moderado
+Noroeste Matogrossense,Centro Noroeste,conservador,2033,146439,24227,3322,53,18,10,142,0,279,137,21,21,301200,96746,14.3,19.1,52.4,36,20.2,0,2,7,TRUE,FALSE,11,Prioridade 3 — Moderada,3,Moderado
+Noroeste Matogrossense,Centro Noroeste,conservador,2034,146335,24846,3489,53,18,10,142,0,280,138,19,19,301781,97216,14.2,18.9,52.4,36.4,19.8,0,2,7,TRUE,FALSE,12,Prioridade 3 — Moderada,3,Moderado
+Noroeste Matogrossense,Centro Noroeste,conservador,2035,146162,25465,3668,53,18,10,142,0,280,138,19,19,302235,97653,14.1,18.9,52.4,36.8,19.8,0,2,7,TRUE,FALSE,12,Prioridade 3 — Moderada,3,Moderado
+Noroeste Matogrossense,Centro Noroeste,conservador,2036,145925,26102,3853,50,15,9,142,0,282,140,19,19,302592,98070,13.9,18.9,52.4,37.3,19.9,0,2,7,TRUE,FALSE,12,Prioridade 3 — Moderada,3,Moderado
+Noroeste Matogrossense,Centro Noroeste,conservador,2037,145622,26756,4047,51,16,9,142,0,280,138,19,19,302849,98468,13.9,18.9,52.4,37.8,20,0,2,7,TRUE,FALSE,12,Prioridade 3 — Moderada,3,Moderado
+Noroeste Matogrossense,Centro Noroeste,conservador,2038,145251,27431,4244,51,16,9,142,0,280,138,19,19,303006,98850,13.7,18.9,52.4,38.2,20,0,2,7,TRUE,FALSE,13,Prioridade 3 — Moderada,3,Moderado
+Noroeste Matogrossense,Centro Noroeste,conservador,2039,144821,28120,4449,51,16,9,142,0,281,139,19,19,303073,99212,13.6,19,52.4,38.8,20,0,2,7,TRUE,FALSE,13,Prioridade 3 — Moderada,3,Moderado
+Noroeste Matogrossense,Centro Noroeste,conservador,2040,144327,28810,4660,51,16,9,142,0,282,140,20,20,303021,99543,13.5,19.1,52.4,39.3,20.2,0,2,7,TRUE,FALSE,13,Prioridade 3 — Moderada,3,Moderado
+Noroeste Matogrossense,Centro Noroeste,conservador,2041,143781,29491,4875,51,16,9,142,0,280,138,20,20,302862,99837,13.4,19.1,52.5,39.9,20.3,0,2,7,TRUE,FALSE,13,Prioridade 3 — Moderada,3,Moderado
+Noroeste Matogrossense,Centro Noroeste,provavel,2026,145351,19724,2387,53,18,8,142,0,271,129,20,20,293557,92351,14.8,18.8,52.4,33.4,22.7,0,4,7,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Noroeste Matogrossense,Centro Noroeste,provavel,2027,144542,20233,2475,53,18,8,142,0,271,129,20,20,292696,92363,14.6,18.8,52.4,33.5,20.1,0,2,7,TRUE,FALSE,9,Prioridade 3 — Moderada,3,Moderado
+Noroeste Matogrossense,Centro Noroeste,provavel,2028,143682,20724,2567,53,18,8,142,0,271,129,20,20,291721,92333,14.4,18.9,52.3,33.8,19.8,0,2,7,TRUE,FALSE,10,Prioridade 3 — Moderada,3,Moderado
+Noroeste Matogrossense,Centro Noroeste,provavel,2029,142771,21204,2669,51,16,8,142,0,270,128,21,21,290634,92269,14.1,19,52.4,34,19.7,0,2,7,TRUE,FALSE,11,Prioridade 3 — Moderada,3,Moderado
+Noroeste Matogrossense,Centro Noroeste,provavel,2030,141810,21669,2780,51,16,8,142,0,269,127,19,19,289439,92163,13.9,18.7,52.4,34.2,19.2,0,2,7,TRUE,FALSE,12,Prioridade 3 — Moderada,3,Moderado
+Noroeste Matogrossense,Centro Noroeste,provavel,2031,140792,22122,2897,48,13,7,142,0,269,127,19,19,288120,92017,13.6,18.7,52.4,34.5,19.2,0,2,7,TRUE,FALSE,12,Prioridade 3 — Moderada,3,Moderado
+Noroeste Matogrossense,Centro Noroeste,provavel,2032,139704,22559,3021,49,14,8,142,0,265,123,19,19,286654,91825,13.5,18.7,52.4,34.7,19.1,0,2,7,TRUE,FALSE,12,Prioridade 3 — Moderada,3,Moderado
+Noroeste Matogrossense,Centro Noroeste,provavel,2033,138548,22980,3151,50,15,9,142,0,263,121,19,19,285042,91581,13.3,18.7,52.4,35.1,19,0,2,7,TRUE,FALSE,12,Prioridade 3 — Moderada,3,Moderado
+Noroeste Matogrossense,Centro Noroeste,provavel,2034,137327,23383,3283,50,15,9,142,0,263,121,19,19,283285,91288,13.1,18.7,52.4,35.4,18.8,0,2,7,TRUE,FALSE,13,Prioridade 3 — Moderada,3,Moderado
+Noroeste Matogrossense,Centro Noroeste,provavel,2035,136046,23779,3423,49,14,8,142,0,261,119,19,19,281412,90959,12.9,18.7,52.4,35.7,18.6,0,2,7,TRUE,FALSE,13,Prioridade 3 — Moderada,3,Moderado
+Noroeste Matogrossense,Centro Noroeste,provavel,2036,134705,24179,3569,49,14,8,142,0,260,118,18,18,279432,90603,12.6,18.6,52.4,36.1,18.4,0,2,7,TRUE,FALSE,13,Prioridade 3 — Moderada,3,Moderado
+Noroeste Matogrossense,Centro Noroeste,provavel,2037,133302,24586,3718,48,13,7,142,0,256,114,18,18,277344,90218,12.4,18.6,52.4,36.5,18.3,0,2,7,TRUE,FALSE,13,Prioridade 3 — Moderada,3,Moderado
+Noroeste Matogrossense,Centro Noroeste,provavel,2038,131842,25000,3869,47,12,5,142,0,256,114,18,18,275161,89812,12.2,18.6,52.4,36.8,18.3,0,2,7,TRUE,FALSE,13,Prioridade 3 — Moderada,3,Moderado
+Noroeste Matogrossense,Centro Noroeste,provavel,2039,130327,25416,4021,46,12,5,142,0,251,109,18,18,272877,89377,12,18.6,52.3,37.3,18.3,0,2,7,TRUE,FALSE,13,Prioridade 3 — Moderada,3,Moderado
+Noroeste Matogrossense,Centro Noroeste,provavel,2040,128760,25821,4177,46,12,5,142,0,252,110,18,18,270486,88909,11.8,18.6,52.3,37.7,18.3,0,2,7,TRUE,FALSE,13,Prioridade 3 — Moderada,3,Moderado
+Noroeste Matogrossense,Centro Noroeste,provavel,2041,127142,26204,4331,46,12,5,142,0,248,106,18,18,267971,88392,11.6,18.6,52.3,38.2,18.3,0,2,7,TRUE,FALSE,13,Prioridade 3 — Moderada,3,Moderado
+Norte Araguaia Karajá,Leste,acelerado,2026,27405,3574,432,11,3,2,32,0,52,20,6,6,55168,17292,11.9,17.3,52.3,34.6,19.4,0,0,5,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Norte Araguaia Karajá,Leste,acelerado,2027,27788,3734,456,11,3,2,32,0,54,22,6,6,56078,17626,11.9,17.4,52.3,35,18.3,0,1,5,TRUE,FALSE,13,Prioridade 4 — Monitoramento,4,Baixo
+Norte Araguaia Karajá,Leste,acelerado,2028,28156,3894,484,11,3,2,32,0,54,22,6,6,56958,17953,11.9,17.4,52.3,35.4,18.3,0,1,5,TRUE,FALSE,13,Prioridade 4 — Monitoramento,4,Baixo
+Norte Araguaia Karajá,Leste,acelerado,2029,28512,4058,510,11,3,2,32,0,55,23,6,6,57822,18277,11.8,17.4,52.4,35.8,18.3,0,1,5,TRUE,FALSE,13,Prioridade 4 — Monitoramento,4,Baixo
+Norte Araguaia Karajá,Leste,acelerado,2030,28848,4220,542,12,4,3,32,0,56,24,6,6,58646,18590,11.9,17.4,52.4,36.3,18.4,0,1,5,TRUE,FALSE,13,Prioridade 4 — Monitoramento,4,Baixo
+Norte Araguaia Karajá,Leste,acelerado,2031,29164,4382,574,12,4,3,32,0,56,24,7,7,59433,18892,11.9,17.6,52.4,36.8,18.6,0,1,5,TRUE,FALSE,13,Prioridade 4 — Monitoramento,4,Baixo
+Norte Araguaia Karajá,Leste,acelerado,2032,29456,4545,608,12,4,3,32,0,58,26,7,7,60177,19183,11.8,17.6,52.4,37.2,18.6,0,1,5,TRUE,FALSE,12,Prioridade 3 — Moderada,3,Moderado
+Norte Araguaia Karajá,Leste,acelerado,2033,29719,4706,646,13,5,3,32,0,59,27,7,7,60864,19457,11.9,17.6,52.4,37.7,18.7,0,2,5,TRUE,FALSE,11,Prioridade 3 — Moderada,3,Moderado
+Norte Araguaia Karajá,Leste,acelerado,2034,29954,4864,683,13,5,3,32,0,59,27,7,7,61497,19713,11.8,17.6,52.4,38.2,18.7,0,2,5,TRUE,FALSE,10,Prioridade 3 — Moderada,3,Moderado
+Norte Araguaia Karajá,Leste,acelerado,2035,30158,5023,724,13,5,3,32,0,59,27,7,7,62073,19954,11.8,17.6,52.4,38.7,18.7,0,2,5,TRUE,FALSE,8,Prioridade 3 — Moderada,3,Moderado
+Norte Araguaia Karajá,Leste,acelerado,2036,30332,5184,766,13,5,3,32,0,60,28,7,7,62596,20182,11.8,17.6,52.4,39.2,18.8,0,2,5,TRUE,FALSE,8,Prioridade 3 — Moderada,3,Moderado
+Norte Araguaia Karajá,Leste,acelerado,2037,30470,5346,810,13,5,3,32,0,60,28,7,7,63055,20391,11.7,17.6,52.4,39.7,18.8,0,3,5,TRUE,FALSE,9,Prioridade 3 — Moderada,3,Moderado
+Norte Araguaia Karajá,Leste,acelerado,2038,30575,5513,853,13,5,3,32,0,62,30,7,7,63458,20587,11.6,17.6,52.4,40.2,18.9,0,3,5,TRUE,FALSE,9,Prioridade 3 — Moderada,3,Moderado
+Norte Araguaia Karajá,Leste,acelerado,2039,30647,5678,897,13,5,3,32,0,62,30,7,7,63797,20765,11.6,17.6,52.4,40.7,19,0,3,5,TRUE,FALSE,8,Prioridade 3 — Moderada,3,Moderado
+Norte Araguaia Karajá,Leste,acelerado,2040,30678,5840,944,13,5,3,32,0,61,29,7,7,64057,20919,11.5,17.6,52.4,41.3,19.2,0,3,5,TRUE,FALSE,7,Prioridade 3 — Moderada,3,Moderado
+Norte Araguaia Karajá,Leste,acelerado,2041,30675,5996,992,12,4,2,32,0,61,29,7,7,64245,21050,11.4,17.6,52.4,41.9,19.2,0,3,5,TRUE,FALSE,7,Prioridade 3 — Moderada,3,Moderado
+Norte Araguaia Karajá,Leste,conservador,2026,27405,3574,432,11,3,2,32,0,52,20,6,6,55168,17292,11.9,17.3,52.3,34.6,19.4,0,0,5,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Norte Araguaia Karajá,Leste,conservador,2027,27728,3726,456,11,3,2,32,0,54,22,6,6,55956,17588,11.9,17.3,52.3,35,18.6,0,0,5,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Norte Araguaia Karajá,Leste,conservador,2028,28041,3878,480,11,3,2,32,0,55,23,6,6,56727,17881,11.9,17.4,52.3,35.4,18.7,0,0,5,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Norte Araguaia Karajá,Leste,conservador,2029,28351,4035,508,11,3,2,32,0,55,23,6,6,57495,18175,12,17.4,52.3,35.9,18.7,0,1,5,TRUE,FALSE,13,Prioridade 4 — Monitoramento,4,Baixo
+Norte Araguaia Karajá,Leste,conservador,2030,28654,4191,537,11,3,2,32,0,56,24,6,6,58251,18465,12,17.4,52.4,36.4,18.9,0,1,5,TRUE,FALSE,13,Prioridade 4 — Monitoramento,4,Baixo
+Norte Araguaia Karajá,Leste,conservador,2031,28949,4350,569,12,4,3,32,0,56,24,6,6,58996,18754,12,17.4,52.4,36.9,18.9,0,1,5,TRUE,FALSE,13,Prioridade 4 — Monitoramento,4,Baixo
+Norte Araguaia Karajá,Leste,conservador,2032,29231,4511,604,12,4,3,32,0,57,25,6,6,59719,19036,12.1,17.4,52.4,37.4,19,0,1,5,TRUE,FALSE,13,Prioridade 4 — Monitoramento,4,Baixo
+Norte Araguaia Karajá,Leste,conservador,2033,29504,4671,640,12,4,3,32,0,58,26,7,7,60424,19314,12.1,17.6,52.4,37.9,19.4,0,1,5,TRUE,FALSE,13,Prioridade 4 — Monitoramento,4,Baixo
+Norte Araguaia Karajá,Leste,conservador,2034,29764,4834,679,12,4,3,32,0,59,27,7,7,61108,19589,12.1,17.6,52.4,38.5,19.5,0,1,5,TRUE,FALSE,13,Prioridade 4 — Monitoramento,4,Baixo
+Norte Araguaia Karajá,Leste,conservador,2035,30013,4999,720,12,4,3,32,0,60,28,7,7,61774,19858,12.1,17.6,52.4,39,19.6,0,1,5,TRUE,FALSE,13,Prioridade 4 — Monitoramento,4,Baixo
+Norte Araguaia Karajá,Leste,conservador,2036,30251,5170,764,13,5,3,32,0,61,29,7,7,62429,20127,12.2,17.6,52.4,39.6,19.8,0,1,5,TRUE,FALSE,13,Prioridade 4 — Monitoramento,4,Baixo
+Norte Araguaia Karajá,Leste,conservador,2037,30475,5348,810,13,5,3,32,0,61,29,7,7,63065,20395,12.2,17.6,52.4,40.1,20,0,1,5,TRUE,FALSE,13,Prioridade 4 — Monitoramento,4,Baixo
+Norte Araguaia Karajá,Leste,conservador,2038,30688,5533,856,13,5,3,32,0,60,28,7,7,63691,20663,12.2,17.6,52.4,40.8,20.1,0,1,5,TRUE,FALSE,12,Prioridade 3 — Moderada,3,Moderado
+Norte Araguaia Karajá,Leste,conservador,2039,30888,5722,905,13,5,3,32,0,61,29,7,7,64298,20928,12.2,17.6,52.4,41.3,20.2,0,1,5,TRUE,FALSE,12,Prioridade 3 — Moderada,3,Moderado
+Norte Araguaia Karajá,Leste,conservador,2040,31074,5915,956,13,5,3,32,0,61,29,7,7,64883,21189,12.2,17.6,52.4,42,20.4,0,1,5,TRUE,FALSE,11,Prioridade 3 — Moderada,3,Moderado
+Norte Araguaia Karajá,Leste,conservador,2041,31249,6109,1010,13,5,3,32,0,62,30,7,7,65449,21444,12.2,17.6,52.4,42.6,20.6,0,1,5,TRUE,FALSE,12,Prioridade 3 — Moderada,3,Moderado
+Norte Araguaia Karajá,Leste,provavel,2026,27405,3574,432,11,3,2,32,0,52,20,6,6,55168,17292,11.9,17.3,52.3,34.6,19.4,0,0,5,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Norte Araguaia Karajá,Leste,provavel,2027,27683,3719,455,11,3,2,32,0,54,22,6,6,55865,17558,11.8,17.4,52.3,35,18.5,0,0,5,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Norte Araguaia Karajá,Leste,provavel,2028,27954,3867,480,11,3,2,32,0,54,22,6,6,56551,17826,11.8,17.4,52.3,35.4,18.5,0,1,5,TRUE,FALSE,13,Prioridade 4 — Monitoramento,4,Baixo
+Norte Araguaia Karajá,Leste,provavel,2029,28216,4015,506,11,3,2,32,0,55,23,6,6,57221,18088,11.8,17.4,52.3,35.8,18.5,0,1,5,TRUE,FALSE,13,Prioridade 4 — Monitoramento,4,Baixo
+Norte Araguaia Karajá,Leste,provavel,2030,28470,4165,535,12,4,3,32,0,55,23,6,6,57877,18347,11.8,17.4,52.4,36.2,18.6,0,1,5,TRUE,FALSE,13,Prioridade 4 — Monitoramento,4,Baixo
+Norte Araguaia Karajá,Leste,provavel,2031,28715,4316,565,12,4,3,32,0,55,23,6,6,58520,18603,11.8,17.4,52.4,36.6,18.7,0,1,5,TRUE,FALSE,13,Prioridade 4 — Monitoramento,4,Baixo
+Norte Araguaia Karajá,Leste,provavel,2032,28944,4466,599,12,4,3,32,0,56,24,7,7,59132,18850,11.8,17.5,52.4,37.1,18.9,0,1,5,TRUE,FALSE,13,Prioridade 4 — Monitoramento,4,Baixo
+Norte Araguaia Karajá,Leste,provavel,2033,29159,4617,632,12,4,3,32,0,58,26,7,7,59718,19089,11.8,17.6,52.4,37.6,19,0,1,5,TRUE,FALSE,13,Prioridade 4 — Monitoramento,4,Baixo
+Norte Araguaia Karajá,Leste,provavel,2034,29360,4768,669,13,5,3,32,0,59,27,7,7,60279,19323,11.7,17.6,52.3,38.1,19,0,1,5,TRUE,FALSE,12,Prioridade 3 — Moderada,3,Moderado
+Norte Araguaia Karajá,Leste,provavel,2035,29544,4921,708,13,5,3,32,0,58,26,7,7,60810,19549,11.7,17.6,52.4,38.6,19.1,0,1,5,TRUE,FALSE,11,Prioridade 3 — Moderada,3,Moderado
+Norte Araguaia Karajá,Leste,provavel,2036,29711,5079,749,13,5,3,32,0,59,27,7,7,61316,19768,11.7,17.6,52.4,39.1,19.2,0,1,5,TRUE,FALSE,11,Prioridade 3 — Moderada,3,Moderado
+Norte Araguaia Karajá,Leste,provavel,2037,29862,5240,793,13,5,3,32,0,60,28,7,7,61797,19985,11.6,17.6,52.4,39.6,19.3,0,1,5,TRUE,FALSE,11,Prioridade 3 — Moderada,3,Moderado
+Norte Araguaia Karajá,Leste,provavel,2038,29993,5407,837,13,5,3,32,0,59,27,7,7,62248,20195,11.6,17.6,52.4,40.1,19.4,0,1,5,TRUE,FALSE,10,Prioridade 3 — Moderada,3,Moderado
+Norte Araguaia Karajá,Leste,provavel,2039,30105,5576,883,13,5,3,32,0,60,28,7,7,62666,20396,11.6,17.6,52.4,40.7,19.5,0,1,5,TRUE,FALSE,9,Prioridade 3 — Moderada,3,Moderado
+Norte Araguaia Karajá,Leste,provavel,2040,30199,5748,929,13,5,3,32,0,61,29,7,7,63055,20592,11.5,17.6,52.4,41.3,19.5,0,1,5,TRUE,FALSE,9,Prioridade 3 — Moderada,3,Moderado
+Norte Araguaia Karajá,Leste,provavel,2041,30274,5917,979,13,5,3,32,0,60,28,7,7,63406,20774,11.4,17.6,52.4,41.9,19.7,0,1,5,TRUE,FALSE,9,Prioridade 3 — Moderada,3,Moderado
+Norte Matogrossense,Norte,acelerado,2026,68997,8998,1089,25,8,6,70,0,132,62,11,11,138895,43529,14.8,18.9,53.9,34.7,20.9,0,0,6,TRUE,FALSE,13,Prioridade 4 — Monitoramento,4,Baixo
+Norte Matogrossense,Norte,acelerado,2027,68157,9158,1121,25,8,6,70,0,128,58,11,11,137541,43229,14.8,18.9,53.9,35,19.5,0,2,6,TRUE,FALSE,10,Prioridade 3 — Moderada,3,Moderado
+Norte Matogrossense,Norte,acelerado,2028,67269,9305,1153,25,8,6,70,0,128,58,11,11,136083,42891,14.9,18.9,53.9,35.4,19.4,0,2,6,TRUE,FALSE,11,Prioridade 3 — Moderada,3,Moderado
+Norte Matogrossense,Norte,acelerado,2029,66332,9439,1189,25,8,6,70,0,126,56,11,11,134516,42518,14.9,18.9,53.9,35.8,19.3,0,2,6,TRUE,FALSE,11,Prioridade 3 — Moderada,3,Moderado
+Norte Matogrossense,Norte,acelerado,2030,65352,9559,1226,25,8,6,70,0,124,55,11,11,132853,42111,14.9,18.8,53.9,36.3,19.3,0,2,6,TRUE,FALSE,10,Prioridade 3 — Moderada,3,Moderado
+Norte Matogrossense,Norte,acelerado,2031,64328,9667,1266,25,8,6,70,0,124,56,11,11,131093,41670,15,18.8,53.9,36.7,19.2,0,2,6,TRUE,FALSE,9,Prioridade 3 — Moderada,3,Moderado
+Norte Matogrossense,Norte,acelerado,2032,63255,9762,1306,24,7,6,70,0,121,55,11,11,129228,41194,15,18.9,53.9,37.1,19.1,0,2,6,TRUE,FALSE,9,Prioridade 3 — Moderada,3,Moderado
+Norte Matogrossense,Norte,acelerado,2033,62141,9840,1349,24,7,6,70,0,120,56,10,10,127265,40681,15,18.7,53.9,37.5,18.9,0,2,6,TRUE,FALSE,9,Prioridade 3 — Moderada,3,Moderado
+Norte Matogrossense,Norte,acelerado,2034,60988,9905,1391,23,6,5,70,0,118,55,10,10,125212,40136,15,18.7,53.9,38,18.8,0,2,6,TRUE,FALSE,9,Prioridade 3 — Moderada,3,Moderado
+Norte Matogrossense,Norte,acelerado,2035,59807,9963,1435,22,5,4,70,0,115,54,9,9,123099,39572,14.9,18.6,53.9,38.5,18.7,0,2,6,TRUE,FALSE,9,Prioridade 3 — Moderada,3,Moderado
+Norte Matogrossense,Norte,acelerado,2036,58593,10015,1479,22,5,4,70,0,114,55,10,10,120919,38985,14.9,18.7,53.8,38.9,18.8,0,2,6,TRUE,FALSE,9,Prioridade 3 — Moderada,3,Moderado
+Norte Matogrossense,Norte,acelerado,2037,57356,10064,1522,23,6,4,70,0,112,54,10,10,118692,38382,14.9,18.8,53.9,39.5,18.9,0,2,6,TRUE,FALSE,8,Prioridade 3 — Moderada,3,Moderado
+Norte Matogrossense,Norte,acelerado,2038,56098,10112,1565,22,6,4,70,0,109,53,10,10,116424,37769,14.9,18.7,53.9,40,19,0,2,6,TRUE,FALSE,7,Prioridade 3 — Moderada,3,Moderado
+Norte Matogrossense,Norte,acelerado,2039,54829,10157,1606,22,6,4,70,0,107,53,10,10,114131,37147,14.9,18.7,53.8,40.5,19,1,1,6,TRUE,FALSE,9,Prioridade 2 — Alta,2,Alto
+Norte Matogrossense,Norte,acelerado,2040,53546,10193,1649,21,5,3,70,0,105,52,10,10,111804,36511,14.8,18.7,53.8,41.1,19.1,1,1,6,TRUE,FALSE,9,Prioridade 2 — Alta,2,Alto
+Norte Matogrossense,Norte,acelerado,2041,52259,10215,1688,20,4,2,70,0,103,52,10,10,109450,35862,14.8,18.7,53.8,41.6,19.2,1,1,6,TRUE,FALSE,8,Prioridade 2 — Alta,2,Alto
+Norte Matogrossense,Norte,conservador,2026,68997,8998,1089,25,8,6,70,0,132,62,11,11,138895,43529,14.8,18.9,53.9,34.7,20.9,0,0,6,TRUE,FALSE,13,Prioridade 4 — Monitoramento,4,Baixo
+Norte Matogrossense,Norte,conservador,2027,69114,9288,1136,25,8,6,70,0,132,62,11,11,139474,43838,14.9,18.9,53.9,35.1,20.2,0,2,6,TRUE,FALSE,10,Prioridade 3 — Moderada,3,Moderado
+Norte Matogrossense,Norte,conservador,2028,69200,9572,1186,25,8,6,70,0,130,60,11,11,139987,44123,15,18.9,53.9,35.6,20.2,0,2,6,TRUE,FALSE,10,Prioridade 3 — Moderada,3,Moderado
+Norte Matogrossense,Norte,conservador,2029,69255,9855,1241,25,8,6,70,0,132,62,11,11,140443,44393,15.1,18.9,53.9,36.1,20.1,0,2,6,TRUE,FALSE,10,Prioridade 3 — Moderada,3,Moderado
+Norte Matogrossense,Norte,conservador,2030,69277,10134,1300,26,9,6,70,0,132,62,11,11,140833,44642,15.2,18.9,53.9,36.5,20.3,0,2,6,TRUE,FALSE,10,Prioridade 3 — Moderada,3,Moderado
+Norte Matogrossense,Norte,conservador,2031,69262,10408,1362,26,9,6,70,0,132,62,11,11,141147,44866,15.3,18.9,53.9,37,20.3,0,2,6,TRUE,FALSE,9,Prioridade 3 — Moderada,3,Moderado
+Norte Matogrossense,Norte,conservador,2032,69209,10680,1431,26,9,6,70,0,133,63,11,11,141391,45069,15.4,19,53.9,37.6,20.3,0,2,6,TRUE,FALSE,9,Prioridade 3 — Moderada,3,Moderado
+Norte Matogrossense,Norte,conservador,2033,69116,10945,1500,26,9,6,70,0,132,62,11,11,141548,45246,15.4,18.9,53.9,38.1,20.5,0,2,6,TRUE,FALSE,9,Prioridade 3 — Moderada,3,Moderado
+Norte Matogrossense,Norte,conservador,2034,68984,11204,1574,25,8,6,70,0,132,62,11,11,141628,45399,15.5,19,53.9,38.6,20.5,0,2,6,TRUE,FALSE,9,Prioridade 3 — Moderada,3,Moderado
+Norte Matogrossense,Norte,conservador,2035,68815,11463,1651,25,8,6,70,0,133,63,11,11,141639,45530,15.6,19,53.9,39.2,20.6,0,2,6,TRUE,FALSE,9,Prioridade 3 — Moderada,3,Moderado
+Norte Matogrossense,Norte,conservador,2036,68609,11727,1732,25,8,6,70,0,133,63,11,11,141588,45648,15.7,19,53.9,39.8,20.8,0,2,6,TRUE,FALSE,9,Prioridade 3 — Moderada,3,Moderado
+Norte Matogrossense,Norte,conservador,2037,68368,11996,1815,25,8,6,70,0,133,63,11,11,141479,45751,15.7,19,53.9,40.3,20.8,0,2,6,TRUE,FALSE,8,Prioridade 3 — Moderada,3,Moderado
+Norte Matogrossense,Norte,conservador,2038,68092,12274,1899,25,8,6,70,0,132,62,11,11,141315,45844,15.8,19,53.9,40.9,20.9,0,2,6,TRUE,FALSE,8,Prioridade 3 — Moderada,3,Moderado
+Norte Matogrossense,Norte,conservador,2039,67782,12556,1986,25,8,6,70,0,131,61,11,11,141095,45921,15.8,19,53.9,41.6,21,0,2,6,TRUE,FALSE,8,Prioridade 3 — Moderada,3,Moderado
+Norte Matogrossense,Norte,conservador,2040,67441,12837,2077,25,8,6,70,0,132,62,11,11,140815,45984,15.8,19,53.9,42.2,21.2,0,2,6,TRUE,FALSE,8,Prioridade 3 — Moderada,3,Moderado
+Norte Matogrossense,Norte,conservador,2041,67069,13109,2167,25,8,6,70,0,130,61,11,11,140466,46022,15.8,19,53.9,42.8,21.3,0,2,6,TRUE,FALSE,8,Prioridade 3 — Moderada,3,Moderado
+Norte Matogrossense,Norte,provavel,2026,68997,8998,1089,25,8,6,70,0,132,62,11,11,138895,43529,14.8,18.9,53.9,34.7,20.9,0,0,6,TRUE,FALSE,13,Prioridade 4 — Monitoramento,4,Baixo
+Norte Matogrossense,Norte,provavel,2027,68557,9211,1126,25,8,6,70,0,130,60,11,11,138348,43482,14.9,18.9,53.9,35.1,20,0,2,6,TRUE,FALSE,10,Prioridade 3 — Moderada,3,Moderado
+Norte Matogrossense,Norte,provavel,2028,68069,9416,1167,25,8,6,70,0,129,59,11,11,137701,43402,14.9,18.9,53.9,35.5,19.9,0,2,6,TRUE,FALSE,9,Prioridade 3 — Moderada,3,Moderado
+Norte Matogrossense,Norte,provavel,2029,67540,9611,1210,25,8,6,70,0,129,59,11,11,136966,43293,15,18.9,53.9,35.9,19.9,0,2,6,TRUE,FALSE,9,Prioridade 3 — Moderada,3,Moderado
+Norte Matogrossense,Norte,provavel,2030,66973,9797,1256,25,8,6,70,0,128,58,11,11,136150,43157,15.1,18.9,53.9,36.4,19.9,0,2,6,TRUE,FALSE,9,Prioridade 3 — Moderada,3,Moderado
+Norte Matogrossense,Norte,provavel,2031,66361,9973,1305,25,8,6,70,0,126,56,11,11,135237,42988,15.1,18.9,53.9,36.8,19.9,0,2,6,TRUE,FALSE,9,Prioridade 3 — Moderada,3,Moderado
+Norte Matogrossense,Norte,provavel,2032,65703,10138,1357,25,8,6,70,0,125,56,11,11,134225,42785,15.1,18.9,53.9,37.3,19.9,0,2,6,TRUE,FALSE,9,Prioridade 3 — Moderada,3,Moderado
+Norte Matogrossense,Norte,provavel,2033,65003,10294,1411,25,8,6,70,0,124,56,11,11,133125,42554,15.2,18.9,53.9,37.8,19.9,0,2,6,TRUE,FALSE,8,Prioridade 3 — Moderada,3,Moderado
+Norte Matogrossense,Norte,provavel,2034,64261,10437,1466,24,7,6,70,0,124,57,11,11,131933,42291,15.2,18.9,53.9,38.3,19.8,0,2,6,TRUE,FALSE,8,Prioridade 3 — Moderada,3,Moderado
+Norte Matogrossense,Norte,provavel,2035,63486,10576,1522,23,6,5,70,0,123,57,11,11,130671,42005,15.2,18.9,53.9,38.8,19.8,0,2,6,TRUE,FALSE,7,Prioridade 3 — Moderada,3,Moderado
+Norte Matogrossense,Norte,provavel,2036,62675,10711,1581,23,6,5,70,0,122,57,10,10,129341,41700,15.1,18.8,53.9,39.2,19.7,0,2,6,TRUE,FALSE,7,Prioridade 3 — Moderada,3,Moderado
+Norte Matogrossense,Norte,provavel,2037,61831,10851,1640,23,6,5,70,0,120,57,9,9,127954,41378,15.2,18.6,53.9,39.8,19.6,0,2,6,TRUE,FALSE,8,Prioridade 3 — Moderada,3,Moderado
+Norte Matogrossense,Norte,provavel,2038,60955,10988,1700,23,6,5,70,0,120,58,9,9,126504,41040,15.2,18.6,53.9,40.3,19.7,0,2,6,TRUE,FALSE,8,Prioridade 3 — Moderada,3,Moderado
+Norte Matogrossense,Norte,provavel,2039,60056,11125,1761,22,5,4,70,0,117,56,10,10,125012,40688,15.2,18.8,53.9,40.9,19.9,0,2,6,TRUE,FALSE,7,Prioridade 3 — Moderada,3,Moderado
+Norte Matogrossense,Norte,provavel,2040,59131,11255,1820,22,5,4,70,0,116,56,10,10,123465,40319,15.1,18.8,53.9,41.5,20,0,2,6,TRUE,FALSE,7,Prioridade 3 — Moderada,3,Moderado
+Norte Matogrossense,Norte,provavel,2041,58188,11374,1880,23,6,4,70,0,113,55,10,10,121868,39928,15.2,18.8,53.9,42.1,20.1,0,2,6,TRUE,FALSE,7,Prioridade 3 — Moderada,3,Moderado
+Oeste Matogrossense,Oeste,acelerado,2026,183726,25375,3070,67,24,12,231,18,346,127,28,17,371617,117112,14,19.7,56.6,34.2,20.3,0,3,12,TRUE,FALSE,15,Prioridade 3 — Moderada,3,Moderado
+Oeste Matogrossense,Oeste,acelerado,2027,179023,25482,3116,65,22,12,231,18,338,123,28,17,363052,114757,13.7,19.7,56.5,34.3,17.1,0,0,12,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Oeste Matogrossense,Oeste,acelerado,2028,174176,25526,3164,64,21,11,231,18,329,117,27,17,354139,112274,13.4,19.7,56.5,34.4,16.9,0,0,12,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Oeste Matogrossense,Oeste,acelerado,2029,169201,25510,3211,62,19,11,231,18,323,115,26,16,344915,109675,13.1,19.6,56.5,34.5,16.7,0,0,12,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Oeste Matogrossense,Oeste,acelerado,2030,164121,25437,3263,62,19,11,231,18,314,110,25,15,335426,106972,12.8,19.5,56.5,34.6,16.5,0,0,12,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Oeste Matogrossense,Oeste,acelerado,2031,158933,25307,3315,60,17,11,231,18,303,104,25,15,325666,104162,12.5,19.5,56.5,34.8,16.3,0,0,12,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Oeste Matogrossense,Oeste,acelerado,2032,153644,25123,3364,57,14,10,231,18,294,99,24,15,315651,101256,12.2,19.4,56.5,34.9,16.2,0,0,12,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Oeste Matogrossense,Oeste,acelerado,2033,148278,24883,3410,56,13,10,231,18,285,95,24,15,305424,98262,11.8,19.4,56.4,35.1,16.1,0,0,12,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Oeste Matogrossense,Oeste,acelerado,2034,142852,24590,3453,55,12,10,231,18,277,91,24,15,295020,95189,11.5,19.4,56.4,35.3,15.9,0,0,12,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Oeste Matogrossense,Oeste,acelerado,2035,137391,24258,3493,53,10,8,231,18,265,84,24,15,284499,92068,11.2,19.4,56.4,35.5,15.9,0,0,12,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Oeste Matogrossense,Oeste,acelerado,2036,131912,23900,3528,50,7,6,231,18,258,81,23,15,273918,88916,10.8,19.4,56.4,35.8,15.8,0,0,12,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Oeste Matogrossense,Oeste,acelerado,2037,126428,23517,3556,49,6,5,231,18,249,77,23,15,263294,85739,10.5,19.4,56.4,36,15.8,0,0,12,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Oeste Matogrossense,Oeste,acelerado,2038,120966,23118,3576,46,3,3,231,18,238,71,23,15,252690,82558,10.2,19.3,56.4,36.3,15.8,0,0,12,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Oeste Matogrossense,Oeste,acelerado,2039,115543,22694,3591,45,2,2,231,18,227,65,21,14,242128,79378,9.9,19.2,56.3,36.6,15.7,0,0,12,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Oeste Matogrossense,Oeste,acelerado,2040,110171,22235,3596,42,1,1,231,18,217,59,21,14,231618,76196,9.6,19.2,56.3,36.9,15.8,0,0,12,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Oeste Matogrossense,Oeste,acelerado,2041,104875,21739,3595,40,0,0,231,18,210,57,20,13,221199,73019,9.3,19.1,56.3,37.3,15.8,0,0,12,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Oeste Matogrossense,Oeste,conservador,2026,183726,25375,3070,67,24,12,231,18,346,127,28,17,371617,117112,14,19.7,56.6,34.2,20.3,0,3,12,TRUE,FALSE,15,Prioridade 3 — Moderada,3,Moderado
+Oeste Matogrossense,Oeste,conservador,2027,182801,26021,3184,67,24,12,231,18,344,125,28,17,370715,117179,13.9,19.7,56.6,34.5,17.7,0,1,12,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Oeste Matogrossense,Oeste,conservador,2028,181777,26640,3301,66,23,12,231,18,343,124,28,17,369592,117173,13.8,19.7,56.6,34.8,17.7,0,1,12,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Oeste Matogrossense,Oeste,conservador,2029,180654,27238,3428,66,23,12,231,18,342,123,28,17,368263,117099,13.7,19.7,56.5,35.1,17.6,0,0,12,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Oeste Matogrossense,Oeste,conservador,2030,179437,27816,3568,66,23,12,231,18,342,124,28,17,366734,116958,13.6,19.7,56.5,35.5,17.7,0,0,12,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Oeste Matogrossense,Oeste,conservador,2031,178119,28366,3716,65,22,12,231,18,340,122,28,17,364983,116739,13.5,19.7,56.5,35.8,17.6,0,0,12,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Oeste Matogrossense,Oeste,conservador,2032,176684,28896,3868,65,22,12,231,18,338,121,28,17,362993,116442,13.4,19.7,56.5,36.1,17.6,0,0,12,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Oeste Matogrossense,Oeste,conservador,2033,175136,29397,4031,64,21,12,231,18,337,121,28,17,360753,116064,13.3,19.7,56.5,36.5,17.7,0,0,12,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Oeste Matogrossense,Oeste,conservador,2034,173488,29872,4196,63,20,11,231,18,335,119,27,16,358300,115610,13.2,19.6,56.5,36.9,17.6,0,0,12,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Oeste Matogrossense,Oeste,conservador,2035,171739,30332,4367,63,20,11,231,18,332,117,27,16,355636,115094,13,19.6,56.5,37.3,17.7,0,0,12,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Oeste Matogrossense,Oeste,conservador,2036,169898,30792,4546,63,20,11,231,18,329,115,27,16,352806,114528,12.9,19.6,56.5,37.7,17.8,0,0,12,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Oeste Matogrossense,Oeste,conservador,2037,167962,31257,4726,63,20,11,231,18,326,113,27,16,349807,113914,12.8,19.6,56.5,38.1,17.9,0,0,12,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Oeste Matogrossense,Oeste,conservador,2038,165940,31724,4908,61,18,11,231,18,323,111,27,16,346652,113260,12.7,19.6,56.5,38.6,17.9,0,0,12,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Oeste Matogrossense,Oeste,conservador,2039,163836,32190,5094,61,18,11,231,18,320,110,26,16,343340,112563,12.5,19.6,56.5,39,18,0,0,12,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Oeste Matogrossense,Oeste,conservador,2040,161660,32642,5280,60,17,11,231,18,317,108,26,16,339878,111814,12.3,19.6,56.5,39.5,18.1,0,0,12,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Oeste Matogrossense,Oeste,conservador,2041,159415,33059,5463,59,16,11,231,18,314,106,26,16,336248,111002,12.2,19.6,56.5,40,18.2,0,0,12,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Oeste Matogrossense,Oeste,provavel,2026,183726,25375,3070,67,24,12,231,18,346,127,28,17,371617,117112,14,19.7,56.6,34.2,20.3,0,3,12,TRUE,FALSE,15,Prioridade 3 — Moderada,3,Moderado
+Oeste Matogrossense,Oeste,provavel,2027,180503,25696,3144,66,23,12,231,18,341,124,28,17,366056,115708,13.7,19.7,56.5,34.3,17.6,0,1,12,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Oeste Matogrossense,Oeste,provavel,2028,177162,25968,3220,65,22,12,231,18,335,120,28,17,360216,114203,13.5,19.7,56.5,34.5,17.3,0,0,12,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Oeste Matogrossense,Oeste,provavel,2029,173711,26198,3297,63,20,11,231,18,331,118,28,17,354121,112603,13.2,19.7,56.5,34.6,17.2,0,0,12,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Oeste Matogrossense,Oeste,provavel,2030,170168,26386,3384,63,20,11,231,18,323,113,26,16,347799,110923,13,19.6,56.5,34.9,17,0,0,12,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Oeste Matogrossense,Oeste,provavel,2031,166517,26530,3474,62,19,11,231,18,318,110,25,15,341225,109145,12.8,19.5,56.5,35,16.9,0,0,12,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Oeste Matogrossense,Oeste,provavel,2032,162762,26632,3566,61,18,11,231,18,311,106,25,15,334406,107281,12.5,19.5,56.5,35.2,16.8,0,0,12,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Oeste Matogrossense,Oeste,provavel,2033,158915,26689,3659,59,16,11,231,18,305,103,25,15,327358,105326,12.2,19.5,56.5,35.5,16.8,0,0,12,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Oeste Matogrossense,Oeste,provavel,2034,154990,26702,3749,59,16,11,231,18,298,98,25,15,320114,103298,12,19.4,56.5,35.8,16.7,0,0,12,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Oeste Matogrossense,Oeste,provavel,2035,150995,26687,3842,58,15,10,231,18,291,94,25,15,312706,101207,11.8,19.4,56.5,36,16.6,0,0,12,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Oeste Matogrossense,Oeste,provavel,2036,146947,26651,3933,55,12,9,231,18,284,91,24,15,305172,99072,11.5,19.4,56.4,36.3,16.6,0,0,12,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Oeste Matogrossense,Oeste,provavel,2037,142850,26604,4023,54,11,8,231,18,278,88,24,15,297533,96901,11.2,19.4,56.4,36.6,16.6,0,0,12,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Oeste Matogrossense,Oeste,provavel,2038,138719,26543,4108,52,9,7,231,18,272,85,24,15,289815,94701,10.9,19.4,56.4,37,16.6,0,0,12,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Oeste Matogrossense,Oeste,provavel,2039,134565,26462,4187,51,8,6,231,18,263,79,24,15,282028,92473,10.7,19.4,56.4,37.3,16.6,0,0,12,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Oeste Matogrossense,Oeste,provavel,2040,130392,26352,4262,49,6,4,231,18,257,77,24,15,274171,90209,10.4,19.4,56.4,37.7,16.6,0,0,12,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Oeste Matogrossense,Oeste,provavel,2041,126225,26204,4331,47,4,3,231,18,249,72,22,14,266277,87916,10.2,19.3,56.4,38.1,16.7,0,0,12,TRUE,FALSE,16,Prioridade 4 — Monitoramento,4,Baixo
+Sudoeste Matogrossense,Oeste,acelerado,2026,131184,18002,2178,48,15,9,130,0,250,120,21,21,265197,83522,13.2,20.6,56.6,35.1,21.6,1,3,10,TRUE,FALSE,9,Prioridade 2 — Alta,2,Alto
+Sudoeste Matogrossense,Oeste,acelerado,2027,132342,18733,2292,48,15,9,130,0,250,120,20,20,268254,84747,13.1,20.5,56.6,35.4,19.5,1,2,10,TRUE,FALSE,11,Prioridade 2 — Alta,2,Alto
+Sudoeste Matogrossense,Oeste,acelerado,2028,133437,19465,2412,50,17,10,130,0,253,123,21,21,271195,85938,13.1,20.6,56.7,35.7,19.5,1,2,10,TRUE,FALSE,10,Prioridade 2 — Alta,2,Alto
+Sudoeste Matogrossense,Oeste,acelerado,2029,134464,20196,2542,50,17,10,130,0,254,124,21,21,274009,87094,13,20.6,56.7,36,19.4,1,2,10,TRUE,FALSE,10,Prioridade 2 — Alta,2,Alto
+Sudoeste Matogrossense,Oeste,acelerado,2030,135417,20927,2685,50,17,9,130,0,258,128,21,21,276686,88211,12.9,20.6,56.7,36.4,19.4,1,2,10,TRUE,FALSE,9,Prioridade 2 — Alta,2,Alto
+Sudoeste Matogrossense,Oeste,acelerado,2031,136284,21655,2837,50,17,9,130,0,262,132,20,20,279199,89279,12.8,20.6,56.7,36.7,19.2,0,3,10,TRUE,FALSE,10,Prioridade 3 — Moderada,3,Moderado
+Sudoeste Matogrossense,Oeste,acelerado,2032,137054,22382,2997,51,18,9,130,0,263,133,20,20,281531,90297,12.8,20.6,56.7,37.1,19.1,1,1,10,TRUE,FALSE,10,Prioridade 2 — Alta,2,Alto
+Sudoeste Matogrossense,Oeste,acelerado,2033,137719,23097,3167,50,17,8,130,0,265,135,20,20,283657,91252,12.6,20.6,56.7,37.5,19,1,1,10,TRUE,FALSE,8,Prioridade 2 — Alta,2,Alto
+Sudoeste Matogrossense,Oeste,acelerado,2034,138281,23806,3343,51,18,9,130,0,267,137,22,22,285583,92147,12.6,20.8,56.7,37.9,19.1,1,1,10,TRUE,FALSE,7,Prioridade 2 — Alta,2,Alto
+Sudoeste Matogrossense,Oeste,acelerado,2035,138741,24514,3530,51,18,9,130,0,266,136,22,22,287319,92987,12.5,20.8,56.7,38.3,19,1,1,10,TRUE,FALSE,7,Prioridade 2 — Alta,2,Alto
+Sudoeste Matogrossense,Oeste,acelerado,2036,139094,25232,3727,51,18,9,130,0,268,138,22,22,288868,93782,12.4,20.8,56.7,38.8,19,1,1,10,TRUE,FALSE,7,Prioridade 2 — Alta,2,Alto
+Sudoeste Matogrossense,Oeste,acelerado,2037,139331,25967,3926,50,17,7,130,0,270,140,22,22,290225,94527,12.2,20.9,56.7,39.2,19,1,1,10,TRUE,FALSE,7,Prioridade 2 — Alta,2,Alto
+Sudoeste Matogrossense,Oeste,acelerado,2038,139458,26714,4134,51,18,7,130,0,269,139,22,22,291395,95230,12.2,20.9,56.7,39.7,19,1,1,10,TRUE,FALSE,8,Prioridade 2 — Alta,2,Alto
+Sudoeste Matogrossense,Oeste,acelerado,2039,139474,27469,4347,51,18,7,130,0,272,142,22,22,292367,95880,12.1,20.9,56.7,40.2,19.1,1,1,10,TRUE,FALSE,7,Prioridade 2 — Alta,2,Alto
+Sudoeste Matogrossense,Oeste,acelerado,2040,139383,28220,4563,50,17,7,130,0,275,145,22,22,293139,96471,11.9,20.9,56.7,40.7,19.2,1,1,10,TRUE,FALSE,8,Prioridade 2 — Alta,2,Alto
+Sudoeste Matogrossense,Oeste,acelerado,2041,139179,28949,4785,51,18,7,130,0,273,143,22,22,293672,96985,11.8,20.9,56.7,41.2,19.3,1,1,10,TRUE,FALSE,6,Prioridade 2 — Alta,2,Alto
+Sudoeste Matogrossense,Oeste,conservador,2026,131184,18002,2178,48,15,9,130,0,250,120,21,21,265197,83522,13.2,20.6,56.6,35.1,21.6,1,3,10,TRUE,FALSE,9,Prioridade 2 — Alta,2,Alto
+Sudoeste Matogrossense,Oeste,conservador,2027,132547,18752,2293,48,15,9,130,0,252,122,21,21,268655,84869,13.2,20.6,56.6,35.5,20.1,1,2,10,TRUE,FALSE,11,Prioridade 2 — Alta,2,Alto
+Sudoeste Matogrossense,Oeste,conservador,2028,133878,19509,2419,48,15,9,130,0,255,125,21,21,272067,86203,13.2,20.6,56.6,35.9,20.1,1,2,10,TRUE,FALSE,11,Prioridade 2 — Alta,2,Alto
+Sudoeste Matogrossense,Oeste,conservador,2029,135169,20272,2552,50,17,10,130,0,258,128,21,21,275406,87525,13.3,20.6,56.7,36.3,20,1,2,10,TRUE,FALSE,11,Prioridade 2 — Alta,2,Alto
+Sudoeste Matogrossense,Oeste,conservador,2030,136427,21042,2698,51,18,10,130,0,261,131,21,21,278698,88833,13.3,20.7,56.7,36.8,20.2,1,2,10,TRUE,FALSE,11,Prioridade 2 — Alta,2,Alto
+Sudoeste Matogrossense,Oeste,conservador,2031,137638,21821,2857,52,19,10,130,0,264,134,21,21,281912,90123,13.3,20.7,56.7,37.2,20.2,1,2,10,TRUE,FALSE,10,Prioridade 2 — Alta,2,Alto
+Sudoeste Matogrossense,Oeste,conservador,2032,138787,22603,3028,52,19,10,130,0,267,137,21,21,285015,91388,13.3,20.7,56.7,37.7,20.2,1,2,10,TRUE,FALSE,10,Prioridade 2 — Alta,2,Alto
+Sudoeste Matogrossense,Oeste,conservador,2033,139880,23389,3207,52,19,10,130,0,267,137,21,21,288019,92624,13.3,20.7,56.7,38.2,20.4,1,2,10,TRUE,FALSE,10,Prioridade 2 — Alta,2,Alto
+Sudoeste Matogrossense,Oeste,conservador,2034,140917,24178,3396,53,20,10,130,0,269,139,21,21,290922,93833,13.3,20.7,56.7,38.7,20.4,1,2,10,TRUE,FALSE,10,Prioridade 2 — Alta,2,Alto
+Sudoeste Matogrossense,Oeste,conservador,2035,141894,24981,3599,52,19,9,130,0,272,142,21,21,293735,95024,13.3,20.7,56.7,39.2,20.4,1,2,10,TRUE,FALSE,10,Prioridade 2 — Alta,2,Alto
+Sudoeste Matogrossense,Oeste,conservador,2036,142810,25809,3810,52,19,9,130,0,275,145,22,22,296465,96203,13.3,20.9,56.7,39.7,20.7,1,2,10,TRUE,FALSE,10,Prioridade 2 — Alta,2,Alto
+Sudoeste Matogrossense,Oeste,conservador,2037,143666,26667,4031,54,21,10,130,0,277,147,22,22,299122,97377,13.3,20.9,56.7,40.3,20.8,1,2,10,TRUE,FALSE,9,Prioridade 2 — Alta,2,Alto
+Sudoeste Matogrossense,Oeste,conservador,2038,144462,27558,4265,53,20,10,130,0,280,150,22,22,301707,98550,13.3,20.9,56.7,40.8,20.9,1,2,10,TRUE,FALSE,9,Prioridade 2 — Alta,2,Alto
+Sudoeste Matogrossense,Oeste,conservador,2039,145197,28474,4505,53,20,10,130,0,282,152,22,22,304211,99711,13.2,20.9,56.7,41.4,21,1,2,10,TRUE,FALSE,9,Prioridade 2 — Alta,2,Alto
+Sudoeste Matogrossense,Oeste,conservador,2040,145873,29406,4757,53,20,10,130,0,284,154,22,22,306628,100854,13.2,21,56.7,42,21.1,1,2,10,TRUE,FALSE,9,Prioridade 2 — Alta,2,Alto
+Sudoeste Matogrossense,Oeste,conservador,2041,146494,30339,5015,54,21,10,130,0,286,156,23,23,308943,101970,13.2,21.1,56.8,42.6,21.3,2,1,10,TRUE,FALSE,9,Prioridade 2 — Alta,2,Alto
+Sudoeste Matogrossense,Oeste,provavel,2026,131184,18002,2178,48,15,9,130,0,250,120,21,21,265197,83522,13.2,20.6,56.6,35.1,21.6,1,3,10,TRUE,FALSE,9,Prioridade 2 — Alta,2,Alto
+Sudoeste Matogrossense,Oeste,provavel,2027,132225,18713,2290,48,15,9,130,0,252,122,21,21,268010,84667,13.2,20.6,56.6,35.4,20,1,2,10,TRUE,FALSE,11,Prioridade 2 — Alta,2,Alto
+Sudoeste Matogrossense,Oeste,provavel,2028,133219,19426,2407,49,16,10,130,0,254,124,20,20,270742,85790,13.1,20.5,56.6,35.7,19.7,1,2,10,TRUE,FALSE,11,Prioridade 2 — Alta,2,Alto
+Sudoeste Matogrossense,Oeste,provavel,2029,134165,20142,2536,50,17,10,130,0,255,125,21,21,273388,86891,13.1,20.6,56.7,36.1,19.8,1,2,10,TRUE,FALSE,10,Prioridade 2 — Alta,2,Alto
+Sudoeste Matogrossense,Oeste,provavel,2030,135061,20859,2675,49,16,9,130,0,256,126,21,21,275940,87967,13,20.6,56.7,36.5,19.7,1,2,10,TRUE,FALSE,10,Prioridade 2 — Alta,2,Alto
+Sudoeste Matogrossense,Oeste,provavel,2031,135898,21577,2826,50,17,9,130,0,260,130,21,21,278387,89012,12.9,20.6,56.7,36.8,19.8,1,2,10,TRUE,FALSE,10,Prioridade 2 — Alta,2,Alto
+Sudoeste Matogrossense,Oeste,provavel,2032,136661,22298,2987,49,16,9,130,0,262,132,21,21,280701,90022,12.8,20.7,56.7,37.2,19.8,1,2,10,TRUE,FALSE,10,Prioridade 2 — Alta,2,Alto
+Sudoeste Matogrossense,Oeste,provavel,2033,137352,23010,3153,50,17,9,130,0,264,134,21,21,282869,90986,12.8,20.7,56.7,37.6,19.8,1,2,10,TRUE,FALSE,10,Prioridade 2 — Alta,2,Alto
+Sudoeste Matogrossense,Oeste,provavel,2034,137970,23727,3333,50,17,8,130,0,266,136,21,21,284909,91917,12.7,20.7,56.7,38,19.7,1,2,10,TRUE,FALSE,9,Prioridade 2 — Alta,2,Alto
+Sudoeste Matogrossense,Oeste,provavel,2035,138513,24445,3521,50,17,8,130,0,268,138,22,22,286810,92810,12.6,20.8,56.7,38.5,19.7,2,1,10,TRUE,FALSE,8,Prioridade 2 — Alta,2,Alto
+Sudoeste Matogrossense,Oeste,provavel,2036,138979,25184,3719,51,18,9,130,0,269,139,22,22,288597,93681,12.6,20.8,56.7,38.9,19.7,2,1,10,TRUE,FALSE,8,Prioridade 2 — Alta,2,Alto
+Sudoeste Matogrossense,Oeste,provavel,2037,139370,25944,3923,51,18,9,130,0,270,140,23,23,290270,94531,12.5,20.9,56.7,39.4,19.8,2,1,10,TRUE,FALSE,7,Prioridade 2 — Alta,2,Alto
+Sudoeste Matogrossense,Oeste,provavel,2038,139683,26727,4136,50,17,8,130,0,272,142,23,23,291828,95357,12.4,21,56.7,40,19.8,2,1,10,TRUE,FALSE,7,Prioridade 2 — Alta,2,Alto
+Sudoeste Matogrossense,Oeste,provavel,2039,139919,27527,4356,51,18,8,130,0,272,142,23,23,293263,96161,12.3,21,56.7,40.5,19.9,1,2,10,TRUE,FALSE,8,Prioridade 2 — Alta,2,Alto
+Sudoeste Matogrossense,Oeste,provavel,2040,140077,28330,4583,51,18,8,130,0,274,144,23,23,294559,96925,12.2,21,56.7,41,19.9,1,2,10,TRUE,FALSE,8,Prioridade 2 — Alta,2,Alto
+Sudoeste Matogrossense,Oeste,provavel,2041,140162,29125,4815,51,18,8,130,0,275,145,23,23,295709,97646,12.1,21,56.7,41.5,20,1,2,10,TRUE,FALSE,8,Prioridade 2 — Alta,2,Alto
+Sul Matogrossense,Sul,acelerado,2026,624313,78638,9514,216,75,31,880,70,1159,406,82,51,1253285,391495,14.6,20.6,55.3,34.4,23.4,3,7,19,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Sul Matogrossense,Sul,acelerado,2027,635652,82399,10082,220,79,34,880,70,1182,425,83,52,1278962,400587,14.6,20.7,55.3,34.7,21.9,3,6,19,TRUE,FALSE,4,Prioridade 1 — Crítica,1,Crítico
+Sul Matogrossense,Sul,acelerado,2028,646957,86224,10686,223,82,35,880,70,1203,443,85,53,1304660,409717,14.7,20.8,55.3,35.1,21.8,2,6,19,TRUE,FALSE,5,Prioridade 2 — Alta,2,Alto
+Sul Matogrossense,Sul,acelerado,2029,658235,90119,11344,228,87,36,880,70,1228,465,86,54,1330393,418893,14.7,21,55.4,35.5,21.9,3,5,19,TRUE,FALSE,5,Prioridade 1 — Crítica,1,Crítico
+Sul Matogrossense,Sul,acelerado,2030,669492,94087,12065,233,92,38,880,70,1249,484,88,56,1356178,428120,14.8,21.1,55.4,35.9,22,3,5,19,TRUE,FALSE,5,Prioridade 1 — Crítica,1,Crítico
+Sul Matogrossense,Sul,acelerado,2031,680676,98126,12852,236,95,39,880,70,1273,507,90,58,1381916,437367,14.8,21.3,55.4,36.3,22,3,5,19,TRUE,FALSE,5,Prioridade 1 — Crítica,1,Crítico
+Sul Matogrossense,Sul,acelerado,2032,691732,102237,13693,241,100,41,880,70,1299,532,91,59,1407510,446613,14.8,21.4,55.5,36.7,21.9,3,5,19,TRUE,FALSE,4,Prioridade 1 — Crítica,1,Crítico
+Sul Matogrossense,Sul,acelerado,2033,702669,106407,14587,244,103,42,880,70,1321,555,93,61,1432955,455841,14.8,21.6,55.5,37.2,21.8,3,4,19,TRUE,FALSE,4,Prioridade 1 — Crítica,1,Crítico
+Sul Matogrossense,Sul,acelerado,2034,713491,110644,15540,249,108,44,880,70,1342,578,95,63,1458271,465072,14.9,21.8,55.5,37.7,21.7,2,4,19,TRUE,FALSE,4,Prioridade 2 — Alta,2,Alto
+Sul Matogrossense,Sul,acelerado,2035,724201,114994,16559,249,108,42,880,70,1368,606,95,63,1483525,474337,14.8,21.9,55.6,38.1,21.5,2,4,19,TRUE,FALSE,4,Prioridade 2 — Alta,2,Alto
+Sul Matogrossense,Sul,acelerado,2036,734803,119515,17643,255,114,44,880,70,1391,632,98,66,1508789,483694,14.9,22.1,55.6,38.6,21.5,2,4,19,TRUE,FALSE,4,Prioridade 2 — Alta,2,Alto
+Sul Matogrossense,Sul,acelerado,2037,745287,124238,18786,259,118,44,880,70,1413,658,97,66,1534089,493159,14.9,22.2,55.6,39.2,21.5,2,4,19,TRUE,FALSE,4,Prioridade 2 — Alta,2,Alto
+Sul Matogrossense,Sul,acelerado,2038,755661,129174,19990,261,120,44,880,70,1435,685,100,69,1559449,502750,14.9,22.5,55.6,39.7,21.5,2,4,19,TRUE,FALSE,4,Prioridade 2 — Alta,2,Alto
+Sul Matogrossense,Sul,acelerado,2039,765933,134310,21250,264,123,44,880,70,1460,715,102,71,1584875,512458,14.9,22.7,55.7,40.3,21.6,2,4,19,TRUE,FALSE,4,Prioridade 2 — Alta,2,Alto
+Sul Matogrossense,Sul,acelerado,2040,776101,139593,22577,268,127,46,880,70,1482,743,102,72,1610287,522236,15,22.8,55.7,40.9,21.7,2,4,19,TRUE,FALSE,4,Prioridade 2 — Alta,2,Alto
+Sul Matogrossense,Sul,acelerado,2041,786186,144949,23960,273,132,47,880,70,1506,774,104,74,1635640,532031,15,23,55.8,41.5,21.8,2,3,19,TRUE,FALSE,4,Prioridade 2 — Alta,2,Alto
+Sul Matogrossense,Sul,conservador,2026,624313,78638,9514,216,75,31,880,70,1159,406,82,51,1253285,391495,14.6,20.6,55.3,34.4,23.4,3,7,19,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Sul Matogrossense,Sul,conservador,2027,634903,82360,10077,222,81,35,880,70,1179,419,84,52,1277529,400164,14.7,20.7,55.3,34.8,22.3,3,6,19,TRUE,FALSE,4,Prioridade 1 — Crítica,1,Crítico
+Sul Matogrossense,Sul,conservador,2028,645435,86146,10675,225,84,35,880,70,1202,435,84,52,1301746,408862,14.8,20.8,55.3,35.2,22.5,3,6,19,TRUE,FALSE,4,Prioridade 1 — Crítica,1,Crítico
+Sul Matogrossense,Sul,conservador,2029,655919,90004,11327,229,88,37,880,70,1222,448,85,53,1325966,417592,14.9,20.9,55.4,35.7,22.4,3,6,19,TRUE,FALSE,4,Prioridade 1 — Crítica,1,Crítico
+Sul Matogrossense,Sul,conservador,2030,666350,93930,12047,232,91,37,880,70,1246,465,86,53,1350168,426351,15,20.9,55.4,36.2,22.6,3,6,19,TRUE,FALSE,4,Prioridade 1 — Crítica,1,Crítico
+Sul Matogrossense,Sul,conservador,2031,676674,97930,12825,237,96,38,880,70,1269,481,87,54,1374269,435120,15.1,21,55.4,36.6,22.6,2,7,19,TRUE,FALSE,5,Prioridade 2 — Alta,2,Alto
+Sul Matogrossense,Sul,conservador,2032,686829,101999,13658,238,97,39,880,70,1288,494,91,57,1398144,443860,15.2,21.2,55.5,37.1,22.7,3,6,19,TRUE,FALSE,5,Prioridade 1 — Crítica,1,Crítico
+Sul Matogrossense,Sul,conservador,2033,696813,106126,14549,240,99,40,880,70,1311,511,92,58,1421772,452557,15.2,21.4,55.5,37.7,23,3,6,19,TRUE,FALSE,5,Prioridade 1 — Crítica,1,Crítico
+Sul Matogrossense,Sul,conservador,2034,706632,110317,15493,244,103,42,880,70,1332,527,93,59,1445175,461227,15.3,21.5,55.5,38.2,23.1,3,6,19,TRUE,FALSE,5,Prioridade 1 — Crítica,1,Crítico
+Sul Matogrossense,Sul,conservador,2035,716287,114615,16505,248,107,42,880,70,1351,540,94,59,1468409,469900,15.4,21.5,55.5,38.8,23.1,3,6,19,TRUE,FALSE,5,Prioridade 1 — Crítica,1,Crítico
+Sul Matogrossense,Sul,conservador,2036,725763,119077,17577,252,111,44,880,70,1374,558,94,59,1491517,478624,15.5,21.6,55.6,39.3,23.4,3,5,19,TRUE,FALSE,5,Prioridade 1 — Crítica,1,Crítico
+Sul Matogrossense,Sul,conservador,2037,735051,123730,18712,254,113,45,880,70,1395,575,95,60,1514519,487407,15.5,21.7,55.6,39.9,23.5,3,5,19,TRUE,FALSE,5,Prioridade 1 — Crítica,1,Crítico
+Sul Matogrossense,Sul,conservador,2038,744154,128596,19900,258,117,45,880,70,1415,590,98,62,1537441,496275,15.6,21.9,55.6,40.5,23.7,2,6,19,TRUE,FALSE,5,Prioridade 2 — Alta,2,Alto
+Sul Matogrossense,Sul,conservador,2039,753071,133638,21144,262,121,48,880,70,1436,607,99,63,1560236,505199,15.7,22,55.7,41.1,23.7,2,6,19,TRUE,FALSE,5,Prioridade 2 — Alta,2,Alto
+Sul Matogrossense,Sul,conservador,2040,761802,138814,22451,264,123,50,880,70,1456,623,100,64,1582861,514138,15.7,22.2,55.7,41.8,23.8,2,6,19,TRUE,FALSE,5,Prioridade 2 — Alta,2,Alto
+Sul Matogrossense,Sul,conservador,2041,770358,144048,23811,268,127,50,880,70,1478,641,101,64,1605229,523036,15.8,22.2,55.7,42.4,24,2,5,19,TRUE,FALSE,5,Prioridade 2 — Alta,2,Alto
+Sul Matogrossense,Sul,provavel,2026,624313,78638,9514,216,75,31,880,70,1159,406,82,51,1253285,391495,14.6,20.6,55.3,34.4,23.4,3,7,19,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Sul Matogrossense,Sul,provavel,2027,636030,82476,10089,222,81,34,880,70,1183,423,84,52,1279759,400850,14.7,20.7,55.3,34.7,22.3,3,6,19,TRUE,FALSE,4,Prioridade 1 — Crítica,1,Crítico
+Sul Matogrossense,Sul,provavel,2028,647715,86382,10704,225,84,36,880,70,1207,441,85,53,1306258,410245,14.7,20.8,55.3,35.1,22.2,3,6,19,TRUE,FALSE,4,Prioridade 1 — Crítica,1,Crítico
+Sul Matogrossense,Sul,provavel,2029,659372,90370,11376,228,87,37,880,70,1228,456,86,54,1332811,419698,14.8,20.9,55.4,35.5,22.2,2,7,19,TRUE,FALSE,5,Prioridade 2 — Alta,2,Alto
+Sul Matogrossense,Sul,provavel,2030,670998,94436,12111,232,91,37,880,70,1253,475,87,54,1359399,429199,14.8,21,55.4,36,22.2,3,6,19,TRUE,FALSE,5,Prioridade 1 — Crítica,1,Crítico
+Sul Matogrossense,Sul,provavel,2031,682548,98581,12911,239,98,39,880,70,1279,496,89,56,1385949,438727,14.9,21.2,55.4,36.4,22.5,3,5,19,TRUE,FALSE,5,Prioridade 1 — Crítica,1,Crítico
+Sul Matogrossense,Sul,provavel,2032,693956,102802,13768,241,100,40,880,70,1302,515,90,57,1412330,448249,14.9,21.3,55.5,36.8,22.5,3,6,19,TRUE,FALSE,5,Prioridade 1 — Crítica,1,Crítico
+Sul Matogrossense,Sul,provavel,2033,705222,107087,14682,246,105,41,880,70,1326,535,91,58,1438527,457749,15,21.4,55.5,37.3,22.7,3,6,19,TRUE,FALSE,5,Prioridade 1 — Crítica,1,Crítico
+Sul Matogrossense,Sul,provavel,2034,716359,111449,15656,250,109,42,880,70,1349,555,95,61,1464584,467247,15,21.7,55.5,37.8,22.6,3,5,19,TRUE,FALSE,5,Prioridade 1 — Crítica,1,Crítico
+Sul Matogrossense,Sul,provavel,2035,727362,115928,16693,253,112,43,880,70,1374,577,96,62,1490538,476777,15.1,21.8,55.6,38.3,22.5,2,6,19,TRUE,FALSE,4,Prioridade 2 — Alta,2,Alto
+Sul Matogrossense,Sul,provavel,2036,738227,120584,17799,257,116,45,880,70,1397,598,97,63,1516458,486383,15.1,21.9,55.6,38.9,22.5,2,5,19,TRUE,FALSE,4,Prioridade 2 — Alta,2,Alto
+Sul Matogrossense,Sul,provavel,2037,748942,125445,18970,261,120,46,880,70,1419,619,98,64,1542358,496087,15.1,22,55.6,39.4,22.5,2,5,19,TRUE,FALSE,4,Prioridade 2 — Alta,2,Alto
+Sul Matogrossense,Sul,provavel,2038,759514,130527,20196,263,122,46,880,70,1445,644,100,66,1568268,505904,15.2,22.2,55.7,40,22.6,2,5,19,TRUE,FALSE,4,Prioridade 2 — Alta,2,Alto
+Sul Matogrossense,Sul,provavel,2039,769940,135804,21489,264,123,45,880,70,1470,668,101,67,1594153,515810,15.2,22.4,55.7,40.6,22.6,2,4,19,TRUE,FALSE,4,Prioridade 2 — Alta,2,Alto
+Sul Matogrossense,Sul,provavel,2040,780231,141234,22843,267,126,46,880,70,1492,690,104,70,1619976,525781,15.2,22.6,55.7,41.2,22.7,2,4,19,TRUE,FALSE,4,Prioridade 2 — Alta,2,Alto
+Sul Matogrossense,Sul,provavel,2041,790391,146739,24255,272,131,47,880,70,1514,713,105,71,1645653,535743,15.2,22.8,55.8,41.8,22.8,2,4,19,TRUE,FALSE,4,Prioridade 2 — Alta,2,Alto
+Teles Pires,Norte,acelerado,2026,628406,72146,8728,216,77,33,1006,101,1155,189,80,25,1252740,388103,16.5,17.7,51.7,34,21.5,1,1,15,TRUE,FALSE,10,Prioridade 2 — Alta,2,Alto
+Teles Pires,Norte,acelerado,2027,666648,78750,9635,230,91,37,1006,101,1230,235,85,26,1331743,413602,16.9,17.9,51.8,34.5,21.5,2,4,15,TRUE,FALSE,5,Prioridade 2 — Alta,2,Alto
+Teles Pires,Norte,acelerado,2028,706713,85827,10639,242,103,43,1006,101,1303,297,89,26,1414710,440451,17.2,18.1,51.9,35.1,21.9,2,6,15,TRUE,FALSE,4,Prioridade 2 — Alta,2,Alto
+Teles Pires,Norte,acelerado,2029,748619,93401,11756,257,118,47,1006,101,1384,378,94,26,1501703,468680,17.6,18.4,52,35.7,22.5,2,6,15,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Teles Pires,Norte,acelerado,2030,792367,101501,13018,272,133,53,1006,101,1467,461,99,26,1592761,498311,18,18.7,52.1,36.4,23.2,2,6,15,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Teles Pires,Norte,acelerado,2031,837875,110133,14424,287,148,57,1006,101,1554,548,103,26,1687741,529314,18.4,19,52.3,37,23.8,3,5,15,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Teles Pires,Norte,acelerado,2032,885029,119321,15979,302,163,62,1006,101,1644,638,108,26,1786462,561645,18.8,19.3,52.4,37.7,24.2,4,4,15,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Teles Pires,Norte,acelerado,2033,933779,129063,17695,319,180,67,1006,101,1736,730,113,26,1888826,595278,19.2,19.7,52.6,38.4,24.4,4,4,15,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Teles Pires,Norte,acelerado,2034,984064,139378,19575,335,196,72,1006,101,1834,828,121,27,1994747,630192,19.6,20.1,52.7,39.1,24.6,4,4,15,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Teles Pires,Norte,acelerado,2035,1035810,150335,21650,353,214,77,1006,101,1935,929,127,29,2104176,666413,20.1,20.6,52.9,39.9,24.9,4,4,15,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Teles Pires,Norte,acelerado,2036,1088912,162024,23917,370,231,82,1006,101,2037,1031,134,33,2217024,703962,20.5,21.2,53,40.7,25.2,4,4,15,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Teles Pires,Norte,acelerado,2037,1143258,174514,26391,387,248,88,1006,101,2145,1139,138,37,2333176,742839,21,21.9,53.2,41.6,25.6,4,3,15,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Teles Pires,Norte,acelerado,2038,1198738,187840,29067,406,267,94,1006,101,2252,1246,147,46,2452471,783016,21.4,22.9,53.4,42.5,26.1,4,3,15,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Teles Pires,Norte,acelerado,2039,1255239,201989,31960,425,286,100,1006,101,2362,1356,154,53,2574685,824422,21.9,23.7,53.6,43.4,26.6,4,3,15,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Teles Pires,Norte,acelerado,2040,1312629,216912,35081,444,305,106,1006,101,2477,1471,161,60,2699512,866948,22.3,24.6,53.7,44.3,27.2,4,3,15,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Teles Pires,Norte,acelerado,2041,1370794,232489,38427,463,325,113,1006,101,2594,1588,169,68,2826588,910437,22.8,25.6,53.9,45.3,27.6,4,4,15,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Teles Pires,Norte,conservador,2026,628406,72146,8728,216,77,33,1006,101,1155,189,80,25,1252740,388103,16.5,17.7,51.7,34,21.5,1,1,15,TRUE,FALSE,10,Prioridade 2 — Alta,2,Alto
+Teles Pires,Norte,conservador,2027,649961,76841,9402,225,86,37,1006,101,1198,215,83,25,1298488,403303,16.8,17.8,51.7,34.5,21.6,2,4,15,TRUE,FALSE,5,Prioridade 2 — Alta,2,Alto
+Teles Pires,Norte,conservador,2028,671979,81733,10129,232,93,38,1006,101,1240,242,86,27,1345334,418908,17,18,51.8,35,22.1,2,4,15,TRUE,FALSE,5,Prioridade 2 — Alta,2,Alto
+Teles Pires,Norte,conservador,2029,694467,86833,10931,239,100,40,1006,101,1282,276,88,26,1393312,434937,17.3,18.1,51.9,35.6,22.1,2,4,15,TRUE,FALSE,5,Prioridade 2 — Alta,2,Alto
+Teles Pires,Norte,conservador,2030,717426,92152,11820,249,110,43,1006,101,1329,323,90,26,1442435,451400,17.6,18.2,51.9,36.2,22.6,2,4,15,TRUE,FALSE,5,Prioridade 2 — Alta,2,Alto
+Teles Pires,Norte,conservador,2031,740793,97693,12793,256,117,46,1006,101,1375,369,94,27,1492591,468259,17.9,18.5,52,36.8,22.9,2,6,15,TRUE,FALSE,4,Prioridade 2 — Alta,2,Alto
+Teles Pires,Norte,conservador,2032,764493,103459,13856,264,125,48,1006,101,1420,414,96,26,1543643,485482,18.1,18.6,52.1,37.3,23.1,2,6,15,TRUE,FALSE,4,Prioridade 2 — Alta,2,Alto
+Teles Pires,Norte,conservador,2033,788523,109442,15004,271,132,50,1006,101,1467,461,99,26,1595576,503066,18.3,18.8,52.2,38,23.6,2,6,15,TRUE,FALSE,4,Prioridade 2 — Alta,2,Alto
+Teles Pires,Norte,conservador,2034,812877,115658,16244,279,140,54,1006,101,1515,509,102,27,1648402,521012,18.6,19,52.2,38.6,24,2,6,15,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Teles Pires,Norte,conservador,2035,837539,122152,17591,287,148,56,1006,101,1564,558,106,28,1702143,539355,18.9,19.3,52.3,39.3,24.3,2,6,15,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Teles Pires,Norte,conservador,2036,862491,129002,19042,296,157,59,1006,101,1617,611,107,27,1756868,558156,19.1,19.4,52.4,39.9,24.8,2,6,15,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Teles Pires,Norte,conservador,2037,887706,136242,20602,304,165,62,1006,101,1667,661,111,27,1812568,577421,19.4,19.6,52.5,40.6,25.1,2,6,15,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Teles Pires,Norte,conservador,2038,913177,143906,22269,312,173,65,1006,101,1719,713,114,28,1869267,597178,19.6,19.9,52.6,41.3,25.5,4,4,15,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Teles Pires,Norte,conservador,2039,938887,151971,24045,321,182,67,1006,101,1771,765,118,28,1926913,617402,19.9,20.2,52.7,42.1,25.7,4,4,15,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Teles Pires,Norte,conservador,2040,964822,160397,25943,330,191,70,1006,101,1825,819,121,28,1985423,638053,20.1,20.4,52.8,42.8,26,4,4,15,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Teles Pires,Norte,conservador,2041,990982,169102,27952,340,201,74,1006,101,1878,872,124,29,2044703,659055,20.4,20.7,52.9,43.6,26.3,4,4,15,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Teles Pires,Norte,provavel,2026,628406,72146,8728,216,77,33,1006,101,1155,189,80,25,1252740,388103,16.5,17.7,51.7,34,21.5,1,1,15,TRUE,FALSE,10,Prioridade 2 — Alta,2,Alto
+Teles Pires,Norte,provavel,2027,658161,77775,9517,228,89,37,1006,101,1215,226,83,24,1314824,408359,16.8,17.7,51.7,34.5,21.6,2,4,15,TRUE,FALSE,5,Prioridade 2 — Alta,2,Alto
+Teles Pires,Norte,provavel,2028,688959,83723,10376,238,99,40,1006,101,1271,265,87,26,1379234,429430,17.1,18,51.8,35,21.9,2,4,15,TRUE,FALSE,5,Prioridade 2 — Alta,2,Alto
+Teles Pires,Norte,provavel,2029,720816,90016,11332,250,111,44,1006,101,1330,324,90,25,1446036,451345,17.4,18.2,51.9,35.6,22.3,2,6,15,TRUE,FALSE,4,Prioridade 2 — Alta,2,Alto
+Teles Pires,Norte,provavel,2030,753727,96663,12399,260,121,48,1006,101,1396,390,95,26,1515230,474108,17.7,18.4,52,36.2,22.8,2,6,15,TRUE,FALSE,4,Prioridade 2 — Alta,2,Alto
+Teles Pires,Norte,provavel,2031,787624,103671,13577,271,132,51,1006,101,1459,453,98,25,1586702,497694,18,18.6,52.2,36.8,23.2,2,6,15,TRUE,FALSE,3,Prioridade 2 — Alta,2,Alto
+Teles Pires,Norte,provavel,2032,822422,111054,14873,283,144,55,1006,101,1529,523,101,25,1660306,522064,18.4,18.9,52.3,37.4,23.7,2,6,15,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Teles Pires,Norte,provavel,2033,858096,118808,16288,296,157,59,1006,101,1596,590,106,26,1735995,547204,18.7,19.2,52.4,38.1,24.2,2,6,15,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Teles Pires,Norte,provavel,2034,894633,126946,17830,308,169,63,1006,101,1669,663,110,26,1813760,573121,19,19.5,52.5,38.7,24.5,4,4,15,TRUE,FALSE,2,Prioridade 1 — Crítica,1,Crítico
+Teles Pires,Norte,provavel,2035,931999,135539,19519,320,181,67,1006,101,1742,736,115,27,1893631,599854,19.3,19.8,52.6,39.4,24.7,4,4,15,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Teles Pires,Norte,provavel,2036,970156,144659,21354,332,193,70,1006,101,1815,809,120,27,1975619,627449,19.6,20.1,52.7,40.1,24.9,4,4,15,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Teles Pires,Norte,provavel,2037,1009041,154366,23343,345,206,75,1006,101,1893,887,126,29,2059690,655921,20,20.5,52.8,40.9,25.3,4,4,15,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Teles Pires,Norte,provavel,2038,1048626,164688,25484,357,218,78,1006,101,1971,965,131,31,2145824,685278,20.3,21,52.9,41.6,25.5,4,4,15,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Teles Pires,Norte,provavel,2039,1088875,175624,27789,371,232,82,1006,101,2052,1046,135,35,2233955,715501,20.6,21.6,53.1,42.4,25.9,4,4,15,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Teles Pires,Norte,provavel,2040,1129734,187127,30265,383,244,85,1006,101,2133,1127,141,40,2323924,746525,20.9,22.2,53.2,43.3,26.2,4,4,15,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Teles Pires,Norte,provavel,2041,1171175,199102,32911,398,259,89,1006,101,2218,1212,147,46,2415561,778256,21.3,22.9,53.4,44.1,26.7,4,4,15,TRUE,FALSE,1,Prioridade 1 — Crítica,1,Crítico
+Vale do Arinos,Norte,acelerado,2026,54721,7135,863,20,7,4,69,0,103,34,9,9,110154,34521,15.2,17.6,50.7,32.6,20.6,0,0,4,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Arinos,Norte,acelerado,2027,53895,7242,886,20,7,4,69,0,102,33,9,9,108760,34184,14.9,17.6,50.7,32.8,18,0,0,4,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Arinos,Norte,acelerado,2028,53002,7333,909,19,6,3,69,0,100,31,9,9,107222,33796,14.7,17.5,50.7,33,17.7,0,0,4,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Arinos,Norte,acelerado,2029,52044,7405,933,19,6,3,69,0,99,30,8,8,105540,33359,14.5,17.3,50.7,33.2,17.2,0,0,4,TRUE,FALSE,15,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Arinos,Norte,acelerado,2030,51025,7463,958,19,6,3,69,0,98,29,8,8,103726,32878,14.3,17.3,50.7,33.4,17.1,0,0,4,TRUE,FALSE,15,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Arinos,Norte,acelerado,2031,49946,7506,983,18,5,3,69,0,95,26,8,8,101784,32353,14,17.2,50.6,33.6,16.8,0,0,4,TRUE,FALSE,15,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Arinos,Norte,acelerado,2032,48805,7530,1009,17,4,3,69,0,93,24,8,8,99704,31782,13.7,17.2,50.6,33.8,16.6,0,0,4,TRUE,FALSE,15,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Arinos,Norte,acelerado,2033,47606,7539,1034,17,4,3,69,0,91,24,8,8,97497,31165,13.5,17.2,50.6,34,16.6,0,0,4,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Arinos,Norte,acelerado,2034,46359,7530,1058,17,4,3,69,0,90,24,7,7,95179,30510,13.2,17,50.6,34.3,16.2,0,0,4,TRUE,FALSE,15,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Arinos,Norte,acelerado,2035,45068,7507,1081,16,3,3,69,0,87,23,7,7,92762,29818,12.9,17,50.6,34.5,16.1,0,0,4,TRUE,FALSE,15,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Arinos,Norte,acelerado,2036,43734,7475,1103,16,3,3,69,0,85,22,7,7,90254,29098,12.7,17,50.6,34.8,16.1,0,0,4,TRUE,FALSE,15,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Arinos,Norte,acelerado,2037,42367,7435,1124,16,3,3,69,0,81,20,7,7,87674,28353,12.3,17,50.6,35.1,16.1,0,0,4,TRUE,FALSE,15,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Arinos,Norte,acelerado,2038,40973,7386,1143,15,2,2,69,0,80,20,7,7,85033,27585,12.1,17,50.5,35.4,16,0,0,4,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Arinos,Norte,acelerado,2039,39556,7328,1160,15,2,2,69,0,78,20,7,7,82341,26800,11.7,17,50.5,35.7,16,0,0,4,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Arinos,Norte,acelerado,2040,38122,7257,1173,15,2,2,69,0,75,19,6,6,79599,25995,11.4,16.8,50.5,36,16,0,0,4,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Arinos,Norte,acelerado,2041,36679,7170,1185,15,2,2,69,0,73,18,6,6,76820,25170,11.2,16.8,50.5,36.4,16,0,0,4,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Arinos,Norte,conservador,2026,54721,7135,863,20,7,4,69,0,103,34,9,9,110154,34521,15.2,17.6,50.7,32.6,20.6,0,0,4,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Arinos,Norte,conservador,2027,54854,7371,901,21,8,5,69,0,103,34,9,9,110696,34792,15.2,17.6,50.7,33,18.9,0,0,4,TRUE,FALSE,13,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Arinos,Norte,conservador,2028,54952,7602,942,21,8,5,69,0,103,34,9,9,111165,35039,15.2,17.6,50.7,33.3,18.9,0,0,4,TRUE,FALSE,13,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Arinos,Norte,conservador,2029,55020,7831,986,21,8,5,69,0,104,35,9,9,111577,35268,15.2,17.6,50.7,33.8,18.7,0,0,4,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Arinos,Norte,conservador,2030,55056,8053,1034,20,7,4,69,0,104,35,9,9,111922,35477,15.2,17.6,50.7,34.2,18.8,0,0,4,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Arinos,Norte,conservador,2031,55057,8273,1083,20,7,4,69,0,104,35,9,9,112199,35664,15.1,17.6,50.7,34.6,18.8,0,0,4,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Arinos,Norte,conservador,2032,55019,8490,1137,20,7,4,69,0,104,35,9,9,112399,35828,15.1,17.6,50.7,35,18.7,0,0,4,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Arinos,Norte,conservador,2033,54943,8700,1193,20,7,4,69,0,104,35,9,9,112521,35968,15.1,17.6,50.7,35.4,18.8,0,0,4,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Arinos,Norte,conservador,2034,54829,8905,1251,20,7,4,69,0,105,36,9,9,112567,36082,15,17.6,50.7,35.9,18.8,0,0,4,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Arinos,Norte,conservador,2035,54678,9109,1312,20,7,4,69,0,106,37,9,9,112542,36178,15,17.6,50.7,36.3,18.9,0,0,4,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Arinos,Norte,conservador,2036,54492,9313,1374,20,7,4,69,0,105,36,9,9,112454,36253,14.9,17.6,50.7,36.8,19,0,0,4,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Arinos,Norte,conservador,2037,54268,9522,1440,19,6,3,69,0,104,35,9,9,112300,36315,14.8,17.6,50.7,37.3,19,0,0,4,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Arinos,Norte,conservador,2038,54010,9736,1506,19,6,3,69,0,104,35,9,9,112091,36363,14.8,17.6,50.7,37.8,19,0,0,4,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Arinos,Norte,conservador,2039,53719,9951,1574,19,6,3,69,0,104,35,9,9,111821,36394,14.7,17.6,50.7,38.3,19.1,0,0,4,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Arinos,Norte,conservador,2040,53395,10165,1643,19,6,3,69,0,104,35,9,9,111488,36408,14.6,17.7,50.7,38.8,19.1,0,0,4,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Arinos,Norte,conservador,2041,53040,10368,1714,19,6,3,69,0,104,35,9,9,111085,36396,14.5,17.7,50.7,39.4,19.3,0,0,4,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Arinos,Norte,provavel,2026,54721,7135,863,20,7,4,69,0,103,34,9,9,110154,34521,15.2,17.6,50.7,32.6,20.6,0,0,4,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Arinos,Norte,provavel,2027,54432,7313,895,20,7,4,69,0,103,34,9,9,109841,34523,15.1,17.6,50.7,32.9,18.7,0,0,4,TRUE,FALSE,13,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Arinos,Norte,provavel,2028,54092,7483,927,19,6,3,69,0,102,33,9,9,109426,34491,14.9,17.6,50.7,33.1,18.4,0,0,4,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Arinos,Norte,provavel,2029,53698,7642,962,19,6,3,69,0,102,33,9,9,108896,34420,14.8,17.6,50.7,33.4,18.3,0,0,4,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Arinos,Norte,provavel,2030,53256,7790,998,19,6,3,69,0,102,33,9,9,108264,34316,14.7,17.6,50.7,33.8,18.2,0,0,4,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Arinos,Norte,provavel,2031,52758,7929,1039,19,6,3,69,0,101,32,9,9,107515,34175,14.6,17.6,50.7,34.1,18.2,0,0,4,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Arinos,Norte,provavel,2032,52207,8055,1079,19,6,3,69,0,99,30,9,9,106653,33997,14.4,17.5,50.7,34.4,18.1,0,0,4,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Arinos,Norte,provavel,2033,51602,8171,1121,19,6,3,69,0,98,29,8,8,105679,33779,14.3,17.3,50.7,34.6,17.8,0,0,4,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Arinos,Norte,provavel,2034,50947,8276,1162,19,6,3,69,0,98,29,8,8,104599,33528,14.2,17.3,50.7,35,17.7,0,0,4,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Arinos,Norte,provavel,2035,50246,8370,1205,19,6,3,69,0,97,28,8,8,103419,33244,14,17.3,50.7,35.4,17.6,0,0,4,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Arinos,Norte,provavel,2036,49497,8460,1249,18,5,3,69,0,96,27,8,8,102146,32931,13.8,17.3,50.7,35.7,17.6,0,0,4,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Arinos,Norte,provavel,2037,48706,8547,1293,18,5,3,69,0,95,26,8,8,100792,32594,13.6,17.3,50.7,36.1,17.6,0,0,4,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Arinos,Norte,provavel,2038,47875,8629,1336,17,4,3,69,0,92,23,8,8,99357,32230,13.3,17.2,50.7,36.5,17.5,0,0,4,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Arinos,Norte,provavel,2039,47006,8707,1378,17,4,3,69,0,91,23,8,8,97846,31845,13.2,17.3,50.6,36.9,17.5,0,0,4,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Arinos,Norte,provavel,2040,46104,8777,1419,17,4,3,69,0,90,23,8,8,96266,31436,13,17.3,50.6,37.3,17.6,0,0,4,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Arinos,Norte,provavel,2041,45170,8830,1459,17,4,3,69,0,89,23,8,8,94604,30996,12.8,17.3,50.6,37.8,17.6,0,0,4,TRUE,FALSE,14,Prioridade 4 — Monitoramento,4,Baixo
+Vale do Peixoto,Norte,acelerado,2026,103162,13452,1627,38,14,7,105,0,193,88,14,14,207668,65082,15.6,18.2,50.9,33.4,22.5,1,1,5,TRUE,FALSE,5,Prioridade 2 — Alta,2,Alto
+Vale do Peixoto,Norte,acelerado,2027,102243,13739,1681,35,11,5,105,0,191,86,14,14,206325,64847,15.3,18.2,51,33.7,20.4,1,0,5,TRUE,FALSE,7,Prioridade 2 — Alta,2,Alto
+Vale do Peixoto,Norte,acelerado,2028,101282,14011,1736,36,12,6,105,0,190,85,14,14,204888,64578,15.3,18.2,50.9,34,20.1,1,0,5,TRUE,FALSE,7,Prioridade 2 — Alta,2,Alto
+Vale do Peixoto,Norte,acelerado,2029,100286,14271,1796,36,12,6,105,0,189,84,15,15,203370,64282,15.2,18.3,50.9,34.3,20.2,1,0,5,TRUE,FALSE,7,Prioridade 2 — Alta,2,Alto
+Vale do Peixoto,Norte,acelerado,2030,99259,14520,1863,35,11,6,105,0,187,83,15,15,201781,63959,15,18.4,50.9,34.6,20,1,0,5,TRUE,FALSE,7,Prioridade 2 — Alta,2,Alto
+Vale do Peixoto,Norte,acelerado,2031,98192,14755,1933,35,11,6,105,0,185,83,14,14,200100,63605,14.9,18.2,50.9,34.9,19.6,1,0,5,TRUE,FALSE,7,Prioridade 2 — Alta,2,Alto
+Vale do Peixoto,Norte,acelerado,2032,97082,14981,2006,35,11,6,105,0,185,84,14,14,198330,63219,14.7,18.2,50.9,35.2,19.4,1,0,5,TRUE,FALSE,7,Prioridade 2 — Alta,2,Alto
+Vale do Peixoto,Norte,acelerado,2033,95935,15191,2081,35,11,6,105,0,182,83,14,14,196470,62802,14.6,18.2,50.9,35.6,19.2,1,0,5,TRUE,FALSE,7,Prioridade 2 — Alta,2,Alto
+Vale do Peixoto,Norte,acelerado,2034,94758,15390,2163,34,10,6,105,0,180,83,14,14,194542,62359,14.4,18.2,50.9,36,18.9,1,0,5,TRUE,FALSE,8,Prioridade 2 — Alta,2,Alto
+Vale do Peixoto,Norte,acelerado,2035,93547,15583,2243,35,11,7,105,0,179,83,13,13,192544,61892,14.3,18,50.9,36.3,18.7,1,0,5,TRUE,FALSE,10,Prioridade 2 — Alta,2,Alto
+Vale do Peixoto,Norte,acelerado,2036,92312,15778,2328,34,10,6,105,0,176,82,14,14,190502,61417,14.1,18.2,50.9,36.7,18.7,1,0,5,TRUE,FALSE,10,Prioridade 2 — Alta,2,Alto
+Vale do Peixoto,Norte,acelerado,2037,91053,15978,2417,33,9,5,105,0,176,84,14,14,188423,60931,13.9,18.3,50.9,37.2,18.7,1,0,5,TRUE,FALSE,10,Prioridade 2 — Alta,2,Alto
+Vale do Peixoto,Norte,acelerado,2038,89774,16183,2506,34,10,5,105,0,172,82,14,14,186314,60440,13.8,18.2,50.9,37.6,18.7,1,0,5,TRUE,FALSE,10,Prioridade 2 — Alta,2,Alto
+Vale do Peixoto,Norte,acelerado,2039,88476,16389,2592,33,10,5,105,0,171,82,14,14,184169,59941,13.6,18.2,50.9,38.1,18.6,1,0,5,TRUE,FALSE,10,Prioridade 2 — Alta,2,Alto
+Vale do Peixoto,Norte,acelerado,2040,87164,16592,2683,31,9,4,105,0,170,83,13,13,181996,59432,13.4,18.1,50.9,38.5,18.6,1,0,5,TRUE,FALSE,10,Prioridade 2 — Alta,2,Alto
+Vale do Peixoto,Norte,acelerado,2041,85842,16779,2774,32,10,4,105,0,166,81,13,13,179784,58903,13.3,18.1,50.9,39,18.6,1,0,5,TRUE,FALSE,10,Prioridade 2 — Alta,2,Alto
+Vale do Peixoto,Norte,conservador,2026,103162,13452,1627,38,14,7,105,0,193,88,14,14,207668,65082,15.6,18.2,50.9,33.4,22.5,1,1,5,TRUE,FALSE,5,Prioridade 2 — Alta,2,Alto
+Vale do Peixoto,Norte,conservador,2027,103285,13879,1698,37,13,6,105,0,194,89,14,14,208429,65508,15.6,18.2,50.9,33.8,20.8,1,0,5,TRUE,FALSE,7,Prioridade 2 — Alta,2,Alto
+Vale do Peixoto,Norte,conservador,2028,103372,14301,1772,37,13,7,105,0,195,90,14,14,209118,65911,15.5,18.2,51,34.2,20.9,1,0,5,TRUE,FALSE,7,Prioridade 2 — Alta,2,Alto
+Vale do Peixoto,Norte,conservador,2029,103424,14717,1852,36,12,6,105,0,194,89,14,14,209733,66292,15.5,18.2,51,34.6,20.6,1,0,5,TRUE,FALSE,7,Prioridade 2 — Alta,2,Alto
+Vale do Peixoto,Norte,conservador,2030,103445,15131,1941,36,12,6,105,0,195,90,14,14,210290,66654,15.5,18.2,51,35,20.8,1,0,5,TRUE,FALSE,7,Prioridade 2 — Alta,2,Alto
+Vale do Peixoto,Norte,conservador,2031,103425,15542,2035,36,12,6,105,0,195,90,15,15,210767,66995,15.5,18.4,51,35.4,20.9,1,0,5,TRUE,FALSE,7,Prioridade 2 — Alta,2,Alto
+Vale do Peixoto,Norte,conservador,2032,103358,15949,2136,36,12,6,105,0,196,91,15,15,211151,67304,15.5,18.5,51,35.9,20.8,1,0,5,TRUE,FALSE,7,Prioridade 2 — Alta,2,Alto
+Vale do Peixoto,Norte,conservador,2033,103243,16348,2241,37,13,6,105,0,196,91,15,15,211437,67585,15.5,18.5,51,36.4,20.9,1,0,5,TRUE,FALSE,7,Prioridade 2 — Alta,2,Alto
+Vale do Peixoto,Norte,conservador,2034,103086,16744,2352,36,12,6,105,0,196,91,15,15,211642,67840,15.4,18.5,51,36.8,20.9,1,0,5,TRUE,FALSE,7,Prioridade 2 — Alta,2,Alto
+Vale do Peixoto,Norte,conservador,2035,102888,17140,2468,36,12,6,105,0,197,92,15,15,211771,68074,15.4,18.5,51,37.3,20.9,1,0,5,TRUE,FALSE,7,Prioridade 2 — Alta,2,Alto
+Vale do Peixoto,Norte,conservador,2036,102650,17545,2591,36,12,6,105,0,196,91,15,15,211836,68295,15.3,18.5,51,37.8,21,1,0,5,TRUE,FALSE,7,Prioridade 2 — Alta,2,Alto
+Vale do Peixoto,Norte,conservador,2037,102369,17963,2716,37,13,6,105,0,196,91,14,14,211839,68502,15.3,18.3,51,38.3,20.8,1,0,5,TRUE,FALSE,10,Prioridade 2 — Alta,2,Alto
+Vale do Peixoto,Norte,conservador,2038,102050,18395,2848,37,13,6,105,0,196,91,14,14,211789,68703,15.3,18.4,51,38.9,20.9,1,0,5,TRUE,FALSE,10,Prioridade 2 — Alta,2,Alto
+Vale do Peixoto,Norte,conservador,2039,101696,18838,2982,37,13,6,105,0,196,91,14,14,211689,68896,15.2,18.4,51,39.4,20.9,1,0,5,TRUE,FALSE,10,Prioridade 2 — Alta,2,Alto
+Vale do Peixoto,Norte,conservador,2040,101304,19283,3119,35,11,6,105,0,195,90,14,14,211519,69070,15.1,18.4,51,40,20.9,1,0,5,TRUE,FALSE,10,Prioridade 2 — Alta,2,Alto
+Vale do Peixoto,Norte,conservador,2041,100881,19719,3260,35,11,6,105,0,195,90,14,14,211281,69222,15,18.4,51,40.6,21,1,0,5,TRUE,FALSE,10,Prioridade 2 — Alta,2,Alto
+Vale do Peixoto,Norte,provavel,2026,103162,13452,1627,38,14,7,105,0,193,88,14,14,207668,65082,15.6,18.2,50.9,33.4,22.5,1,1,5,TRUE,FALSE,5,Prioridade 2 — Alta,2,Alto
+Vale do Peixoto,Norte,provavel,2027,102413,13762,1684,35,11,5,105,0,191,86,14,14,206668,64954,15.4,18.2,50.9,33.7,20.7,1,0,5,TRUE,FALSE,7,Prioridade 2 — Alta,2,Alto
+Vale do Peixoto,Norte,provavel,2028,101634,14060,1742,36,12,6,105,0,190,85,14,14,205600,64804,15.3,18.2,50.9,34,20.4,1,1,5,TRUE,FALSE,7,Prioridade 2 — Alta,2,Alto
+Vale do Peixoto,Norte,provavel,2029,100828,14349,1806,36,12,6,105,0,190,85,14,14,204470,64630,15.2,18.2,50.9,34.3,20.2,1,0,5,TRUE,FALSE,7,Prioridade 2 — Alta,2,Alto
+Vale do Peixoto,Norte,provavel,2030,100001,14629,1875,35,11,6,105,0,189,84,15,15,203291,64438,15,18.4,51,34.7,20.3,1,0,5,TRUE,FALSE,7,Prioridade 2 — Alta,2,Alto
+Vale do Peixoto,Norte,provavel,2031,99146,14899,1952,36,12,6,105,0,187,82,14,14,202046,64223,15,18.2,50.9,35,20.1,1,0,5,TRUE,FALSE,8,Prioridade 2 — Alta,2,Alto
+Vale do Peixoto,Norte,provavel,2032,98256,15162,2030,35,11,6,105,0,186,82,14,14,200729,63983,14.8,18.2,50.9,35.3,20,1,0,5,TRUE,FALSE,8,Prioridade 2 — Alta,2,Alto
+Vale do Peixoto,Norte,provavel,2033,97336,15413,2114,34,10,6,105,0,185,82,14,14,199340,63718,14.6,18.2,50.9,35.7,19.9,1,0,5,TRUE,FALSE,9,Prioridade 2 — Alta,2,Alto
+Vale do Peixoto,Norte,provavel,2034,96391,15656,2199,34,10,6,105,0,184,82,14,14,197896,63433,14.5,18.2,50.9,36.1,19.7,1,0,5,TRUE,FALSE,10,Prioridade 2 — Alta,2,Alto
+Vale do Peixoto,Norte,provavel,2035,95422,15895,2289,35,11,6,105,0,182,81,14,14,196401,63133,14.4,18.2,50.9,36.5,19.6,1,0,5,TRUE,FALSE,10,Prioridade 2 — Alta,2,Alto
+Vale do Peixoto,Norte,provavel,2036,94429,16140,2382,34,10,5,105,0,181,81,14,14,194871,62824,14.3,18.2,50.9,36.9,19.5,1,0,5,TRUE,FALSE,10,Prioridade 2 — Alta,2,Alto
+Vale do Peixoto,Norte,provavel,2037,93417,16392,2480,33,9,5,105,0,180,81,14,14,193313,62512,14.1,18.2,50.9,37.4,19.4,1,0,5,TRUE,FALSE,10,Prioridade 2 — Alta,2,Alto
+Vale do Peixoto,Norte,provavel,2038,92386,16653,2577,34,10,6,105,0,179,82,14,14,191734,62198,14,18.2,50.9,37.9,19.5,1,0,5,TRUE,FALSE,9,Prioridade 2 — Alta,2,Alto
+Vale do Peixoto,Norte,provavel,2039,91340,16920,2677,34,10,6,105,0,176,80,14,14,190131,61881,13.9,18.2,50.9,38.4,19.5,1,0,5,TRUE,FALSE,10,Prioridade 2 — Alta,2,Alto
+Vale do Peixoto,Norte,provavel,2040,90280,17184,2779,33,10,6,105,0,175,80,14,14,188500,61554,13.8,18.3,50.9,38.9,19.4,1,0,5,TRUE,FALSE,11,Prioridade 2 — Alta,2,Alto
+Vale do Peixoto,Norte,provavel,2041,89209,17438,2883,32,9,5,105,0,173,80,13,13,186837,61214,13.6,18.1,50.9,39.3,19.4,1,0,5,TRUE,FALSE,11,Prioridade 2 — Alta,2,Alto

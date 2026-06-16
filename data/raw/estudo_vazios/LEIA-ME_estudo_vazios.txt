@@ -1,0 +1,15 @@
+Bases do estudo técnico de vazios assistenciais SES/MT.
+
+Esta pasta deve conter as planilhas utilizadas para criar a camada de Vazios Assistenciais Atuais do Sistema 3.
+
+Arquivos esperados:
+- matriz_dados_epidemiologica.xlsx
+- dados_estrutura_instalada.xlsx
+- matriz_estrutura_oferta.xlsx
+- dados_operacional_producao.xlsx
+- matriz_operacional_producao.xlsx
+
+O pipeline R trata essas bases como camada de qualificação da pressão futura, e não como substituição do Sistema MAC/CNES/capacidade instalada.
+
+Comando:
+Rscript r_modelagem/99_pipeline_completo.R

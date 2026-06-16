@@ -1,0 +1,143 @@
+codigo_ibge,municipio,anos_disponiveis,menor_ano,maior_ano,populacao_ultima,regiao_saude,macrorregiao,polo_regional,fator_economico,dado_simulado,nome_corrigido,regionalizacao_informada,nome_suspeito,problema,severidade
+5100102,Acorizal,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,4948,Baixada Cuiabana,Centro Norte,Cuiabá,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5100250,Alta Floresta,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,62158,Alto Tapajós,Norte,Alta Floresta,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5100300,Alto Araguaia,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,17751,Sul Matogrossense,Sul,Rondonópolis,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5100359,Alto Boa Vista,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,5920,Norte Araguaia Karajá,Leste,São Félix do Araguaia,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5100409,Alto Garças,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,13956,Sul Matogrossense,Sul,Rondonópolis,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5100508,Alto Paraguai,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,7525,Centro Norte,Centro Noroeste,Diamantino,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5100607,Alto Taquari,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,11877,Sul Matogrossense,Sul,Rondonópolis,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5100805,Apiacás,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,8693,Alto Tapajós,Norte,Alta Floresta,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5101001,Araguaiana,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,4005,Garças Araguaia,Leste,Barra do Garças,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5101209,Araguainha,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,997,Sul Matogrossense,Sul,Rondonópolis,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5101258,Araputanga,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,14805,Oeste Matogrossense,Oeste,Cáceres,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5101308,Arenápolis,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,10769,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5101407,Aripuanã,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,26558,Noroeste Matogrossense,Centro Noroeste,Juína,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5101704,Barra Do Bugres,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,29406,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5101803,Barra Do Garças,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,73878,Garças Araguaia,Leste,Barra do Garças,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5101605,Barão De Melgaço,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,7137,Baixada Cuiabana,Centro Norte,Cuiabá,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5101837,Boa Esperança do Norte,2025,2025,2025,5877,Teles Pires,Norte,Sinop,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5101852,Bom Jesus Do Araguaia,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,7912,Médio Araguaia,Leste,Água Boa,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5101902,Brasnorte,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,17645,Noroeste Matogrossense,Centro Noroeste,Juína,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5102603,Campinápolis,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,15808,Garças Araguaia,Leste,Barra do Garças,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5102637,Campo Novo Do Parecis,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,51722,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5102678,Campo Verde,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,49053,Sul Matogrossense,Sul,Rondonópolis,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5102686,Campos De Júlio,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,9946,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5102694,Canabrava Do Norte,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,4451,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5102702,Canarana,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,28324,Médio Araguaia,Leste,Água Boa,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5102793,Carlinda,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,10260,Alto Tapajós,Norte,Alta Floresta,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5102850,Castanheira,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,7392,Noroeste Matogrossense,Centro Noroeste,Juína,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5103007,Chapada Dos Guimarães,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,19458,Baixada Cuiabana,Centro Norte,Cuiabá,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5103056,Cláudia,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,9301,Teles Pires,Norte,Sinop,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5103106,Cocalinho,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,6495,Médio Araguaia,Leste,Água Boa,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5103254,Colniza,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,26026,Noroeste Matogrossense,Centro Noroeste,Juína,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5103205,Colíder,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,32054,Norte Matogrossense,Norte,Colíder,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5103304,Comodoro,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,18469,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5103353,Confresa,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,38460,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5103361,Conquista D'oeste,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,3908,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5103379,Cotriguaçu,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,10030,Noroeste Matogrossense,Centro Noroeste,Juína,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5103403,Cuiabá,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,691875,Baixada Cuiabana,Centro Norte,Cuiabá,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5103437,Curvelândia,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,4970,Oeste Matogrossense,Oeste,Cáceres,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5102504,Cáceres,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,91767,Oeste Matogrossense,Oeste,Cáceres,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5103452,Denise,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,6675,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5103502,Diamantino,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,22623,Centro Norte,Centro Noroeste,Diamantino,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5103601,Dom Aquino,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,7890,Sul Matogrossense,Sul,Rondonópolis,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5103700,Feliz Natal,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,10523,Teles Pires,Norte,Sinop,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5103809,Figueirópolis D'oeste,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,3056,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5103858,Gaúcha Do Norte,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,9397,Médio Araguaia,Leste,Água Boa,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5103908,General Carneiro,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,6319,Garças Araguaia,Leste,Barra do Garças,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5103957,Glória D'oeste,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,2878,Oeste Matogrossense,Oeste,Cáceres,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5104104,Guarantã Do Norte,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,31209,Vale do Peixoto,Norte,Peixoto de Azevedo,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5104203,Guiratinga,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,10252,Sul Matogrossense,Sul,Rondonópolis,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5104500,Indiavaí,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,2172,Oeste Matogrossense,Oeste,Cáceres,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5104526,Ipiranga Do Norte,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,8658,Teles Pires,Norte,Sinop,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5104542,Itanhangá,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,8257,Teles Pires,Norte,Sinop,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5104559,Itaúba,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,5201,Norte Matogrossense,Norte,Colíder,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5104609,Itiquira,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,12587,Sul Matogrossense,Sul,Rondonópolis,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5104807,Jaciara,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,29803,Sul Matogrossense,Sul,Rondonópolis,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5104906,Jangada,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,7413,Baixada Cuiabana,Centro Norte,Cuiabá,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5105002,Jauru,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,7881,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5105101,Juara,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,36089,Vale do Arinos,Norte,Juara,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5105176,Juruena,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,10057,Noroeste Matogrossense,Centro Noroeste,Juína,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5105200,Juscimeira,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,11622,Sul Matogrossense,Sul,Rondonópolis,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5105150,Juína,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,48396,Noroeste Matogrossense,Centro Noroeste,Juína,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5105234,Lambari D'oeste,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,4662,Oeste Matogrossense,Oeste,Cáceres,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5105259,Lucas Do Rio Verde,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,95792,Teles Pires,Norte,Sinop,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5105309,Luciara,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,2616,Norte Araguaia Karajá,Leste,São Félix do Araguaia,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5105580,Marcelândia,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,11355,Norte Matogrossense,Norte,Colíder,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5105606,Matupá,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,21959,Vale do Peixoto,Norte,Peixoto de Azevedo,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5105622,Mirassol D'oeste,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,27637,Oeste Matogrossense,Oeste,Cáceres,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5105903,Nobres,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,15796,Centro Norte,Centro Noroeste,Diamantino,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5106000,Nortelândia,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,5890,Centro Norte,Centro Noroeste,Diamantino,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5106109,Nossa Senhora Do Livramento,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,11658,Baixada Cuiabana,Centro Norte,Cuiabá,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5106158,Nova Bandeirantes,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,14340,Alto Tapajós,Norte,Alta Floresta,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5106208,Nova Brasilândia,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,3791,Baixada Cuiabana,Centro Norte,Cuiabá,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5106216,Nova Canaã Do Norte,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,11734,Norte Matogrossense,Norte,Colíder,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5108808,Nova Guarita,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,4546,Norte Matogrossense,Norte,Colíder,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5106182,Nova Lacerda,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,7072,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5108857,Nova Marilândia,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,3731,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5108907,Nova Maringá,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,5705,Centro Norte,Centro Noroeste,Diamantino,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5108956,Nova Monte Verde,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,8470,Alto Tapajós,Norte,Alta Floresta,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5106224,Nova Mutum,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,63455,Teles Pires,Norte,Sinop,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5106174,Nova Nazaré,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,4575,Médio Araguaia,Leste,Água Boa,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5106232,Nova Olímpia,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,16204,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5106190,Nova Santa Helena,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,4502,Norte Matogrossense,Norte,Colíder,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5106240,Nova Ubiratã,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,9760,Teles Pires,Norte,Sinop,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5106257,Nova Xavantina,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,25915,Garças Araguaia,Leste,Barra do Garças,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5106273,Novo Horizonte Do Norte,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,3267,Vale do Arinos,Norte,Juara,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5106265,Novo Mundo,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,6368,Vale do Peixoto,Norte,Peixoto de Azevedo,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5106315,Novo Santo Antônio,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,2041,Norte Araguaia Karajá,Leste,São Félix do Araguaia,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5106281,Novo São Joaquim,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,7239,Garças Araguaia,Leste,Barra do Garças,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5106307,Paranatinga,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,28870,Sul Matogrossense,Sul,Rondonópolis,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5106299,Paranaíta,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,12079,Alto Tapajós,Norte,Alta Floresta,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5106372,Pedra Preta,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,18946,Sul Matogrossense,Sul,Rondonópolis,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5106422,Peixoto De Azevedo,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,33754,Vale do Peixoto,Norte,Peixoto de Azevedo,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5106455,Planalto Da Serra,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,3328,Baixada Cuiabana,Centro Norte,Cuiabá,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5106505,Poconé,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,31203,Baixada Cuiabana,Centro Norte,Cuiabá,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5106653,Pontal Do Araguaia,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,7441,Garças Araguaia,Leste,Barra do Garças,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5106703,Ponte Branca,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,2098,Garças Araguaia,Leste,Barra do Garças,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5106752,Pontes E Lacerda,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,55762,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5106778,Porto Alegre Do Norte,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,12649,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5106802,Porto Dos Gaúchos,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,5705,Vale do Arinos,Norte,Juara,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5106828,Porto Esperidião,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,10088,Oeste Matogrossense,Oeste,Cáceres,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5106851,Porto Estrela,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,3141,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5107008,Poxoréu,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,25103,Sul Matogrossense,Sul,Rondonópolis,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5107040,Primavera Do Leste,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,96006,Sul Matogrossense,Sul,Rondonópolis,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5107065,Querência,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,31100,Médio Araguaia,Leste,Água Boa,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5107156,Reserva Do Cabaçal,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,2020,Oeste Matogrossense,Oeste,Cáceres,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5107180,Ribeirão Cascalheira,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,10541,Médio Araguaia,Leste,Água Boa,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5107198,Ribeirãozinho,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,2733,Garças Araguaia,Leste,Barra do Garças,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5107206,Rio Branco,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,4440,Oeste Matogrossense,Oeste,Cáceres,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5107578,Rondolândia,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,3518,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5107602,Rondonópolis,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,263708,Sul Matogrossense,Sul,Rondonópolis,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5107701,Rosário Oeste,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,15041,Centro Norte,Centro Noroeste,Diamantino,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5107750,Salto Do Céu,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,3657,Oeste Matogrossense,Oeste,Cáceres,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5107248,Santa Carmem,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,5795,Teles Pires,Norte,Sinop,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5107743,Santa Cruz Do Xingu,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,2904,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5107768,Santa Rita Do Trivelato,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,3536,Teles Pires,Norte,Sinop,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5107776,Santa Terezinha,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,7737,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5107263,Santo Afonso,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,2416,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5107800,Santo Antônio De Leverger,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,16839,Baixada Cuiabana,Centro Norte,Cuiabá,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5107792,Santo Antônio Do Leste,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,4244,Sul Matogrossense,Sul,Rondonópolis,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5107875,Sapezal,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,32514,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5107883,Serra Nova Dourada,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,1941,Norte Araguaia Karajá,Leste,São Félix do Araguaia,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5107909,Sinop,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,223780,Teles Pires,Norte,Sinop,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5107925,Sorriso,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,124665,Teles Pires,Norte,Sinop,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5107859,São Félix Do Araguaia,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,14604,Norte Araguaia Karajá,Leste,São Félix do Araguaia,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5107297,São José Do Povo,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,2716,Sul Matogrossense,Sul,Rondonópolis,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5107305,São José Do Rio Claro,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,14455,Centro Norte,Centro Noroeste,Diamantino,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5107354,São José Do Xingu,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,6234,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5107107,São José Dos Quatro Marcos,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,17721,Oeste Matogrossense,Oeste,Cáceres,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5107404,São Pedro Da Cipa,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,4250,Sul Matogrossense,Sul,Rondonópolis,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5107941,Tabaporã,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,9895,Vale do Arinos,Norte,Juara,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5107958,Tangará Da Serra,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,114603,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5108006,Tapurah,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,15638,Teles Pires,Norte,Sinop,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5108055,Terra Nova Do Norte,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,10591,Vale do Peixoto,Norte,Peixoto de Azevedo,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5108105,Tesouro,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,2935,Sul Matogrossense,Sul,Rondonópolis,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5108204,Torixoréu,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,4238,Garças Araguaia,Leste,Barra do Garças,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5108303,União Do Sul,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,3904,Teles Pires,Norte,Sinop,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5108352,Vale De São Domingos,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,2892,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5108501,Vera,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,10758,Teles Pires,Norte,Sinop,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5105507,Vila Bela Da Santíssima Trindade,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,17592,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5108600,Vila Rica,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,19686,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5108402,Várzea Grande,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,318922,Baixada Cuiabana,Centro Norte,Cuiabá,outro,FALSE,FALSE,TRUE,FALSE,OK,OK
+5100201,Água Boa,"2019, 2020, 2021, 2022, 2024, 2025",2019,2025,32099,Médio Araguaia,Leste,Água Boa,outro,FALSE,FALSE,TRUE,FALSE,OK,OK

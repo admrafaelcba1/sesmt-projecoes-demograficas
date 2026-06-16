@@ -1,0 +1,23 @@
+Regionalização SES/MT — Sistema de Projeções Demográficas
+
+Arquivo esperado pelo pipeline:
+  data/raw/regionalizacao/regionalizacao_mt.csv
+
+Colunas recomendadas:
+  codigo_ibge
+  municipio
+  regiao_saude
+  macrorregiao
+  polo_regional
+  fator_economico
+
+O pipeline v13 gera automaticamente um template com os municípios encontrados em:
+  data/raw/regionalizacao/regionalizacao_mt_template.csv
+
+Preencha esse template com a regionalização oficial/validada e salve uma cópia como:
+  regionalizacao_mt.csv
+
+Depois rode novamente:
+  Rscript r_modelagem/99_pipeline_completo.R
+
+Enquanto regionalizacao_mt.csv não existir ou estiver incompleta, os painéis regionais devem ser interpretados como provisórios.

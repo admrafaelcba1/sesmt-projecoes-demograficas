@@ -1,0 +1,143 @@
+﻿codigo_ibge,municipio,regiao_saude,macrorregiao,polo_regional,fator_economico,observacao
+5100102,Acorizal,Baixada Cuiabana,Centro Norte,Cuiabá,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5100250,Alta Floresta,Alto Tapajós,Norte,Alta Floresta,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5100300,Alto Araguaia,Sul Matogrossense,Sul,Rondonópolis,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5100359,Alto Boa Vista,Norte Araguaia Karajá,Leste,São Félix do Araguaia,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5100409,Alto Garças,Sul Matogrossense,Sul,Rondonópolis,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5100508,Alto Paraguai,Centro Norte,Centro Noroeste,Diamantino,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5100607,Alto Taquari,Sul Matogrossense,Sul,Rondonópolis,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5100805,Apiacás,Alto Tapajós,Norte,Alta Floresta,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5101001,Araguaiana,Garças Araguaia,Leste,Barra do Garças,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5101209,Araguainha,Sul Matogrossense,Sul,Rondonópolis,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5101258,Araputanga,Oeste Matogrossense,Oeste,Cáceres,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5101308,Arenápolis,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5101407,Aripuanã,Noroeste Matogrossense,Centro Noroeste,Juína,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5101704,Barra Do Bugres,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5101803,Barra Do Garças,Garças Araguaia,Leste,Barra do Garças,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5101605,Barão De Melgaço,Baixada Cuiabana,Centro Norte,Cuiabá,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5101837,Boa Esperança Do Norte,Teles Pires,Norte,Sinop,outro,Boa Esperança do Norte: incluído na Região de Saúde Teles Pires para fins de atualização do sistema.
+5106208,Nova Brasilândia,Baixada Cuiabana,Centro Norte,Cuiabá,outro,"Correção v26: substituído registro de compatibilidade 5100025 por Nova Brasilândia (5106208), ausente na regionalização anterior. Boa Esperança do Norte permanece apenas como 5101837."
+5101852,Bom Jesus Do Araguaia,Médio Araguaia,Leste,Água Boa,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5101902,Brasnorte,Noroeste Matogrossense,Centro Noroeste,Juína,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5102603,Campinápolis,Garças Araguaia,Leste,Barra do Garças,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5102637,Campo Novo Do Parecis,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5102678,Campo Verde,Sul Matogrossense,Sul,Rondonópolis,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5102686,Campos De Júlio,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5102694,Canabrava Do Norte,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5102702,Canarana,Médio Araguaia,Leste,Água Boa,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5102793,Carlinda,Alto Tapajós,Norte,Alta Floresta,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5102850,Castanheira,Noroeste Matogrossense,Centro Noroeste,Juína,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5103007,Chapada Dos Guimarães,Baixada Cuiabana,Centro Norte,Cuiabá,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5103056,Cláudia,Teles Pires,Norte,Sinop,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5103106,Cocalinho,Médio Araguaia,Leste,Água Boa,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5103254,Colniza,Noroeste Matogrossense,Centro Noroeste,Juína,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5103205,Colíder,Norte Matogrossense,Norte,Colíder,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5103304,Comodoro,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5103353,Confresa,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5103361,Conquista D'oeste,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5103379,Cotriguaçu,Noroeste Matogrossense,Centro Noroeste,Juína,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5103403,Cuiabá,Baixada Cuiabana,Centro Norte,Cuiabá,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5103437,Curvelândia,Oeste Matogrossense,Oeste,Cáceres,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5102504,Cáceres,Oeste Matogrossense,Oeste,Cáceres,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5103452,Denise,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5103502,Diamantino,Centro Norte,Centro Noroeste,Diamantino,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5103601,Dom Aquino,Sul Matogrossense,Sul,Rondonópolis,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5103700,Feliz Natal,Teles Pires,Norte,Sinop,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5103809,Figueirópolis D'oeste,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5103858,Gaúcha Do Norte,Médio Araguaia,Leste,Água Boa,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5103908,General Carneiro,Garças Araguaia,Leste,Barra do Garças,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5103957,Glória D'oeste,Oeste Matogrossense,Oeste,Cáceres,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5104104,Guarantã Do Norte,Vale do Peixoto,Norte,Peixoto de Azevedo,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5104203,Guiratinga,Sul Matogrossense,Sul,Rondonópolis,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5104500,Indiavaí,Oeste Matogrossense,Oeste,Cáceres,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5104526,Ipiranga Do Norte,Teles Pires,Norte,Sinop,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5104542,Itanhangá,Teles Pires,Norte,Sinop,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5104559,Itaúba,Norte Matogrossense,Norte,Colíder,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5104609,Itiquira,Sul Matogrossense,Sul,Rondonópolis,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5104807,Jaciara,Sul Matogrossense,Sul,Rondonópolis,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5104906,Jangada,Baixada Cuiabana,Centro Norte,Cuiabá,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5105002,Jauru,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5105101,Juara,Vale do Arinos,Norte,Juara,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5105176,Juruena,Noroeste Matogrossense,Centro Noroeste,Juína,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5105200,Juscimeira,Sul Matogrossense,Sul,Rondonópolis,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5105150,Juína,Noroeste Matogrossense,Centro Noroeste,Juína,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5105234,Lambari D'oeste,Oeste Matogrossense,Oeste,Cáceres,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5105259,Lucas Do Rio Verde,Teles Pires,Norte,Sinop,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5105309,Luciara,Norte Araguaia Karajá,Leste,São Félix do Araguaia,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5105580,Marcelândia,Norte Matogrossense,Norte,Colíder,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5105606,Matupá,Vale do Peixoto,Norte,Peixoto de Azevedo,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5105622,Mirassol D'oeste,Oeste Matogrossense,Oeste,Cáceres,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5105903,Nobres,Centro Norte,Centro Noroeste,Diamantino,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5106000,Nortelândia,Centro Norte,Centro Noroeste,Diamantino,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5106109,Nossa Senhora Do Livramento,Baixada Cuiabana,Centro Norte,Cuiabá,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5106158,Nova Bandeirantes,Alto Tapajós,Norte,Alta Floresta,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5106216,Nova Canaã Do Norte,Norte Matogrossense,Norte,Colíder,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5108808,Nova Guarita,Norte Matogrossense,Norte,Colíder,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5106182,Nova Lacerda,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5108857,Nova Marilândia,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5108907,Nova Maringá,Centro Norte,Centro Noroeste,Diamantino,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5108956,Nova Monte Verde,Alto Tapajós,Norte,Alta Floresta,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5106224,Nova Mutum,Teles Pires,Norte,Sinop,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5106174,Nova Nazaré,Médio Araguaia,Leste,Água Boa,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5106232,Nova Olímpia,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5106190,Nova Santa Helena,Norte Matogrossense,Norte,Colíder,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5106240,Nova Ubiratã,Teles Pires,Norte,Sinop,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5106257,Nova Xavantina,Garças Araguaia,Leste,Barra do Garças,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5106273,Novo Horizonte Do Norte,Vale do Arinos,Norte,Juara,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5106265,Novo Mundo,Vale do Peixoto,Norte,Peixoto de Azevedo,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5106315,Novo Santo Antônio,Norte Araguaia Karajá,Leste,São Félix do Araguaia,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5106281,Novo São Joaquim,Garças Araguaia,Leste,Barra do Garças,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5106307,Paranatinga,Sul Matogrossense,Sul,Rondonópolis,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5106299,Paranaíta,Alto Tapajós,Norte,Alta Floresta,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5106372,Pedra Preta,Sul Matogrossense,Sul,Rondonópolis,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5106422,Peixoto De Azevedo,Vale do Peixoto,Norte,Peixoto de Azevedo,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5106455,Planalto Da Serra,Baixada Cuiabana,Centro Norte,Cuiabá,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5106505,Poconé,Baixada Cuiabana,Centro Norte,Cuiabá,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5106653,Pontal Do Araguaia,Garças Araguaia,Leste,Barra do Garças,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5106703,Ponte Branca,Garças Araguaia,Leste,Barra do Garças,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5106752,Pontes E Lacerda,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5106778,Porto Alegre Do Norte,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5106802,Porto Dos Gaúchos,Vale do Arinos,Norte,Juara,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5106828,Porto Esperidião,Oeste Matogrossense,Oeste,Cáceres,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5106851,Porto Estrela,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5107008,Poxoréu,Sul Matogrossense,Sul,Rondonópolis,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5107040,Primavera Do Leste,Sul Matogrossense,Sul,Rondonópolis,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5107065,Querência,Médio Araguaia,Leste,Água Boa,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5107156,Reserva Do Cabaçal,Oeste Matogrossense,Oeste,Cáceres,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5107180,Ribeirão Cascalheira,Médio Araguaia,Leste,Água Boa,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5107198,Ribeirãozinho,Garças Araguaia,Leste,Barra do Garças,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5107206,Rio Branco,Oeste Matogrossense,Oeste,Cáceres,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5107578,Rondolândia,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5107602,Rondonópolis,Sul Matogrossense,Sul,Rondonópolis,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5107701,Rosário Oeste,Centro Norte,Centro Noroeste,Diamantino,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5107750,Salto Do Céu,Oeste Matogrossense,Oeste,Cáceres,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5107248,Santa Carmem,Teles Pires,Norte,Sinop,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5107743,Santa Cruz Do Xingu,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5107768,Santa Rita Do Trivelato,Teles Pires,Norte,Sinop,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5107776,Santa Terezinha,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5107263,Santo Afonso,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5107800,Santo Antônio De Leverger,Baixada Cuiabana,Centro Norte,Cuiabá,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5107792,Santo Antônio Do Leste,Sul Matogrossense,Sul,Rondonópolis,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5107875,Sapezal,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5107883,Serra Nova Dourada,Norte Araguaia Karajá,Leste,São Félix do Araguaia,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5107909,Sinop,Teles Pires,Norte,Sinop,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5107925,Sorriso,Teles Pires,Norte,Sinop,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5107859,São Félix Do Araguaia,Norte Araguaia Karajá,Leste,São Félix do Araguaia,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5107297,São José Do Povo,Sul Matogrossense,Sul,Rondonópolis,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5107305,São José Do Rio Claro,Centro Norte,Centro Noroeste,Diamantino,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5107354,São José Do Xingu,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5107107,São José Dos Quatro Marcos,Oeste Matogrossense,Oeste,Cáceres,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5107404,São Pedro Da Cipa,Sul Matogrossense,Sul,Rondonópolis,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5107941,Tabaporã,Vale do Arinos,Norte,Juara,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5107958,Tangará Da Serra,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5108006,Tapurah,Teles Pires,Norte,Sinop,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5108055,Terra Nova Do Norte,Vale do Peixoto,Norte,Peixoto de Azevedo,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5108105,Tesouro,Sul Matogrossense,Sul,Rondonópolis,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5108204,Torixoréu,Garças Araguaia,Leste,Barra do Garças,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5108303,União Do Sul,Teles Pires,Norte,Sinop,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5108352,Vale De São Domingos,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5108501,Vera,Teles Pires,Norte,Sinop,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5105507,Vila Bela Da Santíssima Trindade,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5108600,Vila Rica,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5108402,Várzea Grande,Baixada Cuiabana,Centro Norte,Cuiabá,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.
+5100201,Água Boa,Médio Araguaia,Leste,Água Boa,outro,Regionalização preenchida com base em documentos SES/MT; fator_economico mantido como campo analítico provisório.

@@ -1,0 +1,769 @@
+regiao_saude,macrorregiao,cenario,ano,populacao_projetada,indice_pressao_assistencial,indice_vazio_atual,risco_agravamento_vazio,municipios,dimensao_critica,classificacao_risco_integrado
+Garças Araguaia,Leste,acelerado,2026,152761,36.28,5.174,48.919,10,Epidemiológica,Moderado
+Garças Araguaia,Leste,conservador,2026,152761,36.28,5.174,48.919,10,Epidemiológica,Moderado
+Garças Araguaia,Leste,provavel,2026,152761,36.28,5.174,48.919,10,Epidemiológica,Moderado
+Garças Araguaia,Leste,provavel,2027,155768,36.85,5.174,48.865,10,Epidemiológica,Moderado
+Garças Araguaia,Leste,conservador,2028,158070,37.41,5.174,48.842,10,Epidemiológica,Moderado
+Garças Araguaia,Leste,conservador,2027,155435,36.83,5.174,48.742000000000004,10,Epidemiológica,Moderado
+Garças Araguaia,Leste,conservador,2030,163219,38.66,5.174,48.611,10,Epidemiológica,Moderado
+Garças Araguaia,Leste,conservador,2029,160665,38,5.174,48.521,10,Epidemiológica,Moderado
+Garças Araguaia,Leste,acelerado,2027,156042,36.86,5.174,48.493,10,Epidemiológica,Moderado
+Garças Araguaia,Leste,provavel,2029,161528,38.1,5.174,48.445,10,Epidemiológica,Moderado
+Garças Araguaia,Leste,provavel,2028,158692,37.45,5.174,48.442,10,Epidemiológica,Moderado
+Garças Araguaia,Leste,acelerado,2028,159204,37.49,5.174,48.278999999999996,10,Epidemiológica,Moderado
+Garças Araguaia,Leste,conservador,2031,165712,39.26,5.174,48.102,10,Epidemiológica,Moderado
+Garças Araguaia,Leste,conservador,2033,170468,40.55,5.174,48.002,10,Epidemiológica,Moderado
+Garças Araguaia,Leste,provavel,2030,164269,38.74,5.174,47.912,10,Epidemiológica,Moderado
+Garças Araguaia,Leste,conservador,2032,168129,39.88,5.174,47.907,10,Epidemiológica,Moderado
+Garças Araguaia,Leste,provavel,2031,166895,39.36,5.174,47.782,10,Epidemiológica,Moderado
+Garças Araguaia,Leste,conservador,2034,172730,41.24,5.174,47.756,10,Epidemiológica,Moderado
+Garças Araguaia,Leste,acelerado,2029,162241,38.14,5.174,47.688,10,Epidemiológica,Moderado
+Garças Araguaia,Leste,conservador,2035,174912,41.9,5.174,47.65,10,Epidemiológica,Moderado
+Garças Araguaia,Leste,conservador,2036,177011,42.59,5.174,47.595,10,Epidemiológica,Moderado
+Garças Araguaia,Leste,provavel,2032,169391,40.01,5.174,47.549,10,Epidemiológica,Moderado
+Garças Araguaia,Leste,acelerado,2030,165137,38.81,5.174,47.367,10,Epidemiológica,Moderado
+Garças Araguaia,Leste,conservador,2037,179021,43.3,5.174,47.214,10,Epidemiológica,Moderado
+Garças Araguaia,Leste,provavel,2033,171746,40.69,5.174,47.208999999999996,10,Epidemiológica,Moderado
+Garças Araguaia,Leste,conservador,2038,180941,44.03,5.174,46.935,10,Epidemiológica,Moderado
+Garças Araguaia,Leste,conservador,2039,182772,44.81,5.174,46.738,10,Epidemiológica,Moderado
+Garças Araguaia,Leste,acelerado,2031,167867,39.46,5.174,46.673,10,Epidemiológica,Moderado
+Garças Araguaia,Leste,provavel,2034,173961,41.38,5.174,46.613,10,Epidemiológica,Moderado
+Garças Araguaia,Leste,conservador,2040,184512,45.56,5.174,46.348,10,Epidemiológica,Moderado
+Baixada Cuiabana,Centro Norte,acelerado,2026,1126489,34.74545454545454,11.986363636363636,46.32090909090909,11,Epidemiológica,Moderado
+Baixada Cuiabana,Centro Norte,conservador,2026,1126489,34.74545454545454,11.986363636363636,46.32090909090909,11,Epidemiológica,Moderado
+Baixada Cuiabana,Centro Norte,provavel,2026,1126489,34.74545454545454,11.986363636363636,46.32090909090909,11,Epidemiológica,Moderado
+Garças Araguaia,Leste,provavel,2035,176028,42.04,5.174,46.152,10,Epidemiológica,Moderado
+Garças Araguaia,Leste,acelerado,2032,170405,40.09,5.174,45.933,10,Epidemiológica,Moderado
+Garças Araguaia,Leste,conservador,2041,186159,46.33,5.174,45.843,10,Epidemiológica,Moderado
+Sudoeste Matogrossense,Oeste,acelerado,2026,131184,35.11,5.553,45.774,10,Epidemiológica,Moderado
+Sudoeste Matogrossense,Oeste,conservador,2026,131184,35.11,5.553,45.774,10,Epidemiológica,Moderado
+Sudoeste Matogrossense,Oeste,provavel,2026,131184,35.11,5.553,45.774,10,Epidemiológica,Moderado
+Baixada Cuiabana,Centro Norte,conservador,2027,1138169,35.127272727272725,11.986363636363636,45.77090909090909,11,Epidemiológica,Moderado
+Garças Araguaia,Leste,provavel,2036,177942,42.74,5.174,45.69,10,Epidemiológica,Moderado
+Baixada Cuiabana,Centro Norte,provavel,2027,1135369,35.018181818181816,11.986363636363636,45.55818181818182,11,Epidemiológica,Moderado
+Baixada Cuiabana,Centro Norte,conservador,2028,1149295,35.5,11.986363636363636,45.42363636363636,11,Epidemiológica,Moderado
+Sudoeste Matogrossense,Oeste,conservador,2027,132547,35.5,5.553,45.235,10,Epidemiológica,Moderado
+Garças Araguaia,Leste,acelerado,2033,172739,40.769999999999996,5.174,45.205,10,Epidemiológica,Moderado
+Sudoeste Matogrossense,Oeste,provavel,2027,132225,35.43,5.553,45.13,10,Epidemiológica,Moderado
+Garças Araguaia,Leste,provavel,2037,179697,43.44,5.174,45.083,10,Epidemiológica,Moderado
+Baixada Cuiabana,Centro Norte,acelerado,2027,1128694,34.93636363636364,11.986363636363636,45.058181818181815,11,Epidemiológica,Moderado
+Sudoeste Matogrossense,Oeste,conservador,2028,133878,35.88,5.553,44.876,10,Epidemiológica,Moderado
+Baixada Cuiabana,Centro Norte,conservador,2029,1159868,35.92727272727273,11.986363636363636,44.78454545454546,11,Epidemiológica,Moderado
+Sudoeste Matogrossense,Oeste,acelerado,2027,132342,35.379999999999995,5.553,44.699,10,Epidemiológica,Moderado
+Garças Araguaia,Leste,provavel,2038,181288,44.17,5.174,44.524,10,Epidemiológica,Moderado
+Baixada Cuiabana,Centro Norte,provavel,2028,1143181,35.29090909090909,11.986363636363636,44.50363636363637,11,Epidemiológica,Moderado
+Baixada Cuiabana,Centro Norte,conservador,2030,1169890,36.39090909090909,11.986363636363636,44.474545454545456,11,Epidemiológica,Moderado
+Garças Araguaia,Leste,acelerado,2034,174861,41.46,5.174,44.374,10,Epidemiológica,Moderado
+Sudoeste Matogrossense,Oeste,conservador,2029,135169,36.32,5.553,44.263,10,Epidemiológica,Moderado
+Garças Araguaia,Leste,provavel,2039,182716,44.94,5.174,44.247,10,Epidemiológica,Moderado
+Baixada Cuiabana,Centro Norte,acelerado,2028,1129254,35.163636363636364,11.986363636363636,44.10545454545454,11,Epidemiológica,Moderado
+Sudoeste Matogrossense,Oeste,provavel,2028,133219,35.7,5.553,44.016,10,Epidemiológica,Moderado
+Baixada Cuiabana,Centro Norte,provavel,2029,1149918,35.63636363636363,11.986363636363636,43.96090909090909,11,Epidemiológica,Moderado
+Sudoeste Matogrossense,Oeste,acelerado,2028,133437,35.71,5.553,43.936,10,Epidemiológica,Moderado
+Sudoeste Matogrossense,Oeste,conservador,2030,136427,36.769999999999996,5.553,43.888,10,Epidemiológica,Moderado
+Baixada Cuiabana,Centro Norte,conservador,2031,1179251,36.82727272727273,11.986363636363636,43.73090909090909,11,Epidemiológica,Moderado
+Garças Araguaia,Leste,provavel,2040,183976,45.68,5.174,43.662,10,Epidemiológica,Moderado
+Garças Araguaia,Leste,acelerado,2035,176766,42.14,5.174,43.641,10,Epidemiológica,Moderado
+Norte Matogrossense,Norte,acelerado,2026,68997,34.7,5.42,43.60333333333333,6,Epidemiológica,Moderado
+Norte Matogrossense,Norte,conservador,2026,68997,34.7,5.42,43.60333333333333,6,Epidemiológica,Moderado
+Norte Matogrossense,Norte,provavel,2026,68997,34.7,5.42,43.60333333333333,6,Epidemiológica,Moderado
+Sudoeste Matogrossense,Oeste,provavel,2029,134165,36.08,5.553,43.515,10,Epidemiológica,Moderado
+Baixada Cuiabana,Centro Norte,conservador,2032,1187841,37.27272727272727,11.986363636363636,43.24727272727273,11,Epidemiológica,Moderado
+Norte Matogrossense,Norte,conservador,2027,69114,35.13333333333333,5.42,43.20666666666667,6,Epidemiológica,Moderado
+Sudoeste Matogrossense,Oeste,conservador,2031,137638,37.22,5.553,43.16,10,Epidemiológica,Moderado
+Norte Matogrossense,Norte,provavel,2027,68557,35.083333333333336,5.42,43.155,6,Epidemiológica,Moderado
+Oeste Matogrossense,Oeste,acelerado,2026,183726,34.18333333333333,5.819166666666667,43.12583333333333,12,Epidemiológica,Moderado
+Oeste Matogrossense,Oeste,conservador,2026,183726,34.18333333333333,5.819166666666667,43.12583333333333,12,Epidemiológica,Moderado
+Oeste Matogrossense,Oeste,provavel,2026,183726,34.18333333333333,5.819166666666667,43.12583333333333,12,Epidemiológica,Moderado
+Norte Araguaia Karajá,Leste,acelerado,2026,27405,34.58,4.938,43.11,5,Epidemiológica,Moderado
+Norte Araguaia Karajá,Leste,conservador,2026,27405,34.58,4.938,43.11,5,Epidemiológica,Moderado
+Norte Araguaia Karajá,Leste,provavel,2026,27405,34.58,4.938,43.11,5,Epidemiológica,Moderado
+Garças Araguaia,Leste,acelerado,2036,178437,42.83,5.174,43.082,10,Epidemiológica,Moderado
+Norte Matogrossense,Norte,conservador,2028,69200,35.583333333333336,5.42,43.05,6,Epidemiológica,Moderado
+Baixada Cuiabana,Centro Norte,conservador,2033,1195662,37.763636363636365,11.986363636363636,43.011818181818185,11,Epidemiológica,Moderado
+Baixada Cuiabana,Centro Norte,provavel,2030,1155574,35.97272727272727,11.986363636363636,42.92545454545454,11,Epidemiológica,Moderado
+Baixada Cuiabana,Centro Norte,acelerado,2029,1128157,35.42727272727273,11.986363636363636,42.836363636363636,11,Epidemiológica,Moderado
+Alto Tapajós,Norte,acelerado,2026,116597,34.36666666666667,5.701666666666666,42.781666666666666,6,Epidemiológica,Moderado
+Alto Tapajós,Norte,conservador,2026,116597,34.36666666666667,5.701666666666666,42.781666666666666,6,Epidemiológica,Moderado
+Alto Tapajós,Norte,provavel,2026,116597,34.36666666666667,5.701666666666666,42.781666666666666,6,Epidemiológica,Moderado
+Norte Matogrossense,Norte,acelerado,2027,68157,35.05,5.42,42.76833333333333,6,Epidemiológica,Moderado
+Sudoeste Matogrossense,Oeste,acelerado,2029,134464,36.04,5.553,42.762,10,Epidemiológica,Moderado
+Sudoeste Matogrossense,Oeste,conservador,2032,138787,37.69,5.553,42.715,10,Epidemiológica,Moderado
+Norte Araguaia Karajá,Leste,conservador,2027,27728,35.02,4.938,42.706,5,Epidemiológica,Moderado
+Sul Matogrossense,Sul,acelerado,2026,624313,34.35263157894737,8.508947368421053,42.648421052631576,19,Epidemiológica,Moderado
+Sul Matogrossense,Sul,conservador,2026,624313,34.35263157894737,8.508947368421053,42.648421052631576,19,Epidemiológica,Moderado
+Sul Matogrossense,Sul,provavel,2026,624313,34.35263157894737,8.508947368421053,42.648421052631576,19,Epidemiológica,Moderado
+Norte Araguaia Karajá,Leste,provavel,2027,27683,34.96,4.938,42.64,5,Epidemiológica,Moderado
+Sudoeste Matogrossense,Oeste,provavel,2030,135061,36.47,5.553,42.577999999999996,10,Epidemiológica,Moderado
+Norte Matogrossense,Norte,conservador,2029,69255,36.06666666666666,5.42,42.57,6,Epidemiológica,Moderado
+Garças Araguaia,Leste,provavel,2041,185069,46.41,5.174,42.562,10,Epidemiológica,Moderado
+Norte Araguaia Karajá,Leste,conservador,2028,28041,35.44,4.938,42.498,5,Epidemiológica,Moderado
+Baixada Cuiabana,Centro Norte,conservador,2034,1202721,38.25454545454546,11.986363636363636,42.474545454545456,11,Epidemiológica,Moderado
+Norte Matogrossense,Norte,provavel,2028,68069,35.5,5.42,42.455,6,Epidemiológica,Moderado
+Norte Araguaia Karajá,Leste,acelerado,2027,27788,34.98,4.938,42.412,5,Epidemiológica,Moderado
+Sudoeste Matogrossense,Oeste,conservador,2033,139880,38.16,5.553,42.402,10,Epidemiológica,Moderado
+Oeste Matogrossense,Oeste,conservador,2027,182801,34.475,5.819166666666667,42.37916666666666,12,Epidemiológica,Moderado
+Garças Araguaia,Leste,acelerado,2037,179866,43.54,5.174,42.341,10,Epidemiológica,Moderado
+Centro Norte,Centro Noroeste,acelerado,2026,85457,34.27142857142857,5.147142857142857,42.31285714285714,7,Epidemiológica,Moderado
+Centro Norte,Centro Noroeste,conservador,2026,85457,34.27142857142857,5.147142857142857,42.31285714285714,7,Epidemiológica,Moderado
+Centro Norte,Centro Noroeste,provavel,2026,85457,34.27142857142857,5.147142857142857,42.31285714285714,7,Epidemiológica,Moderado
+Norte Matogrossense,Norte,conservador,2030,69277,36.55,5.42,42.3,6,Epidemiológica,Moderado
+Baixada Cuiabana,Centro Norte,provavel,2031,1160035,36.28181818181818,11.986363636363636,42.29090909090909,11,Epidemiológica,Moderado
+Sul Matogrossense,Sul,conservador,2027,634903,34.77368421052632,8.508947368421053,42.236315789473686,19,Epidemiológica,Moderado
+Sul Matogrossense,Sul,provavel,2027,636030,34.73157894736842,8.508947368421053,42.22421052631579,19,Epidemiológica,Moderado
+Alto Tapajós,Norte,conservador,2027,117566,34.733333333333334,5.701666666666666,42.214999999999996,6,Epidemiológica,Moderado
+Norte Matogrossense,Norte,acelerado,2028,67269,35.43333333333334,5.42,42.20166666666667,6,Epidemiológica,Moderado
+Oeste Matogrossense,Oeste,provavel,2027,180503,34.333333333333336,5.819166666666667,42.10666666666667,12,Epidemiológica,Moderado
+Baixada Cuiabana,Centro Norte,conservador,2035,1209019,38.736363636363635,11.986363636363636,42.09818181818182,11,Epidemiológica,Moderado
+Sul Matogrossense,Sul,conservador,2028,645435,35.205263157894734,8.508947368421053,42.05421052631579,19,Epidemiológica,Moderado
+Norte Matogrossense,Norte,provavel,2029,67540,35.9,5.42,42.04666666666667,6,Epidemiológica,Moderado
+Alto Tapajós,Norte,provavel,2027,117119,34.63333333333333,5.701666666666666,42.03666666666667,6,Epidemiológica,Moderado
+Norte Araguaia Karajá,Leste,conservador,2029,28351,35.92,4.938,42.008,5,Epidemiológica,Moderado
+Norte Araguaia Karajá,Leste,provavel,2028,27954,35.38,4.938,41.986000000000004,5,Epidemiológica,Moderado
+Sudoeste Matogrossense,Oeste,provavel,2031,135898,36.82,5.553,41.982,10,Epidemiológica,Moderado
+Sudoeste Matogrossense,Oeste,acelerado,2030,135417,36.4,5.553,41.967,10,Epidemiológica,Moderado
+Sudoeste Matogrossense,Oeste,conservador,2034,140917,38.67,5.553,41.891,10,Epidemiológica,Moderado
+Norte Araguaia Karajá,Leste,acelerado,2028,28156,35.38,4.938,41.886,5,Epidemiológica,Moderado
+Baixada Cuiabana,Centro Norte,acelerado,2030,1125395,35.68181818181818,11.986363636363636,41.879090909090905,11,Epidemiológica,Moderado
+Sul Matogrossense,Sul,acelerado,2027,635652,34.699999999999996,8.508947368421053,41.86052631578947,19,Epidemiológica,Moderado
+Oeste Matogrossense,Oeste,conservador,2028,181777,34.766666666666666,5.819166666666667,41.83416666666667,12,Epidemiológica,Moderado
+Alto Tapajós,Norte,conservador,2028,118487,35.083333333333336,5.701666666666666,41.80833333333334,6,Epidemiológica,Moderado
+Norte Araguaia Karajá,Leste,conservador,2030,28654,36.42,4.938,41.802,5,Epidemiológica,Moderado
+Baixada Cuiabana,Centro Norte,conservador,2036,1214540,39.22727272727273,11.986363636363636,41.75,11,Epidemiológica,Moderado
+Garças Araguaia,Leste,acelerado,2038,181051,44.26,5.174,41.738,10,Epidemiológica,Moderado
+Norte Matogrossense,Norte,conservador,2031,69262,37.05,5.42,41.708333333333336,6,Epidemiológica,Moderado
+Oeste Matogrossense,Oeste,acelerado,2027,179023,34.275,5.819166666666667,41.69,12,Epidemiológica,Moderado
+Alto Tapajós,Norte,acelerado,2027,116921,34.56666666666666,5.701666666666666,41.593333333333334,6,Epidemiológica,Moderado
+Sudoeste Matogrossense,Oeste,conservador,2035,141894,39.18,5.553,41.577,10,Epidemiológica,Moderado
+Norte Araguaia Karajá,Leste,provavel,2029,28216,35.78,4.938,41.576,5,Epidemiológica,Moderado
+Sul Matogrossense,Sul,conservador,2029,655919,35.67894736842105,8.508947368421053,41.567894736842106,19,Epidemiológica,Moderado
+Baixada Cuiabana,Centro Norte,provavel,2032,1163194,36.61818181818182,11.986363636363636,41.56727272727273,11,Epidemiológica,Moderado
+Centro Norte,Centro Noroeste,conservador,2027,84951,34.542857142857144,5.147142857142857,41.5,7,Epidemiológica,Moderado
+Noroeste Matogrossense,Centro Noroeste,acelerado,2026,145351,33.371428571428574,5.958571428571429,41.49857142857143,7,Epidemiológica,Moderado
+Noroeste Matogrossense,Centro Noroeste,conservador,2026,145351,33.371428571428574,5.958571428571429,41.49857142857143,7,Epidemiológica,Moderado
+Noroeste Matogrossense,Centro Noroeste,provavel,2026,145351,33.371428571428574,5.958571428571429,41.49857142857143,7,Epidemiológica,Moderado
+Sul Matogrossense,Sul,provavel,2028,647715,35.10526315789474,8.508947368421053,41.45315789473684,19,Epidemiológica,Moderado
+Norte Matogrossense,Norte,conservador,2032,69209,37.56666666666666,5.42,41.38166666666667,6,Epidemiológica,Moderado
+Sul Matogrossense,Sul,conservador,2030,666350,36.16315789473684,8.508947368421053,41.32052631578947,19,Epidemiológica,Moderado
+Sudoeste Matogrossense,Oeste,provavel,2032,136661,37.19,5.553,41.317,10,Epidemiológica,Moderado
+Sudoeste Matogrossense,Oeste,conservador,2036,142810,39.72,5.553,41.301,10,Epidemiológica,Moderado
+Norte Matogrossense,Norte,provavel,2030,66973,36.36666666666667,5.42,41.29,6,Epidemiológica,Moderado
+Sul Matogrossense,Sul,acelerado,2028,646957,35.0578947368421,8.508947368421053,41.2721052631579,19,Epidemiológica,Moderado
+Médio Araguaia,Leste,provavel,2029,149318,36.6125,5.35125,41.2675,8,Epidemiológica,Moderado
+Médio Araguaia,Leste,provavel,2027,139754,35.325,5.35125,41.255,8,Epidemiológica,Moderado
+Norte Matogrossense,Norte,conservador,2033,69116,38.1,5.42,41.24,6,Epidemiológica,Moderado
+Norte Matogrossense,Norte,acelerado,2029,66332,35.83333333333333,5.42,41.22333333333333,6,Epidemiológica,Moderado
+Centro Norte,Centro Noroeste,provavel,2027,83834,34.4,5.147142857142857,41.207142857142856,7,Epidemiológica,Moderado
+Médio Araguaia,Leste,conservador,2028,142285,35.8375,5.35125,41.17875,8,Epidemiológica,Moderado
+Médio Araguaia,Leste,conservador,2030,149615,37.112500000000004,5.35125,41.17875,8,Epidemiológica,Moderado
+Médio Araguaia,Leste,acelerado,2028,146475,36.0375,5.35125,41.1775,8,Epidemiológica,Moderado
+Baixada Cuiabana,Centro Norte,conservador,2037,1219269,39.75454545454545,11.986363636363636,41.160909090909094,11,Epidemiológica,Moderado
+Médio Araguaia,Leste,acelerado,2026,135065,34.7375,5.35125,41.145,8,Epidemiológica,Moderado
+Médio Araguaia,Leste,conservador,2026,135065,34.7375,5.35125,41.145,8,Epidemiológica,Moderado
+Médio Araguaia,Leste,provavel,2026,135065,34.7375,5.35125,41.145,8,Epidemiológica,Moderado
+Alto Tapajós,Norte,conservador,2029,119360,35.483333333333334,5.701666666666666,41.141666666666666,6,Epidemiológica,Moderado
+Médio Araguaia,Leste,provavel,2031,159098,37.9875,5.35125,41.1225,8,Epidemiológica,Moderado
+Norte Araguaia Karajá,Leste,conservador,2031,28949,36.88,4.938,41.112,5,Epidemiológica,Moderado
+Norte Araguaia Karajá,Leste,acelerado,2029,28512,35.84,4.938,41.089999999999996,5,Epidemiológica,Moderado
+Sul Matogrossense,Sul,provavel,2029,659372,35.51578947368421,8.508947368421053,41.08578947368421,19,Epidemiológica,Moderado
+Médio Araguaia,Leste,provavel,2028,144506,35.95,5.35125,41.07875,8,Epidemiológica,Moderado
+Médio Araguaia,Leste,provavel,2032,164030,38.675000000000004,5.35125,41.0725,8,Epidemiológica,Moderado
+Médio Araguaia,Leste,acelerado,2027,140714,35.3625,5.35125,41.0575,8,Epidemiológica,Moderado
+Médio Araguaia,Leste,conservador,2027,138661,35.275,5.35125,41.0375,8,Epidemiológica,Moderado
+Médio Araguaia,Leste,conservador,2029,145936,36.45,5.35125,41.01125,8,Epidemiológica,Moderado
+Norte Matogrossense,Norte,provavel,2031,66361,36.833333333333336,5.42,40.98833333333334,6,Epidemiológica,Moderado
+Médio Araguaia,Leste,conservador,2033,160684,39.0625,5.35125,40.9875,8,Epidemiológica,Moderado
+Médio Araguaia,Leste,provavel,2030,154186,37.3,5.35125,40.975,8,Epidemiológica,Moderado
+Oeste Matogrossense,Oeste,conservador,2029,180654,35.09166666666667,5.819166666666667,40.975,12,Epidemiológica,Moderado
+Alto Tapajós,Norte,provavel,2028,117564,34.88333333333333,5.701666666666666,40.95,6,Epidemiológica,Moderado
+Médio Araguaia,Leste,provavel,2033,168978,39.4,5.35125,40.9325,8,Epidemiológica,Moderado
+Centro Norte,Centro Noroeste,conservador,2028,84403,34.81428571428572,5.147142857142857,40.91142857142857,7,Epidemiológica,Moderado
+Noroeste Matogrossense,Centro Noroeste,conservador,2027,145675,33.7,5.958571428571429,40.895714285714284,7,Epidemiológica,Moderado
+Médio Araguaia,Leste,acelerado,2030,158299,37.4875,5.35125,40.87625,8,Epidemiológica,Moderado
+Sudoeste Matogrossense,Oeste,acelerado,2031,136284,36.73,5.553,40.837,10,Epidemiológica,Moderado
+Médio Araguaia,Leste,conservador,2034,164364,39.75,5.35125,40.825,8,Epidemiológica,Moderado
+Médio Araguaia,Leste,conservador,2031,153308,37.725,5.35125,40.823750000000004,8,Epidemiológica,Moderado
+Médio Araguaia,Leste,conservador,2036,171698,41.1,5.35125,40.8175,8,Epidemiológica,Moderado
+Norte Matogrossense,Norte,conservador,2034,68984,38.65,5.42,40.815,6,Epidemiológica,Moderado
+Baixada Cuiabana,Centro Norte,provavel,2033,1165058,36.99090909090909,11.986363636363636,40.808181818181815,11,Epidemiológica,Moderado
+Centro Norte,Centro Noroeste,acelerado,2027,83334,34.34285714285714,5.147142857142857,40.80285714285714,7,Epidemiológica,Moderado
+Médio Araguaia,Leste,conservador,2035,168038,40.4125,5.35125,40.8,8,Epidemiológica,Moderado
+Médio Araguaia,Leste,acelerado,2029,152339,36.7125,5.35125,40.7975,8,Epidemiológica,Moderado
+Alto Tapajós,Norte,conservador,2030,120188,35.916666666666664,5.701666666666666,40.781666666666666,6,Epidemiológica,Moderado
+Médio Araguaia,Leste,conservador,2032,156999,38.3625,5.35125,40.75875,8,Epidemiológica,Moderado
+Norte Araguaia Karajá,Leste,provavel,2030,28470,36.22,4.938,40.74,5,Epidemiológica,Moderado
+Norte Araguaia Karajá,Leste,conservador,2032,29231,37.38,4.938,40.736000000000004,5,Epidemiológica,Moderado
+Oeste Matogrossense,Oeste,provavel,2028,177162,34.46666666666667,5.819166666666667,40.73583333333333,12,Epidemiológica,Moderado
+Sul Matogrossense,Sul,conservador,2031,676674,36.64736842105263,8.508947368421053,40.72210526315789,19,Epidemiológica,Moderado
+Sudoeste Matogrossense,Oeste,conservador,2037,143666,40.26,5.553,40.721000000000004,10,Epidemiológica,Moderado
+Baixada Cuiabana,Centro Norte,conservador,2038,1223213,40.28181818181818,11.986363636363636,40.665454545454544,11,Epidemiológica,Moderado
+Alto Tapajós,Norte,acelerado,2028,117131,34.78333333333333,5.701666666666666,40.665,6,Epidemiológica,Moderado
+Norte Araguaia Karajá,Leste,conservador,2033,29504,37.94,4.938,40.664,5,Epidemiológica,Moderado
+Norte Matogrossense,Norte,acelerado,2030,65352,36.266666666666666,5.42,40.615,6,Epidemiológica,Moderado
+Sudoeste Matogrossense,Oeste,provavel,2033,137352,37.61,5.553,40.604,10,Epidemiológica,Moderado
+Norte Matogrossense,Norte,conservador,2035,68815,39.199999999999996,5.42,40.593333333333334,6,Epidemiológica,Moderado
+Noroeste Matogrossense,Centro Noroeste,provavel,2027,144542,33.542857142857144,5.958571428571429,40.57857142857143,7,Epidemiológica,Moderado
+Médio Araguaia,Leste,provavel,2034,173939,40.125,5.35125,40.56,8,Epidemiológica,Moderado
+Baixada Cuiabana,Centro Norte,acelerado,2031,1120877,35.89090909090909,11.986363636363636,40.553636363636365,11,Epidemiológica,Moderado
+Garças Araguaia,Leste,acelerado,2039,181990,45,5.174,40.538000000000004,10,Epidemiológica,Moderado
+Norte Araguaia Karajá,Leste,acelerado,2030,28848,36.3,4.938,40.538,5,Epidemiológica,Moderado
+Norte Matogrossense,Norte,provavel,2032,65703,37.3,5.42,40.52333333333333,6,Epidemiológica,Moderado
+Médio Araguaia,Leste,conservador,2037,175341,41.8125,5.35125,40.5125,8,Epidemiológica,Moderado
+Oeste Matogrossense,Oeste,acelerado,2028,174176,34.375,5.819166666666667,40.49166666666667,12,Epidemiológica,Moderado
+Oeste Matogrossense,Oeste,conservador,2030,179437,35.45,5.819166666666667,40.449999999999996,12,Epidemiológica,Moderado
+Médio Araguaia,Leste,conservador,2038,178964,42.5875,5.35125,40.42875,8,Epidemiológica,Moderado
+Noroeste Matogrossense,Centro Noroeste,conservador,2028,145945,34,5.958571428571429,40.40714285714286,7,Epidemiológica,Moderado
+Noroeste Matogrossense,Centro Noroeste,acelerado,2027,144608,33.55714285714286,5.958571428571429,40.40428571428571,7,Epidemiológica,Moderado
+Médio Araguaia,Leste,acelerado,2031,164332,38.1625,5.35125,40.3875,8,Epidemiológica,Moderado
+Norte Matogrossense,Norte,conservador,2036,68609,39.766666666666666,5.42,40.385,6,Epidemiológica,Moderado
+Norte Araguaia Karajá,Leste,provavel,2031,28715,36.64,4.938,40.372,5,Epidemiológica,Moderado
+Sul Matogrossense,Sul,conservador,2032,686829,37.142105263157895,8.508947368421053,40.363684210526316,19,Epidemiológica,Moderado
+Alto Tapajós,Norte,provavel,2029,117932,35.18333333333333,5.701666666666666,40.35333333333333,6,Epidemiológica,Moderado
+Médio Araguaia,Leste,provavel,2035,178906,40.8625,5.35125,40.3425,8,Epidemiológica,Moderado
+Sul Matogrossense,Sul,provavel,2030,670998,35.963157894736845,8.508947368421053,40.3378947368421,19,Epidemiológica,Moderado
+Sul Matogrossense,Sul,acelerado,2029,658235,35.45263157894737,8.508947368421053,40.32157894736842,19,Epidemiológica,Moderado
+Baixada Cuiabana,Centro Norte,conservador,2039,1226384,40.89090909090909,11.986363636363636,40.29272727272727,11,Epidemiológica,Moderado
+Vale do Peixoto,Norte,acelerado,2026,103162,33.4,6.3,40.278,5,Epidemiológica,Moderado
+Vale do Peixoto,Norte,conservador,2026,103162,33.4,6.3,40.278,5,Epidemiológica,Moderado
+Vale do Peixoto,Norte,provavel,2026,103162,33.4,6.3,40.278,5,Epidemiológica,Moderado
+Sudoeste Matogrossense,Oeste,conservador,2038,144462,40.82,5.553,40.262,10,Epidemiológica,Moderado
+Norte Araguaia Karajá,Leste,conservador,2034,29764,38.480000000000004,4.938,40.25,5,Epidemiológica,Moderado
+Médio Araguaia,Leste,conservador,2039,182569,43.325,5.35125,40.20625,8,Epidemiológica,Moderado
+Sul Matogrossense,Sul,conservador,2033,696813,37.66315789473684,8.508947368421053,40.195263157894736,19,Epidemiológica,Moderado
+Centro Norte,Centro Noroeste,conservador,2029,83815,35.15714285714286,5.147142857142857,40.09428571428572,7,Epidemiológica,Moderado
+Médio Araguaia,Leste,acelerado,2032,170411,38.9125,5.35125,40.05,8,Epidemiológica,Moderado
+Alto Tapajós,Norte,conservador,2031,120959,36.333333333333336,5.701666666666666,40.015,6,Epidemiológica,Moderado
+Sul Matogrossense,Sul,provavel,2031,682548,36.40526315789474,8.508947368421053,40.01210526315789,19,Epidemiológica,Moderado
+Médio Araguaia,Leste,conservador,2040,186149,44.125,5.35125,39.99125,8,Epidemiológica,Moderado
+Médio Araguaia,Leste,provavel,2036,183872,41.5625,5.35125,39.97875,8,Epidemiológica,Moderado
+Baixada Cuiabana,Centro Norte,provavel,2034,1165637,37.35454545454545,11.986363636363636,39.93181818181818,11,Epidemiológica,Moderado
+Norte Araguaia Karajá,Leste,conservador,2035,30013,39,4.938,39.926,5,Epidemiológica,Moderado
+Norte Araguaia Karajá,Leste,provavel,2032,28944,37.1,4.938,39.892,5,Epidemiológica,Moderado
+Norte Matogrossense,Norte,provavel,2033,65003,37.75,5.42,39.87833333333334,6,Epidemiológica,Moderado
+Oeste Matogrossense,Oeste,provavel,2029,173711,34.65,5.819166666666667,39.8725,12,Epidemiológica,Moderado
+Centro Norte,Centro Noroeste,provavel,2028,82168,34.542857142857144,5.147142857142857,39.86857142857143,7,Epidemiológica,Moderado
+Sudoeste Matogrossense,Oeste,conservador,2039,145197,41.42,5.553,39.844,10,Epidemiológica,Moderado
+Noroeste Matogrossense,Centro Noroeste,conservador,2029,146164,34.41428571428571,5.958571428571429,39.84142857142857,7,Epidemiológica,Moderado
+Sudoeste Matogrossense,Oeste,acelerado,2032,137054,37.07,5.553,39.841,10,Epidemiológica,Moderado
+Norte Matogrossense,Norte,conservador,2037,68368,40.333333333333336,5.42,39.83,6,Epidemiológica,Moderado
+Sul Matogrossense,Sul,conservador,2034,706632,38.21578947368421,8.508947368421053,39.82,19,Epidemiológica,Moderado
+Sudoeste Matogrossense,Oeste,provavel,2034,137970,38.04,5.553,39.809,10,Epidemiológica,Moderado
+Norte Araguaia Karajá,Leste,conservador,2036,30251,39.58,4.938,39.792,5,Epidemiológica,Moderado
+Araguaia Xingu,Leste,acelerado,2026,92319,33.857142857142854,5.404285714285714,39.77571428571429,7,Epidemiológica,Moderado
+Araguaia Xingu,Leste,conservador,2026,92319,33.857142857142854,5.404285714285714,39.77571428571429,7,Epidemiológica,Moderado
+Araguaia Xingu,Leste,provavel,2026,92319,33.857142857142854,5.404285714285714,39.77571428571429,7,Epidemiológica,Moderado
+Vale do Peixoto,Norte,conservador,2027,103285,33.76,6.3,39.772,5,Epidemiológica,Moderado
+Sul Matogrossense,Sul,acelerado,2030,669492,35.87894736842105,8.508947368421053,39.752105263157894,19,Epidemiológica,Moderado
+Norte Araguaia Karajá,Leste,acelerado,2031,29164,36.76,4.938,39.708,5,Epidemiológica,Moderado
+Norte Matogrossense,Norte,acelerado,2031,64328,36.68333333333334,5.42,39.705,6,Epidemiológica,Moderado
+Baixada Cuiabana,Centro Norte,conservador,2040,1228783,41.42727272727273,11.986363636363636,39.697272727272725,11,Epidemiológica,Moderado
+Vale do Peixoto,Norte,provavel,2027,102413,33.68,6.3,39.658,5,Epidemiológica,Moderado
+Médio Araguaia,Leste,provavel,2037,188826,42.3375,5.35125,39.60125,8,Epidemiológica,Moderado
+Sul Matogrossense,Sul,conservador,2035,716287,38.757894736842104,8.508947368421053,39.59263157894737,19,Epidemiológica,Moderado
+Centro Norte,Centro Noroeste,acelerado,2028,81143,34.44285714285714,5.147142857142857,39.59142857142857,7,Epidemiológica,Moderado
+Médio Norte Matogrossense,Centro Norte,acelerado,2026,274377,33.68,4.8950000000000005,39.573,10,Epidemiológica,Moderado
+Médio Norte Matogrossense,Centro Norte,conservador,2026,274377,33.68,4.8950000000000005,39.573,10,Epidemiológica,Moderado
+Médio Norte Matogrossense,Centro Norte,provavel,2026,274377,33.68,4.8950000000000005,39.573,10,Epidemiológica,Moderado
+Médio Araguaia,Leste,conservador,2041,189708,44.8875,5.35125,39.5625,8,Epidemiológica,Moderado
+Vale do Peixoto,Norte,conservador,2028,103372,34.16,6.3,39.542,5,Epidemiológica,Moderado
+Médio Araguaia,Leste,acelerado,2033,176525,39.6375,5.35125,39.54125,8,Epidemiológica,Moderado
+Noroeste Matogrossense,Centro Noroeste,provavel,2028,143682,33.75714285714285,5.958571428571429,39.52,7,Epidemiológica,Moderado
+Centro Norte,Centro Noroeste,conservador,2030,83189,35.5,5.147142857142857,39.51714285714286,7,Epidemiológica,Moderado
+Noroeste Matogrossense,Centro Noroeste,acelerado,2028,143749,33.74285714285714,5.958571428571429,39.51571428571429,7,Epidemiológica,Moderado
+Oeste Matogrossense,Oeste,conservador,2031,178119,35.775,5.819166666666667,39.49916666666667,12,Epidemiológica,Moderado
+Alto Tapajós,Norte,conservador,2032,121661,36.75,5.701666666666666,39.49166666666667,6,Epidemiológica,Moderado
+Sul Matogrossense,Sul,provavel,2032,693956,36.83684210526316,8.508947368421053,39.48684210526316,19,Epidemiológica,Moderado
+Baixada Cuiabana,Centro Norte,acelerado,2032,1114506,36.14545454545455,11.986363636363636,39.48090909090909,11,Epidemiológica,Moderado
+Noroeste Matogrossense,Centro Noroeste,conservador,2030,146332,34.81428571428572,5.958571428571429,39.48,7,Epidemiológica,Moderado
+Norte Matogrossense,Norte,conservador,2038,68092,40.93333333333334,5.42,39.455,6,Epidemiológica,Moderado
+Vale do Peixoto,Norte,acelerado,2027,102243,33.68,6.3,39.44,5,Epidemiológica,Moderado
+Alto Tapajós,Norte,acelerado,2029,117227,35.016666666666666,5.701666666666666,39.375,6,Epidemiológica,Moderado
+Sul Matogrossense,Sul,conservador,2036,725763,39.305263157894736,8.508947368421053,39.36157894736842,19,Epidemiológica,Moderado
+Alto Tapajós,Norte,provavel,2030,118226,35.516666666666666,5.701666666666666,39.335,6,Epidemiológica,Moderado
+Norte Araguaia Karajá,Leste,provavel,2033,29159,37.58,4.938,39.316,5,Epidemiológica,Moderado
+Sudoeste Matogrossense,Oeste,conservador,2040,145873,42.01,5.553,39.315,10,Epidemiológica,Moderado
+Araguaia Xingu,Leste,conservador,2027,92934,34.22857142857143,5.404285714285714,39.287142857142854,7,Epidemiológica,Moderado
+Norte Araguaia Karajá,Leste,conservador,2037,30475,40.14,4.938,39.25,5,Epidemiológica,Moderado
+Norte Matogrossense,Norte,provavel,2034,64261,38.266666666666666,5.42,39.233333333333334,6,Epidemiológica,Moderado
+Médio Araguaia,Leste,provavel,2038,193768,43.1125,5.35125,39.17625,8,Epidemiológica,Moderado
+Araguaia Xingu,Leste,provavel,2027,92480,34.14285714285714,5.404285714285714,39.15142857142857,7,Epidemiológica,Moderado
+Baixada Cuiabana,Centro Norte,provavel,2035,1164941,37.71818181818182,11.986363636363636,39.14909090909091,11,Epidemiológica,Moderado
+Alto Tapajós,Norte,conservador,2033,122299,37.18333333333334,5.701666666666666,39.138333333333335,6,Epidemiológica,Moderado
+Médio Norte Matogrossense,Centro Norte,conservador,2027,277829,34.08,4.8950000000000005,39.132,10,Epidemiológica,Moderado
+Norte Matogrossense,Norte,conservador,2039,67782,41.56666666666667,5.42,39.10666666666667,6,Epidemiológica,Moderado
+Sudoeste Matogrossense,Oeste,provavel,2035,138513,38.47,5.553,39.098,10,Epidemiológica,Moderado
+Médio Norte Matogrossense,Centro Norte,provavel,2027,277543,34.02,4.8950000000000005,39.076,10,Epidemiológica,Moderado
+Médio Araguaia,Leste,provavel,2039,198688,43.9375,5.35125,39.07,8,Epidemiológica,Moderado
+Baixada Cuiabana,Centro Norte,conservador,2041,1230439,42,11.986363636363636,39.04818181818182,11,Epidemiológica,Moderado
+Médio Norte Matogrossense,Centro Norte,conservador,2028,281236,34.52,4.8950000000000005,39.003,10,Epidemiológica,Moderado
+Médio Araguaia,Leste,acelerado,2034,182664,40.4125,5.35125,38.99625,8,Epidemiológica,Moderado
+Sul Matogrossense,Sul,provavel,2033,705222,37.32631578947368,8.508947368421053,38.9821052631579,19,Epidemiológica,Moderado
+Centro Norte,Centro Noroeste,provavel,2029,80470,34.714285714285715,5.147142857142857,38.97714285714286,7,Epidemiológica,Moderado
+Araguaia Xingu,Leste,conservador,2028,93514,34.6,5.404285714285714,38.97142857142857,7,Epidemiológica,Moderado
+Oeste Matogrossense,Oeste,acelerado,2029,169201,34.49166666666667,5.819166666666667,38.965,12,Epidemiológica,Moderado
+Norte Matogrossense,Norte,acelerado,2032,63255,37.13333333333333,5.42,38.94166666666667,6,Epidemiológica,Moderado
+Norte Araguaia Karajá,Leste,conservador,2038,30688,40.760000000000005,4.938,38.934,5,Epidemiológica,Moderado
+Noroeste Matogrossense,Centro Noroeste,provavel,2029,142771,34.01428571428571,5.958571428571429,38.927142857142854,7,Epidemiológica,Moderado
+Vale do Peixoto,Norte,conservador,2029,103424,34.56,6.3,38.924,5,Epidemiológica,Moderado
+Sudoeste Matogrossense,Oeste,acelerado,2033,137719,37.46,5.553,38.89,10,Epidemiológica,Moderado
+Norte Araguaia Karajá,Leste,acelerado,2032,29456,37.199999999999996,4.938,38.882,5,Epidemiológica,Moderado
+Vale do Peixoto,Norte,provavel,2028,101634,34,6.3,38.874,5,Epidemiológica,Moderado
+Sul Matogrossense,Sul,acelerado,2031,680676,36.28421052631579,8.508947368421053,38.83894736842105,19,Epidemiológica,Moderado
+Araguaia Xingu,Leste,acelerado,2027,92425,34.114285714285714,5.404285714285714,38.83571428571429,7,Epidemiológica,Moderado
+Médio Norte Matogrossense,Centro Norte,acelerado,2027,277927,34.02,4.8950000000000005,38.834,10,Epidemiológica,Moderado
+Sul Matogrossense,Sul,conservador,2037,735051,39.86842105263158,8.508947368421053,38.82736842105263,19,Epidemiológica,Moderado
+Oeste Matogrossense,Oeste,conservador,2032,176684,36.11666666666667,5.819166666666667,38.81666666666667,12,Epidemiológica,Moderado
+Alto Tapajós,Norte,provavel,2031,118434,35.86666666666667,5.701666666666666,38.815,6,Epidemiológica,Moderado
+Vale do Peixoto,Norte,acelerado,2028,101282,33.96,6.3,38.772,5,Epidemiológica,Moderado
+Norte Matogrossense,Norte,provavel,2035,63486,38.78333333333333,5.42,38.71666666666667,6,Epidemiológica,Moderado
+Sudoeste Matogrossense,Oeste,conservador,2041,146494,42.61,5.553,38.703,10,Epidemiológica,Moderado
+Teles Pires,Norte,acelerado,2026,628406,33.973333333333336,4.93,38.702,15,Epidemiológica,Moderado
+Teles Pires,Norte,conservador,2026,628406,33.973333333333336,4.93,38.702,15,Epidemiológica,Moderado
+Teles Pires,Norte,provavel,2026,628406,33.973333333333336,4.93,38.702,15,Epidemiológica,Moderado
+Norte Matogrossense,Norte,conservador,2040,67441,42.21666666666667,5.42,38.69,6,Epidemiológica,Moderado
+Norte Araguaia Karajá,Leste,provavel,2034,29360,38.08,4.938,38.676,5,Epidemiológica,Moderado
+Teles Pires,Norte,conservador,2028,671979,35.02,4.93,38.672,15,Epidemiológica,Moderado
+Teles Pires,Norte,provavel,2027,658161,34.486666666666665,4.93,38.67066666666667,15,Epidemiológica,Moderado
+Alto Tapajós,Norte,conservador,2034,122869,37.68333333333334,5.701666666666666,38.66,6,Epidemiológica,Moderado
+Vale do Peixoto,Norte,conservador,2030,103445,35,6.3,38.626,5,Epidemiológica,Moderado
+Médio Araguaia,Leste,provavel,2040,203579,44.725,5.35125,38.61875,8,Epidemiológica,Moderado
+Oeste Matogrossense,Oeste,provavel,2030,170168,34.85,5.819166666666667,38.596666666666664,12,Epidemiológica,Moderado
+Noroeste Matogrossense,Centro Noroeste,conservador,2031,146441,35.15714285714286,5.958571428571429,38.59,7,Epidemiológica,Moderado
+Teles Pires,Norte,conservador,2027,649961,34.49333333333333,4.93,38.589333333333336,15,Epidemiológica,Moderado
+Alto Tapajós,Norte,acelerado,2030,117208,35.333333333333336,5.701666666666666,38.58833333333333,6,Epidemiológica,Moderado
+Sul Matogrossense,Sul,conservador,2038,744154,40.5,8.508947368421053,38.55368421052631,19,Epidemiológica,Moderado
+Sudoeste Matogrossense,Oeste,provavel,2036,138979,38.94,5.553,38.53,10,Epidemiológica,Moderado
+Teles Pires,Norte,acelerado,2027,666648,34.53333333333333,4.93,38.528666666666666,15,Epidemiológica,Moderado
+Centro Norte,Centro Noroeste,conservador,2031,82516,35.81428571428572,5.147142857142857,38.52285714285714,7,Epidemiológica,Moderado
+Garças Araguaia,Leste,acelerado,2040,182674,45.730000000000004,5.174,38.517,10,Epidemiológica,Moderado
+Médio Norte Matogrossense,Centro Norte,conservador,2029,284600,34.97,4.8950000000000005,38.503,10,Epidemiológica,Moderado
+Médio Araguaia,Leste,acelerado,2035,188809,41.175,5.35125,38.50125,8,Epidemiológica,Moderado
+Teles Pires,Norte,acelerado,2028,706713,35.10666666666667,4.93,38.496,15,Epidemiológica,Moderado
+Norte Araguaia Karajá,Leste,conservador,2039,30888,41.34,4.938,38.484,5,Epidemiológica,Moderado
+Vale do Arinos,Norte,acelerado,2026,54721,32.65,7.175000000000001,38.464999999999996,4,Epidemiológica,Moderado
+Vale do Arinos,Norte,conservador,2026,54721,32.65,7.175000000000001,38.464999999999996,4,Epidemiológica,Moderado
+Vale do Arinos,Norte,provavel,2026,54721,32.65,7.175000000000001,38.464999999999996,4,Epidemiológica,Moderado
+Teles Pires,Norte,conservador,2030,717426,36.166666666666664,4.93,38.448,15,Epidemiológica,Moderado
+Teles Pires,Norte,provavel,2029,720816,35.60666666666667,4.93,38.43066666666667,15,Epidemiológica,Moderado
+Baixada Cuiabana,Centro Norte,provavel,2036,1162969,38.081818181818186,11.986363636363636,38.41909090909091,11,Epidemiológica,Moderado
+Teles Pires,Norte,conservador,2029,694467,35.58,4.93,38.418,15,Epidemiológica,Moderado
+Noroeste Matogrossense,Centro Noroeste,acelerado,2029,142776,34,5.958571428571429,38.417142857142856,7,Epidemiológica,Moderado
+Baixada Cuiabana,Centro Norte,acelerado,2033,1106320,36.40909090909091,11.986363636363636,38.38909090909091,11,Epidemiológica,Moderado
+Médio Norte Matogrossense,Centro Norte,acelerado,2028,281454,34.4,4.8950000000000005,38.382,10,Epidemiológica,Moderado
+Médio Norte Matogrossense,Centro Norte,provavel,2028,280673,34.39,4.8950000000000005,38.376,10,Epidemiológica,Moderado
+Araguaia Xingu,Leste,conservador,2029,94064,35.028571428571425,5.404285714285714,38.37428571428571,7,Epidemiológica,Moderado
+Sul Matogrossense,Sul,provavel,2034,716359,37.8421052631579,8.508947368421053,38.36210526315789,19,Epidemiológica,Moderado
+Vale do Peixoto,Norte,provavel,2029,100828,34.300000000000004,6.3,38.352000000000004,5,Epidemiológica,Moderado
+Teles Pires,Norte,provavel,2028,688959,35.02,4.93,38.342,15,Epidemiológica,Moderado
+Oeste Matogrossense,Oeste,conservador,2033,175136,36.49166666666667,5.819166666666667,38.33,12,Epidemiológica,Moderado
+Araguaia Xingu,Leste,provavel,2028,92599,34.457142857142856,5.404285714285714,38.30714285714286,7,Epidemiológica,Moderado
+Alto Tapajós,Norte,conservador,2035,123373,38.15,5.701666666666666,38.29,6,Epidemiológica,Moderado
+Médio Norte Matogrossense,Centro Norte,conservador,2030,287920,35.43,4.8950000000000005,38.242,10,Epidemiológica,Moderado
+Sul Matogrossense,Sul,conservador,2039,753071,41.126315789473686,8.508947368421053,38.22315789473684,19,Epidemiológica,Moderado
+Norte Araguaia Karajá,Leste,provavel,2035,29544,38.58,4.938,38.128,5,Epidemiológica,Moderado
+Teles Pires,Norte,acelerado,2029,748619,35.733333333333334,4.93,38.122,15,Epidemiológica,Moderado
+Norte Araguaia Karajá,Leste,acelerado,2033,29719,37.68,4.938,38.116,5,Epidemiológica,Moderado
+Centro Norte,Centro Noroeste,acelerado,2029,78896,34.57142857142857,5.147142857142857,38.11142857142857,7,Epidemiológica,Moderado
+Teles Pires,Norte,conservador,2031,740793,36.75333333333333,4.93,38.09866666666667,15,Epidemiológica,Moderado
+Norte Matogrossense,Norte,conservador,2041,67069,42.83333333333333,5.42,38.096666666666664,6,Epidemiológica,Moderado
+Médio Araguaia,Leste,acelerado,2036,194948,41.9125,5.35125,38.095,8,Epidemiológica,Moderado
+Sul Matogrossense,Sul,acelerado,2032,691732,36.72105263157895,8.508947368421053,38.09105263157895,19,Epidemiológica,Moderado
+Teles Pires,Norte,provavel,2030,753727,36.21333333333333,4.93,38.05133333333333,15,Epidemiológica,Moderado
+Norte Matogrossense,Norte,acelerado,2033,62141,37.55,5.42,38.04833333333333,6,Epidemiológica,Moderado
+Norte Matogrossense,Norte,provavel,2036,62675,39.233333333333334,5.42,38.03666666666667,6,Epidemiológica,Moderado
+Teles Pires,Norte,acelerado,2030,792367,36.38,4.93,38.03066666666667,15,Epidemiológica,Moderado
+Médio Norte Matogrossense,Centro Norte,provavel,2029,283769,34.77,4.8950000000000005,38.028,10,Epidemiológica,Moderado
+Araguaia Xingu,Leste,acelerado,2028,92467,34.357142857142854,5.404285714285714,38.02571428571429,7,Epidemiológica,Moderado
+Teles Pires,Norte,provavel,2031,787624,36.79333333333334,4.93,38.024,15,Epidemiológica,Moderado
+Noroeste Matogrossense,Centro Noroeste,conservador,2032,146475,35.52857142857143,5.958571428571429,38.02142857142857,7,Epidemiológica,Moderado
+Norte Araguaia Karajá,Leste,conservador,2040,31074,41.96,4.938,38.02,5,Epidemiológica,Moderado
+Alto Tapajós,Norte,provavel,2032,118543,36.15,5.701666666666666,38.019999999999996,6,Epidemiológica,Moderado
+Araguaia Xingu,Leste,conservador,2030,94584,35.44285714285714,5.404285714285714,38.011428571428574,7,Epidemiológica,Moderado
+Teles Pires,Norte,conservador,2033,788523,37.95333333333333,4.93,38.00666666666667,15,Epidemiológica,Moderado
+Vale do Arinos,Norte,conservador,2027,54854,33,7.175000000000001,38.005,4,Epidemiológica,Moderado
+Vale do Peixoto,Norte,conservador,2031,103425,35.44,6.3,37.996,5,Epidemiológica,Moderado
+Teles Pires,Norte,conservador,2032,764493,37.34,4.93,37.956,15,Epidemiológica,Moderado
+Sudoeste Matogrossense,Oeste,acelerado,2034,138281,37.9,5.553,37.949,10,Epidemiológica,Moderado
+Teles Pires,Norte,provavel,2032,822422,37.42,4.93,37.92,15,Epidemiológica,Moderado
+Centro Norte,Centro Noroeste,conservador,2032,81798,36.17142857142857,5.147142857142857,37.89,7,Epidemiológica,Moderado
+Teles Pires,Norte,conservador,2036,862491,39.92666666666667,4.93,37.882,15,Epidemiológica,Moderado
+Teles Pires,Norte,conservador,2034,812877,38.62,4.93,37.878,15,Epidemiológica,Moderado
+Teles Pires,Norte,conservador,2035,837539,39.27333333333333,4.93,37.86866666666667,15,Epidemiológica,Moderado
+Oeste Matogrossense,Oeste,acelerado,2030,164121,34.641666666666666,5.819166666666667,37.86416666666667,12,Epidemiológica,Moderado
+Vale do Arinos,Norte,provavel,2027,54432,32.9,7.175000000000001,37.85,4,Epidemiológica,Moderado
+Sudoeste Matogrossense,Oeste,provavel,2037,139370,39.44,5.553,37.849,10,Epidemiológica,Moderado
+Alto Tapajós,Norte,conservador,2036,123812,38.583333333333336,5.701666666666666,37.825,6,Epidemiológica,Moderado
+Sul Matogrossense,Sul,provavel,2035,727362,38.33684210526316,8.508947368421053,37.821052631578944,19,Epidemiológica,Moderado
+Vale do Peixoto,Norte,acelerado,2029,100286,34.28,6.3,37.81,5,Epidemiológica,Moderado
+Sul Matogrossense,Sul,conservador,2040,761802,41.752631578947366,8.508947368421053,37.76157894736842,19,Epidemiológica,Moderado
+Oeste Matogrossense,Oeste,provavel,2031,166517,35.025,5.819166666666667,37.73416666666667,12,Epidemiológica,Moderado
+Noroeste Matogrossense,Centro Noroeste,conservador,2033,146439,35.97142857142857,5.958571428571429,37.73,7,Epidemiológica,Moderado
+Noroeste Matogrossense,Centro Noroeste,provavel,2030,141810,34.22857142857143,5.958571428571429,37.72857142857143,7,Epidemiológica,Moderado
+Araguaia Xingu,Leste,provavel,2029,92679,34.75714285714286,5.404285714285714,37.72428571428571,7,Epidemiológica,Moderado
+Centro Norte,Centro Noroeste,provavel,2030,78739,34.92857142857143,5.147142857142857,37.72,7,Epidemiológica,Moderado
+Teles Pires,Norte,provavel,2033,858096,38.06666666666666,4.93,37.702,15,Epidemiológica,Moderado
+Vale do Arinos,Norte,conservador,2028,54952,33.349999999999994,7.175000000000001,37.6975,4,Epidemiológica,Moderado
+Médio Araguaia,Leste,provavel,2041,208444,45.5,5.35125,37.67875,8,Epidemiológica,Moderado
+Baixada Cuiabana,Centro Norte,provavel,2037,1159721,38.5,11.986363636363636,37.663636363636364,11,Epidemiológica,Moderado
+Oeste Matogrossense,Oeste,conservador,2034,173488,36.88333333333333,5.819166666666667,37.659166666666664,12,Epidemiológica,Moderado
+Médio Norte Matogrossense,Centro Norte,conservador,2031,291174,35.9,4.8950000000000005,37.65,10,Epidemiológica,Moderado
+Teles Pires,Norte,acelerado,2031,837875,37.03333333333333,4.93,37.602,15,Epidemiológica,Moderado
+Vale do Peixoto,Norte,conservador,2032,103358,35.88,6.3,37.586,5,Epidemiológica,Moderado
+Médio Araguaia,Leste,acelerado,2037,201064,42.7125,5.35125,37.57,8,Epidemiológica,Moderado
+Norte Araguaia Karajá,Leste,provavel,2036,29711,39.06,4.938,37.552,5,Epidemiológica,Moderado
+Teles Pires,Norte,conservador,2037,887706,40.6,4.93,37.538666666666664,15,Epidemiológica,Moderado
+Vale do Peixoto,Norte,provavel,2030,100001,34.68,6.3,37.534,5,Epidemiológica,Moderado
+Noroeste Matogrossense,Centro Noroeste,acelerado,2030,141691,34.214285714285715,5.958571428571429,37.52285714285714,7,Epidemiológica,Moderado
+Médio Norte Matogrossense,Centro Norte,acelerado,2029,284959,34.77,4.8950000000000005,37.494,10,Epidemiológica,Moderado
+Norte Araguaia Karajá,Leste,conservador,2041,31249,42.6,4.938,37.492,5,Epidemiológica,Moderado
+Vale do Arinos,Norte,acelerado,2027,53895,32.825,7.175000000000001,37.47,4,Epidemiológica,Moderado
+Norte Matogrossense,Norte,provavel,2037,61831,39.766666666666666,5.42,37.42333333333333,6,Epidemiológica,Moderado
+Teles Pires,Norte,conservador,2038,913177,41.32,4.93,37.418,15,Epidemiológica,Moderado
+Araguaia Xingu,Leste,conservador,2031,95065,35.9,5.404285714285714,37.40714285714286,7,Epidemiológica,Moderado
+Vale do Peixoto,Norte,conservador,2033,103243,36.36,6.3,37.37,5,Epidemiológica,Moderado
+Teles Pires,Norte,provavel,2034,894633,38.74,4.93,37.35066666666667,15,Epidemiológica,Moderado
+Centro Norte,Centro Noroeste,conservador,2033,81030,36.51428571428571,5.147142857142857,37.34285714285714,7,Epidemiológica,Moderado
+Sul Matogrossense,Sul,acelerado,2033,702669,37.178947368421056,8.508947368421053,37.33157894736842,19,Epidemiológica,Moderado
+Sul Matogrossense,Sul,provavel,2036,738227,38.85263157894737,8.508947368421053,37.33157894736842,19,Epidemiológica,Moderado
+Alto Tapajós,Norte,acelerado,2031,117058,35.550000000000004,5.701666666666666,37.31666666666666,6,Epidemiológica,Moderado
+Teles Pires,Norte,conservador,2039,938887,42.06666666666667,4.93,37.28133333333333,15,Epidemiológica,Moderado
+Norte Araguaia Karajá,Leste,acelerado,2034,29954,38.2,4.938,37.28,5,Epidemiológica,Moderado
+Sul Matogrossense,Sul,conservador,2041,770358,42.38947368421053,8.508947368421053,37.25157894736842,19,Epidemiológica,Moderado
+Alto Tapajós,Norte,conservador,2037,124182,39.1,5.701666666666666,37.23833333333333,6,Epidemiológica,Moderado
+Teles Pires,Norte,acelerado,2032,885029,37.7,4.93,37.226,15,Epidemiológica,Moderado
+Médio Norte Matogrossense,Centro Norte,provavel,2030,286832,35.18,4.8950000000000005,37.218,10,Epidemiológica,Moderado
+Oeste Matogrossense,Oeste,conservador,2035,171739,37.30833333333334,5.819166666666667,37.215,12,Epidemiológica,Moderado
+Baixada Cuiabana,Centro Norte,acelerado,2034,1096363,36.663636363636364,11.986363636363636,37.21454545454545,11,Epidemiológica,Moderado
+Alto Tapajós,Norte,provavel,2033,118555,36.483333333333334,5.701666666666666,37.20666666666666,6,Epidemiológica,Moderado
+Médio Norte Matogrossense,Centro Norte,conservador,2032,294338,36.34,4.8950000000000005,37.195,10,Epidemiológica,Moderado
+Sudoeste Matogrossense,Oeste,provavel,2038,139683,39.95,5.553,37.159,10,Epidemiológica,Moderado
+Vale do Peixoto,Norte,acelerado,2030,99259,34.62,6.3,37.156,5,Epidemiológica,Moderado
+Teles Pires,Norte,provavel,2035,931999,39.43333333333333,4.93,37.14933333333333,15,Epidemiológica,Moderado
+Noroeste Matogrossense,Centro Noroeste,conservador,2034,146335,36.385714285714286,5.958571428571429,37.13428571428572,7,Epidemiológica,Moderado
+Vale do Arinos,Norte,conservador,2029,55020,33.75,7.175000000000001,37.1225,4,Epidemiológica,Moderado
+Médio Norte Matogrossense,Centro Norte,conservador,2033,297406,36.88,4.8950000000000005,37.121,10,Epidemiológica,Moderado
+Médio Araguaia,Leste,acelerado,2038,207140,43.5,5.35125,37.12,8,Epidemiológica,Moderado
+Sudoeste Matogrossense,Oeste,acelerado,2035,138741,38.32,5.553,37.104,10,Epidemiológica,Moderado
+Norte Matogrossense,Norte,acelerado,2034,60988,38,5.42,37.10333333333333,6,Epidemiológica,Moderado
+Noroeste Matogrossense,Centro Noroeste,provavel,2031,140792,34.471428571428575,5.958571428571429,37.074285714285715,7,Epidemiológica,Moderado
+Teles Pires,Norte,conservador,2040,964822,42.806666666666665,4.93,37.018,15,Epidemiológica,Moderado
+Vale do Peixoto,Norte,provavel,2031,99146,34.980000000000004,6.3,36.966,5,Epidemiológica,Moderado
+Médio Norte Matogrossense,Centro Norte,acelerado,2030,288446,35.19,4.8950000000000005,36.964,10,Epidemiológica,Moderado
+Norte Araguaia Karajá,Leste,provavel,2037,29862,39.62,4.938,36.95,5,Epidemiológica,Moderado
+Centro Norte,Centro Noroeste,acelerado,2030,76598,34.7,5.147142857142857,36.93,7,Epidemiológica,Moderado
+Médio Norte Matogrossense,Centro Norte,provavel,2031,289837,35.6,4.8950000000000005,36.914,10,Epidemiológica,Moderado
+Vale do Peixoto,Norte,conservador,2034,103086,36.84,6.3,36.903999999999996,5,Epidemiológica,Moderado
+Vale do Arinos,Norte,provavel,2028,54092,33.125,7.175000000000001,36.8925,4,Epidemiológica,Moderado
+Teles Pires,Norte,provavel,2036,970156,40.11333333333334,4.93,36.87533333333333,15,Epidemiológica,Moderado
+Araguaia Xingu,Leste,provavel,2030,92719,35.128571428571426,5.404285714285714,36.86,7,Epidemiológica,Moderado
+Baixada Cuiabana,Centro Norte,provavel,2038,1155223,38.918181818181814,11.986363636363636,36.85272727272727,11,Epidemiológica,Moderado
+Araguaia Xingu,Leste,acelerado,2029,92443,34.614285714285714,5.404285714285714,36.847142857142856,7,Epidemiológica,Moderado
+Teles Pires,Norte,acelerado,2033,933779,38.413333333333334,4.93,36.844,15,Epidemiológica,Moderado
+Centro Norte,Centro Noroeste,provavel,2031,76973,35.1,5.147142857142857,36.83857142857143,7,Epidemiológica,Moderado
+Vale do Arinos,Norte,conservador,2030,55056,34.175,7.175000000000001,36.8375,4,Epidemiológica,Moderado
+Araguaia Xingu,Leste,conservador,2032,95500,36.300000000000004,5.404285714285714,36.83714285714286,7,Epidemiológica,Moderado
+Oeste Matogrossense,Oeste,provavel,2032,162762,35.233333333333334,5.819166666666667,36.815,12,Epidemiológica,Moderado
+Noroeste Matogrossense,Centro Noroeste,conservador,2035,146162,36.84285714285714,5.958571428571429,36.784285714285716,7,Epidemiológica,Moderado
+Norte Matogrossense,Norte,provavel,2038,60955,40.31666666666666,5.42,36.76833333333333,6,Epidemiológica,Moderado
+Alto Tapajós,Norte,conservador,2038,124487,39.61666666666667,5.701666666666666,36.75833333333333,6,Epidemiológica,Moderado
+Sul Matogrossense,Sul,provavel,2037,748942,39.4,8.508947368421053,36.752105263157894,19,Epidemiológica,Moderado
+Oeste Matogrossense,Oeste,conservador,2036,169898,37.699999999999996,5.819166666666667,36.7325,12,Epidemiológica,Moderado
+Garças Araguaia,Leste,acelerado,2041,183112,46.44,5.174,36.704,10,Epidemiológica,Moderado
+Sudoeste Matogrossense,Oeste,provavel,2039,139919,40.46,5.553,36.688,10,Epidemiológica,Moderado
+Centro Norte,Centro Noroeste,conservador,2034,80221,36.91428571428571,5.147142857142857,36.66428571428571,7,Epidemiológica,Moderado
+Teles Pires,Norte,conservador,2041,990982,43.56666666666667,4.93,36.66266666666667,15,Epidemiológica,Moderado
+Médio Norte Matogrossense,Centro Norte,conservador,2034,300385,37.38,4.8950000000000005,36.652,10,Epidemiológica,Moderado
+Vale do Peixoto,Norte,conservador,2035,102888,37.339999999999996,6.3,36.65,5,Epidemiológica,Moderado
+Vale do Arinos,Norte,acelerado,2028,53002,32.975,7.175000000000001,36.5875,4,Epidemiológica,Moderado
+Teles Pires,Norte,provavel,2037,1009041,40.86666666666667,4.93,36.571999999999996,15,Epidemiológica,Moderado
+Araguaia Xingu,Leste,conservador,2033,95890,36.75714285714286,5.404285714285714,36.56,7,Epidemiológica,Moderado
+Oeste Matogrossense,Oeste,acelerado,2031,158933,34.791666666666664,5.819166666666667,36.53666666666667,12,Epidemiológica,Moderado
+Sul Matogrossense,Sul,acelerado,2034,713491,37.67368421052632,8.508947368421053,36.507894736842104,19,Epidemiológica,Moderado
+Médio Norte Matogrossense,Centro Norte,conservador,2035,303274,37.93,4.8950000000000005,36.493,10,Epidemiológica,Moderado
+Vale do Arinos,Norte,provavel,2029,53698,33.425,7.175000000000001,36.4875,4,Epidemiológica,Moderado
+Norte Araguaia Karajá,Leste,acelerado,2035,30158,38.660000000000004,4.938,36.46,5,Epidemiológica,Moderado
+Norte Matogrossense,Norte,provavel,2039,60056,40.916666666666664,5.42,36.43666666666667,6,Epidemiológica,Moderado
+Noroeste Matogrossense,Centro Noroeste,acelerado,2031,140483,34.457142857142856,5.958571428571429,36.43571428571428,7,Epidemiológica,Moderado
+Médio Norte Matogrossense,Centro Norte,provavel,2032,292756,36.01,4.8950000000000005,36.402,10,Epidemiológica,Moderado
+Vale do Peixoto,Norte,provavel,2032,98256,35.34,6.3,36.397999999999996,5,Epidemiológica,Moderado
+Sudoeste Matogrossense,Oeste,acelerado,2036,139094,38.75,5.553,36.397,10,Epidemiológica,Moderado
+Noroeste Matogrossense,Centro Noroeste,conservador,2036,145925,37.25714285714285,5.958571428571429,36.357142857142854,7,Epidemiológica,Moderado
+Alto Tapajós,Norte,provavel,2034,118473,36.833333333333336,5.701666666666666,36.35333333333333,6,Epidemiológica,Moderado
+Noroeste Matogrossense,Centro Noroeste,provavel,2032,139704,34.74285714285714,5.958571428571429,36.33857142857143,7,Epidemiológica,Moderado
+Teles Pires,Norte,acelerado,2034,984064,39.14,4.93,36.336666666666666,15,Epidemiológica,Moderado
+Baixada Cuiabana,Centro Norte,provavel,2039,1149500,39.35454545454546,11.986363636363636,36.32727272727273,11,Epidemiológica,Moderado
+Araguaia Xingu,Leste,provavel,2031,92712,35.457142857142856,5.404285714285714,36.322857142857146,7,Epidemiológica,Moderado
+Vale do Peixoto,Norte,conservador,2036,102650,37.82,6.3,36.32,5,Epidemiológica,Moderado
+Alto Tapajós,Norte,conservador,2039,124725,40.166666666666664,5.701666666666666,36.31,6,Epidemiológica,Moderado
+Norte Matogrossense,Norte,acelerado,2035,59807,38.46666666666667,5.42,36.31,6,Epidemiológica,Moderado
+Norte Araguaia Karajá,Leste,provavel,2038,29993,40.14,4.938,36.296,5,Epidemiológica,Moderado
+Alto Tapajós,Norte,acelerado,2032,116772,35.78333333333333,5.701666666666666,36.236666666666665,6,Epidemiológica,Moderado
+Baixada Cuiabana,Centro Norte,acelerado,2035,1084683,36.95454545454545,11.986363636363636,36.235454545454544,11,Epidemiológica,Moderado
+Teles Pires,Norte,provavel,2038,1048626,41.626666666666665,4.93,36.217999999999996,15,Epidemiológica,Moderado
+Médio Norte Matogrossense,Centro Norte,conservador,2036,306069,38.44,4.8950000000000005,36.198,10,Epidemiológica,Moderado
+Teles Pires,Norte,provavel,2039,1088875,42.446666666666665,4.93,36.19266666666667,15,Epidemiológica,Moderado
+Sul Matogrossense,Sul,provavel,2038,759514,39.973684210526315,8.508947368421053,36.16105263157895,19,Epidemiológica,Moderado
+Centro Norte,Centro Noroeste,conservador,2035,79370,37.3,5.147142857142857,36.15,7,Epidemiológica,Moderado
+Médio Araguaia,Leste,acelerado,2039,213164,44.3375,5.35125,36.1475,8,Epidemiológica,Moderado
+Médio Norte Matogrossense,Centro Norte,acelerado,2031,291887,35.6,4.8950000000000005,36.138,10,Epidemiológica,Moderado
+Vale do Peixoto,Norte,acelerado,2031,98192,34.9,6.3,36.098,5,Epidemiológica,Moderado
+Vale do Arinos,Norte,conservador,2031,55057,34.550000000000004,7.175000000000001,36.0875,4,Epidemiológica,Moderado
+Sudoeste Matogrossense,Oeste,provavel,2040,140077,41.01,5.553,36.079,10,Epidemiológica,Moderado
+Araguaia Xingu,Leste,conservador,2034,96233,37.24285714285714,5.404285714285714,36.075714285714284,7,Epidemiológica,Moderado
+Araguaia Xingu,Leste,acelerado,2030,92354,34.91428571428571,5.404285714285714,36.06142857142857,7,Epidemiológica,Moderado
+Teles Pires,Norte,acelerado,2035,1035810,39.92666666666667,4.93,35.992666666666665,15,Epidemiológica,Moderado
+Oeste Matogrossense,Oeste,conservador,2037,167962,38.13333333333333,5.819166666666667,35.99166666666667,12,Epidemiológica,Moderado
+Norte Araguaia Karajá,Leste,provavel,2039,30105,40.72,4.938,35.928,5,Epidemiológica,Moderado
+Centro Norte,Centro Noroeste,provavel,2032,75173,35.300000000000004,5.147142857142857,35.91285714285714,7,Epidemiológica,Moderado
+Oeste Matogrossense,Oeste,provavel,2033,158915,35.483333333333334,5.819166666666667,35.895,12,Epidemiológica,Moderado
+Médio Norte Matogrossense,Centro Norte,provavel,2033,295590,36.47,4.8950000000000005,35.892,10,Epidemiológica,Moderado
+Teles Pires,Norte,provavel,2040,1129734,43.26,4.93,35.888,15,Epidemiológica,Moderado
+Norte Araguaia Karajá,Leste,acelerado,2036,30332,39.16,4.938,35.862,5,Epidemiológica,Moderado
+Sul Matogrossense,Sul,provavel,2039,769940,40.57368421052632,8.508947368421053,35.86052631578947,19,Epidemiológica,Moderado
+Norte Matogrossense,Norte,provavel,2040,59131,41.483333333333334,5.42,35.81333333333333,6,Epidemiológica,Moderado
+Noroeste Matogrossense,Centro Noroeste,conservador,2037,145622,37.75714285714286,5.958571428571429,35.80714285714286,7,Epidemiológica,Moderado
+Médio Norte Matogrossense,Centro Norte,conservador,2037,308766,39.03,4.8950000000000005,35.807,10,Epidemiológica,Moderado
+Teles Pires,Norte,acelerado,2036,1088912,40.72,4.93,35.788666666666664,15,Epidemiológica,Moderado
+Alto Tapajós,Norte,conservador,2040,124897,40.71666666666667,5.701666666666666,35.76833333333333,6,Epidemiológica,Moderado
+Vale do Arinos,Norte,conservador,2032,55019,35,7.175000000000001,35.7525,4,Epidemiológica,Moderado
+Sul Matogrossense,Sul,acelerado,2035,724201,38.136842105263156,8.508947368421053,35.752105263157894,19,Epidemiológica,Moderado
+Vale do Peixoto,Norte,conservador,2037,102369,38.32,6.3,35.752,5,Epidemiológica,Moderado
+Vale do Peixoto,Norte,provavel,2033,97336,35.7,6.3,35.706,5,Epidemiológica,Moderado
+Norte Matogrossense,Norte,acelerado,2036,58593,38.949999999999996,5.42,35.696666666666665,6,Epidemiológica,Moderado
+Araguaia Xingu,Leste,conservador,2035,96534,37.68571428571428,5.404285714285714,35.66428571428572,7,Epidemiológica,Moderado
+Baixada Cuiabana,Centro Norte,provavel,2040,1142583,39.81818181818182,11.986363636363636,35.64727272727273,11,Epidemiológica,Moderado
+Centro Norte,Centro Noroeste,conservador,2036,78480,37.7,5.147142857142857,35.645714285714284,7,Epidemiológica,Moderado
+Araguaia Xingu,Leste,provavel,2032,92649,35.785714285714285,5.404285714285714,35.644285714285715,7,Epidemiológica,Moderado
+Alto Tapajós,Norte,provavel,2035,118297,37.2,5.701666666666666,35.635,6,Epidemiológica,Moderado
+Noroeste Matogrossense,Centro Noroeste,provavel,2033,138548,35.07142857142857,5.958571428571429,35.62428571428571,7,Epidemiológica,Moderado
+Vale do Arinos,Norte,provavel,2030,53256,33.75,7.175000000000001,35.58,4,Epidemiológica,Moderado
+Sudoeste Matogrossense,Oeste,acelerado,2037,139331,39.2,5.553,35.569,10,Epidemiológica,Moderado
+Noroeste Matogrossense,Centro Noroeste,acelerado,2032,139140,34.72857142857143,5.958571428571429,35.565714285714286,7,Epidemiológica,Moderado
+Centro Norte,Centro Noroeste,acelerado,2031,74250,34.82857142857143,5.147142857142857,35.537142857142854,7,Epidemiológica,Moderado
+Vale do Arinos,Norte,acelerado,2029,52044,33.175,7.175000000000001,35.4625,4,Epidemiológica,Moderado
+Baixada Cuiabana,Centro Norte,acelerado,2036,1071319,37.25454545454546,11.986363636363636,35.43454545454546,11,Epidemiológica,Moderado
+Médio Norte Matogrossense,Centro Norte,conservador,2038,311364,39.59,4.8950000000000005,35.417,10,Epidemiológica,Moderado
+Médio Norte Matogrossense,Centro Norte,acelerado,2032,295262,36.01,4.8950000000000005,35.412,10,Epidemiológica,Moderado
+Teles Pires,Norte,acelerado,2037,1143258,41.553333333333335,4.93,35.406666666666666,15,Epidemiológica,Moderado
+Oeste Matogrossense,Oeste,conservador,2038,165940,38.575,5.819166666666667,35.405833333333334,12,Epidemiológica,Moderado
+Vale do Arinos,Norte,conservador,2033,54943,35.4,7.175000000000001,35.387499999999996,4,Epidemiológica,Moderado
+Araguaia Xingu,Leste,conservador,2036,96791,38.17142857142857,5.404285714285714,35.36571428571428,7,Epidemiológica,Moderado
+Vale do Peixoto,Norte,conservador,2038,102050,38.86,6.3,35.36,5,Epidemiológica,Moderado
+Noroeste Matogrossense,Centro Noroeste,conservador,2038,145251,38.24285714285715,5.958571428571429,35.35142857142857,7,Epidemiológica,Moderado
+Vale do Peixoto,Norte,acelerado,2032,97082,35.24,6.3,35.334,5,Epidemiológica,Moderado
+Oeste Matogrossense,Oeste,acelerado,2032,153644,34.925,5.819166666666667,35.3275,12,Epidemiológica,Moderado
+Sul Matogrossense,Sul,provavel,2040,780231,41.17368421052632,8.508947368421053,35.31578947368421,19,Epidemiológica,Moderado
+Norte Araguaia Karajá,Leste,provavel,2040,30199,41.28,4.938,35.312,5,Epidemiológica,Moderado
+Médio Norte Matogrossense,Centro Norte,provavel,2034,298338,36.93,4.8950000000000005,35.272,10,Epidemiológica,Moderado
+Teles Pires,Norte,acelerado,2038,1198738,42.46,4.93,35.226,15,Epidemiológica,Moderado
+Alto Tapajós,Norte,acelerado,2033,116342,36.05,5.701666666666666,35.20666666666666,6,Epidemiológica,Moderado
+Teles Pires,Norte,provavel,2041,1171175,44.12,4.93,35.206,15,Epidemiológica,Moderado
+Sul Matogrossense,Sul,acelerado,2036,734803,38.642105263157895,8.508947368421053,35.20421052631579,19,Epidemiológica,Moderado
+Vale do Arinos,Norte,provavel,2031,52758,34.075,7.175000000000001,35.195,4,Epidemiológica,Moderado
+Médio Norte Matogrossense,Centro Norte,conservador,2039,313869,40.24,4.8950000000000005,35.166,10,Epidemiológica,Moderado
+Alto Tapajós,Norte,conservador,2041,125008,41.266666666666666,5.701666666666666,35.123333333333335,6,Epidemiológica,Moderado
+Norte Araguaia Karajá,Leste,acelerado,2037,30470,39.660000000000004,4.938,35.086,5,Epidemiológica,Moderado
+Araguaia Xingu,Leste,acelerado,2031,92191,35.22857142857143,5.404285714285714,35.08571428571429,7,Epidemiológica,Moderado
+Sudoeste Matogrossense,Oeste,provavel,2041,140162,41.55,5.553,35.085,10,Epidemiológica,Moderado
+Vale do Peixoto,Norte,provavel,2034,96391,36.12,6.3,35.066,5,Epidemiológica,Moderado
+Araguaia Xingu,Leste,provavel,2033,92535,36.18571428571428,5.404285714285714,35.005714285714284,7,Epidemiológica,Moderado
+Oeste Matogrossense,Oeste,provavel,2034,154990,35.766666666666666,5.819166666666667,34.98916666666667,12,Epidemiológica,Baixo
+Noroeste Matogrossense,Centro Noroeste,conservador,2039,144821,38.800000000000004,5.958571428571429,34.97571428571428,7,Epidemiológica,Baixo
+Norte Matogrossense,Norte,acelerado,2037,57356,39.483333333333334,5.42,34.965,6,Epidemiológica,Baixo
+Vale do Peixoto,Norte,conservador,2039,101696,39.42,6.3,34.962,5,Epidemiológica,Baixo
+Centro Norte,Centro Noroeste,conservador,2037,77551,38.128571428571426,5.147142857142857,34.932857142857145,7,Epidemiológica,Baixo
+Sudoeste Matogrossense,Oeste,acelerado,2038,139458,39.68,5.553,34.907,10,Epidemiológica,Baixo
+Centro Norte,Centro Noroeste,provavel,2033,73341,35.51428571428571,5.147142857142857,34.901428571428575,7,Epidemiológica,Baixo
+Alto Tapajós,Norte,provavel,2036,118026,37.55,5.701666666666666,34.89666666666667,6,Epidemiológica,Baixo
+Vale do Arinos,Norte,conservador,2034,54829,35.85,7.175000000000001,34.89,4,Epidemiológica,Baixo
+Noroeste Matogrossense,Centro Noroeste,provavel,2034,137327,35.4,5.958571428571429,34.86857142857143,7,Epidemiológica,Baixo
+Oeste Matogrossense,Oeste,conservador,2039,163836,39.05,5.819166666666667,34.8575,12,Epidemiológica,Baixo
+Norte Matogrossense,Norte,provavel,2041,58188,42.06666666666666,5.42,34.848333333333336,6,Epidemiológica,Baixo
+Araguaia Xingu,Leste,conservador,2037,96999,38.68571428571428,5.404285714285714,34.77428571428571,7,Epidemiológica,Baixo
+Médio Norte Matogrossense,Centro Norte,provavel,2035,301002,37.41,4.8950000000000005,34.762,10,Epidemiológica,Baixo
+Médio Norte Matogrossense,Centro Norte,acelerado,2033,298568,36.46,4.8950000000000005,34.72,10,Epidemiológica,Baixo
+Médio Norte Matogrossense,Centro Norte,conservador,2040,316276,40.84,4.8950000000000005,34.72,10,Epidemiológica,Baixo
+Noroeste Matogrossense,Centro Noroeste,acelerado,2033,137663,35,5.958571428571429,34.66857142857143,7,Epidemiológica,Baixo
+Vale do Arinos,Norte,conservador,2035,54678,36.325,7.175000000000001,34.64,4,Epidemiológica,Baixo
+Baixada Cuiabana,Centro Norte,provavel,2041,1134523,40.28181818181818,11.986363636363636,34.62909090909091,11,Epidemiológica,Baixo
+Norte Araguaia Karajá,Leste,acelerado,2038,30575,40.24,4.938,34.586,5,Epidemiológica,Baixo
+Vale do Arinos,Norte,acelerado,2030,51025,33.375,7.175000000000001,34.58,4,Epidemiológica,Baixo
+Vale do Peixoto,Norte,acelerado,2033,95935,35.6,6.3,34.55,5,Epidemiológica,Baixo
+Vale do Peixoto,Norte,provavel,2035,95422,36.54,6.3,34.524,5,Epidemiológica,Baixo
+Baixada Cuiabana,Centro Norte,acelerado,2037,1056325,37.57272727272727,11.986363636363636,34.50545454545455,11,Epidemiológica,Baixo
+Noroeste Matogrossense,Centro Noroeste,conservador,2040,144327,39.34285714285714,5.958571428571429,34.48571428571429,7,Epidemiológica,Baixo
+Vale do Peixoto,Norte,conservador,2040,101304,39.980000000000004,6.3,34.484,5,Epidemiológica,Baixo
+Sul Matogrossense,Sul,acelerado,2037,745287,39.16315789473684,8.508947368421053,34.48,19,Epidemiológica,Baixo
+Vale do Arinos,Norte,provavel,2032,52207,34.35,7.175000000000001,34.465,4,Epidemiológica,Baixo
+Teles Pires,Norte,acelerado,2039,1255239,43.373333333333335,4.93,34.45,15,Epidemiológica,Baixo
+Sul Matogrossense,Sul,provavel,2041,790391,41.794736842105266,8.508947368421053,34.44684210526316,19,Epidemiológica,Baixo
+Araguaia Xingu,Leste,conservador,2038,97166,39.22857142857143,5.404285714285714,34.39285714285714,7,Epidemiológica,Baixo
+Centro Norte,Centro Noroeste,acelerado,2032,71854,34.94285714285714,5.147142857142857,34.322857142857146,7,Epidemiológica,Baixo
+Norte Araguaia Karajá,Leste,provavel,2041,30274,41.86,4.938,34.318,5,Epidemiológica,Baixo
+Araguaia Xingu,Leste,provavel,2034,92364,36.6,5.404285714285714,34.317142857142855,7,Epidemiológica,Baixo
+Centro Norte,Centro Noroeste,conservador,2038,76586,38.55714285714286,5.147142857142857,34.31285714285714,7,Epidemiológica,Baixo
+Norte Matogrossense,Norte,acelerado,2038,56098,39.96666666666667,5.42,34.291666666666664,6,Epidemiológica,Baixo
+Médio Araguaia,Leste,acelerado,2040,219122,45.1375,5.35125,34.29125,8,Epidemiológica,Baixo
+Vale do Arinos,Norte,conservador,2036,54492,36.775,7.175000000000001,34.2825,4,Epidemiológica,Baixo
+Médio Norte Matogrossense,Centro Norte,provavel,2036,303573,37.89,4.8950000000000005,34.272,10,Epidemiológica,Baixo
+Oeste Matogrossense,Oeste,conservador,2040,161660,39.541666666666664,5.819166666666667,34.26083333333333,12,Epidemiológica,Baixo
+Oeste Matogrossense,Oeste,acelerado,2033,148278,35.11666666666667,5.819166666666667,34.251666666666665,12,Epidemiológica,Baixo
+Médio Norte Matogrossense,Centro Norte,conservador,2041,318592,41.46,4.8950000000000005,34.225,10,Epidemiológica,Baixo
+Oeste Matogrossense,Oeste,provavel,2035,150995,36.041666666666664,5.819166666666667,34.185,12,Epidemiológica,Baixo
+Noroeste Matogrossense,Centro Noroeste,provavel,2035,136046,35.72857142857143,5.958571428571429,34.177142857142854,7,Epidemiológica,Baixo
+Alto Tapajós,Norte,provavel,2037,117659,37.96666666666667,5.701666666666666,34.175,6,Epidemiológica,Baixo
+Alto Tapajós,Norte,acelerado,2034,115778,36.35,5.701666666666666,34.15,6,Epidemiológica,Baixo
+Araguaia Xingu,Leste,acelerado,2032,91944,35.51428571428571,5.404285714285714,34.145714285714284,7,Epidemiológica,Baixo
+Centro Norte,Centro Noroeste,provavel,2034,71485,35.8,5.147142857142857,34.00571428571429,7,Epidemiológica,Baixo
+Vale do Peixoto,Norte,conservador,2041,100881,40.56,6.3,33.964,5,Epidemiológica,Baixo
+Noroeste Matogrossense,Centro Noroeste,conservador,2041,143781,39.9,5.958571428571429,33.95857142857143,7,Epidemiológica,Baixo
+Vale do Peixoto,Norte,provavel,2036,94429,36.94,6.3,33.942,5,Epidemiológica,Baixo
+Médio Norte Matogrossense,Centro Norte,acelerado,2034,301807,36.93,4.8950000000000005,33.932,10,Epidemiológica,Baixo
+Sul Matogrossense,Sul,acelerado,2038,755661,39.71578947368421,8.508947368421053,33.92526315789474,19,Epidemiológica,Baixo
+Araguaia Xingu,Leste,conservador,2039,97287,39.75714285714286,5.404285714285714,33.91571428571429,7,Epidemiológica,Baixo
+Sudoeste Matogrossense,Oeste,acelerado,2039,139474,40.19,5.553,33.819,10,Epidemiológica,Baixo
+Centro Norte,Centro Noroeste,conservador,2039,75588,39.042857142857144,5.147142857142857,33.784285714285716,7,Epidemiológica,Baixo
+Médio Norte Matogrossense,Centro Norte,provavel,2037,306046,38.44,4.8950000000000005,33.774,10,Epidemiológica,Baixo
+Vale do Arinos,Norte,conservador,2037,54268,37.275000000000006,7.175000000000001,33.7575,4,Epidemiológica,Baixo
+Baixada Cuiabana,Centro Norte,acelerado,2038,1039782,37.89090909090909,11.986363636363636,33.72636363636364,11,Epidemiológica,Baixo
+Noroeste Matogrossense,Centro Noroeste,acelerado,2034,136058,35.285714285714285,5.958571428571429,33.68857142857143,7,Epidemiológica,Baixo
+Vale do Arinos,Norte,provavel,2033,51602,34.625,7.175000000000001,33.665,4,Epidemiológica,Baixo
+Vale do Peixoto,Norte,acelerado,2034,94758,35.96,6.3,33.65,5,Epidemiológica,Baixo
+Vale do Arinos,Norte,acelerado,2031,49946,33.6,7.175000000000001,33.5925,4,Epidemiológica,Baixo
+Oeste Matogrossense,Oeste,conservador,2041,159415,40.03333333333333,5.819166666666667,33.58833333333333,12,Epidemiológica,Baixo
+Araguaia Xingu,Leste,provavel,2035,92142,36.957142857142856,5.404285714285714,33.57857142857143,7,Epidemiológica,Baixo
+Noroeste Matogrossense,Centro Noroeste,provavel,2036,134705,36.05714285714286,5.958571428571429,33.54142857142857,7,Epidemiológica,Baixo
+Norte Araguaia Karajá,Leste,acelerado,2039,30647,40.74,4.938,33.394,5,Epidemiológica,Baixo
+Alto Tapajós,Norte,provavel,2038,117199,38.36666666666667,5.701666666666666,33.391666666666666,6,Epidemiológica,Baixo
+Araguaia Xingu,Leste,conservador,2040,97365,40.3,5.404285714285714,33.36857142857143,7,Epidemiológica,Baixo
+Vale do Arinos,Norte,conservador,2038,54010,37.775,7.175000000000001,33.365,4,Epidemiológica,Baixo
+Oeste Matogrossense,Oeste,provavel,2036,146947,36.3,5.819166666666667,33.36083333333333,12,Epidemiológica,Baixo
+Vale do Peixoto,Norte,provavel,2037,93417,37.38,6.3,33.314,5,Epidemiológica,Baixo
+Médio Norte Matogrossense,Centro Norte,acelerado,2035,304980,37.43,4.8950000000000005,33.304,10,Epidemiológica,Baixo
+Norte Matogrossense,Norte,acelerado,2039,54829,40.53333333333333,5.42,33.27666666666667,6,Epidemiológica,Baixo
+Centro Norte,Centro Noroeste,acelerado,2033,69419,35.128571428571426,5.147142857142857,33.21714285714286,7,Epidemiológica,Baixo
+Médio Norte Matogrossense,Centro Norte,provavel,2038,308423,38.99,4.8950000000000005,33.213,10,Epidemiológica,Baixo
+Araguaia Xingu,Leste,acelerado,2033,91614,35.81428571428572,5.404285714285714,33.19714285714286,7,Epidemiológica,Baixo
+Alto Tapajós,Norte,acelerado,2035,115071,36.61666666666667,5.701666666666666,33.16833333333333,6,Epidemiológica,Baixo
+Centro Norte,Centro Noroeste,conservador,2040,74559,39.51428571428571,5.147142857142857,33.15,7,Epidemiológica,Baixo
+Centro Norte,Centro Noroeste,provavel,2035,69606,36.05714285714286,5.147142857142857,33.144285714285715,7,Epidemiológica,Baixo
+Oeste Matogrossense,Oeste,acelerado,2034,142852,35.30833333333333,5.819166666666667,33.095,12,Epidemiológica,Baixo
+Vale do Arinos,Norte,provavel,2034,50947,35,7.175000000000001,33.0625,4,Epidemiológica,Baixo
+Vale do Arinos,Norte,conservador,2039,53719,38.325,7.175000000000001,33.0075,4,Epidemiológica,Baixo
+Araguaia Xingu,Leste,provavel,2036,91867,37.34285714285714,5.404285714285714,32.957142857142856,7,Epidemiológica,Baixo
+Sul Matogrossense,Sul,acelerado,2039,765933,40.28947368421053,8.508947368421053,32.94894736842105,19,Epidemiológica,Baixo
+Noroeste Matogrossense,Centro Noroeste,provavel,2037,133302,36.457142857142856,5.958571428571429,32.91428571428571,7,Epidemiológica,Baixo
+Noroeste Matogrossense,Centro Noroeste,acelerado,2035,134329,35.614285714285714,5.958571428571429,32.90571428571429,7,Epidemiológica,Baixo
+Alto Tapajós,Norte,provavel,2039,116648,38.8,5.701666666666666,32.905,6,Epidemiológica,Baixo
+Vale do Peixoto,Norte,acelerado,2035,93547,36.34,6.3,32.891999999999996,5,Epidemiológica,Baixo
+Teles Pires,Norte,acelerado,2040,1312629,44.3,4.93,32.882,15,Epidemiológica,Baixo
+Médio Norte Matogrossense,Centro Norte,provavel,2039,310702,39.54,4.8950000000000005,32.866,10,Epidemiológica,Baixo
+Araguaia Xingu,Leste,conservador,2041,97401,40.84285714285714,5.404285714285714,32.75714285714285,7,Epidemiológica,Baixo
+Médio Norte Matogrossense,Centro Norte,acelerado,2036,308083,37.910000000000004,4.8950000000000005,32.75,10,Epidemiológica,Baixo
+Vale do Peixoto,Norte,provavel,2038,92386,37.88,6.3,32.726,5,Epidemiológica,Baixo
+Médio Araguaia,Leste,acelerado,2041,225003,45.95,5.35125,32.67,8,Epidemiológica,Baixo
+Baixada Cuiabana,Centro Norte,acelerado,2039,1021776,38.25454545454546,11.986363636363636,32.621818181818185,11,Epidemiológica,Baixo
+Vale do Arinos,Norte,acelerado,2032,48805,33.775,7.175000000000001,32.6,4,Epidemiológica,Baixo
+Oeste Matogrossense,Oeste,provavel,2037,142850,36.63333333333333,5.819166666666667,32.59,12,Epidemiológica,Baixo
+Vale do Arinos,Norte,provavel,2035,50246,35.375,7.175000000000001,32.5025,4,Epidemiológica,Baixo
+Vale do Arinos,Norte,conservador,2040,53395,38.825,7.175000000000001,32.465,4,Epidemiológica,Baixo
+Centro Norte,Centro Noroeste,conservador,2041,73503,40,5.147142857142857,32.46,7,Epidemiológica,Baixo
+Alto Tapajós,Norte,acelerado,2036,114231,36.916666666666664,5.701666666666666,32.379999999999995,6,Epidemiológica,Baixo
+Centro Norte,Centro Noroeste,provavel,2036,67715,36.32857142857143,5.147142857142857,32.36142857142857,7,Epidemiológica,Baixo
+Vale do Peixoto,Norte,provavel,2039,91340,38.36,6.3,32.352,5,Epidemiológica,Baixo
+Médio Norte Matogrossense,Centro Norte,provavel,2040,312883,40.09,4.8950000000000005,32.323,10,Epidemiológica,Baixo
+Vale do Peixoto,Norte,acelerado,2036,92312,36.74,6.3,32.3,5,Epidemiológica,Baixo
+Araguaia Xingu,Leste,provavel,2037,91537,37.77142857142857,5.404285714285714,32.278571428571425,7,Epidemiológica,Baixo
+Alto Tapajós,Norte,provavel,2040,116006,39.266666666666666,5.701666666666666,32.26833333333333,6,Epidemiológica,Baixo
+Araguaia Xingu,Leste,acelerado,2034,91202,36.15714285714286,5.404285714285714,32.23142857142857,7,Epidemiológica,Baixo
+Noroeste Matogrossense,Centro Noroeste,acelerado,2036,132479,35.9,5.958571428571429,32.18714285714286,7,Epidemiológica,Baixo
+Noroeste Matogrossense,Centro Noroeste,provavel,2038,131842,36.84285714285714,5.958571428571429,32.184285714285714,7,Epidemiológica,Baixo
+Sudoeste Matogrossense,Oeste,acelerado,2040,139383,40.71,5.553,32.136,10,Epidemiológica,Baixo
+Oeste Matogrossense,Oeste,acelerado,2035,137391,35.525,5.819166666666667,32.12083333333333,12,Epidemiológica,Baixo
+Centro Norte,Centro Noroeste,acelerado,2034,66955,35.32857142857143,5.147142857142857,32.07,7,Epidemiológica,Baixo
+Médio Norte Matogrossense,Centro Norte,acelerado,2037,311108,38.4,4.8950000000000005,32.054,10,Epidemiológica,Baixo
+Vale do Arinos,Norte,conservador,2041,53040,39.375,7.175000000000001,31.9525,4,Epidemiológica,Baixo
+Vale do Arinos,Norte,provavel,2036,49497,35.725,7.175000000000001,31.9025,4,Epidemiológica,Baixo
+Vale do Arinos,Norte,acelerado,2033,47606,34.05,7.175000000000001,31.8525,4,Epidemiológica,Baixo
+Noroeste Matogrossense,Centro Noroeste,provavel,2039,130327,37.285714285714285,5.958571428571429,31.798571428571428,7,Epidemiológica,Baixo
+Oeste Matogrossense,Oeste,provavel,2038,138719,36.975,5.819166666666667,31.795833333333334,12,Epidemiológica,Baixo
+Vale do Peixoto,Norte,provavel,2040,90280,38.86,6.3,31.784000000000002,5,Epidemiológica,Baixo
+Norte Araguaia Karajá,Leste,acelerado,2040,30678,41.32,4.938,31.728,5,Epidemiológica,Baixo
+Norte Matogrossense,Norte,acelerado,2040,53546,41.1,5.42,31.615000000000002,6,Epidemiológica,Baixo
+Vale do Peixoto,Norte,acelerado,2037,91053,37.18,6.3,31.612,5,Epidemiológica,Baixo
+Araguaia Xingu,Leste,provavel,2038,91155,38.22857142857143,5.404285714285714,31.597142857142856,7,Epidemiológica,Baixo
+Médio Norte Matogrossense,Centro Norte,acelerado,2038,314060,38.94,4.8950000000000005,31.557,10,Epidemiológica,Baixo
+Teles Pires,Norte,acelerado,2041,1370794,45.25333333333333,4.93,31.532666666666668,15,Epidemiológica,Baixo
+Centro Norte,Centro Noroeste,provavel,2037,65809,36.62857142857143,5.147142857142857,31.53142857142857,7,Epidemiológica,Baixo
+Alto Tapajós,Norte,acelerado,2037,113253,37.266666666666666,5.701666666666666,31.528333333333332,6,Epidemiológica,Baixo
+Médio Norte Matogrossense,Centro Norte,provavel,2041,314966,40.66,4.8950000000000005,31.447,10,Epidemiológica,Baixo
+Noroeste Matogrossense,Centro Noroeste,acelerado,2037,130508,36.24285714285714,5.958571428571429,31.40142857142857,7,Epidemiológica,Baixo
+Araguaia Xingu,Leste,acelerado,2035,90704,36.48571428571429,5.404285714285714,31.394285714285715,7,Epidemiológica,Baixo
+Sul Matogrossense,Sul,acelerado,2040,776101,40.89473684210526,8.508947368421053,31.361052631578946,19,Epidemiológica,Baixo
+Oeste Matogrossense,Oeste,acelerado,2036,131912,35.766666666666666,5.819166666666667,31.3375,12,Epidemiológica,Baixo
+Alto Tapajós,Norte,provavel,2041,115279,39.71666666666667,5.701666666666666,31.275,6,Epidemiológica,Baixo
+Oeste Matogrossense,Oeste,provavel,2039,134565,37.34166666666667,5.819166666666667,31.258333333333333,12,Epidemiológica,Baixo
+Vale do Arinos,Norte,provavel,2037,48706,36.075,7.175000000000001,31.222500000000004,4,Epidemiológica,Baixo
+Noroeste Matogrossense,Centro Noroeste,provavel,2040,128760,37.72857142857143,5.958571428571429,31.208571428571428,7,Epidemiológica,Baixo
+Araguaia Xingu,Leste,provavel,2039,90722,38.7,5.404285714285714,31.175714285714285,7,Epidemiológica,Baixo
+Centro Norte,Centro Noroeste,acelerado,2035,64470,35.51428571428571,5.147142857142857,31.035714285714285,7,Epidemiológica,Baixo
+Vale do Peixoto,Norte,acelerado,2038,89774,37.6,6.3,31.018,5,Epidemiológica,Baixo
+Baixada Cuiabana,Centro Norte,acelerado,2040,1002404,38.59090909090909,11.986363636363636,30.926363636363636,11,Epidemiológica,Baixo
+Vale do Peixoto,Norte,provavel,2041,89209,39.34,6.3,30.887999999999998,5,Epidemiológica,Baixo
+Vale do Arinos,Norte,acelerado,2034,46359,34.275,7.175000000000001,30.845,4,Epidemiológica,Baixo
+Noroeste Matogrossense,Centro Noroeste,acelerado,2038,128425,36.614285714285714,5.958571428571429,30.815714285714286,7,Epidemiológica,Baixo
+Alto Tapajós,Norte,acelerado,2038,112140,37.58333333333333,5.701666666666666,30.775000000000002,6,Epidemiológica,Baixo
+Sudoeste Matogrossense,Oeste,acelerado,2041,139179,41.25,5.553,30.709,10,Epidemiológica,Baixo
+Centro Norte,Centro Noroeste,provavel,2038,63896,36.94285714285714,5.147142857142857,30.662857142857142,7,Epidemiológica,Baixo
+Araguaia Xingu,Leste,acelerado,2036,90128,36.8,5.404285714285714,30.654285714285717,7,Epidemiológica,Baixo
+Médio Norte Matogrossense,Centro Norte,acelerado,2039,316935,39.5,4.8950000000000005,30.6,10,Epidemiológica,Baixo
+Araguaia Xingu,Leste,provavel,2040,90236,39.17142857142857,5.404285714285714,30.552857142857142,7,Epidemiológica,Baixo
+Oeste Matogrossense,Oeste,provavel,2040,130392,37.708333333333336,5.819166666666667,30.523333333333333,12,Epidemiológica,Baixo
+Vale do Arinos,Norte,provavel,2038,47875,36.475,7.175000000000001,30.515,4,Epidemiológica,Baixo
+Noroeste Matogrossense,Centro Noroeste,provavel,2041,127142,38.214285714285715,5.958571428571429,30.414285714285715,7,Epidemiológica,Baixo
+Oeste Matogrossense,Oeste,acelerado,2037,126428,36.016666666666666,5.819166666666667,30.405833333333334,12,Epidemiológica,Baixo
+Norte Araguaia Karajá,Leste,acelerado,2041,30675,41.88,4.938,30.276,5,Epidemiológica,Baixo
+Centro Norte,Centro Noroeste,acelerado,2036,61973,35.714285714285715,5.147142857142857,30.17857142857143,7,Epidemiológica,Baixo
+Centro Norte,Centro Noroeste,provavel,2039,61982,37.285714285714285,5.147142857142857,30.10857142857143,7,Epidemiológica,Baixo
+Vale do Peixoto,Norte,acelerado,2039,88476,38.08,6.3,30.096,5,Epidemiológica,Baixo
+Norte Matogrossense,Norte,acelerado,2041,52259,41.61666666666667,5.42,30.093333333333334,6,Epidemiológica,Baixo
+Vale do Arinos,Norte,provavel,2039,47006,36.875,7.175000000000001,30.09,4,Epidemiológica,Baixo
+Sul Matogrossense,Sul,acelerado,2041,786186,41.48947368421052,8.508947368421053,29.971052631578946,19,Epidemiológica,Baixo
+Vale do Arinos,Norte,acelerado,2035,45068,34.5,7.175000000000001,29.9525,4,Epidemiológica,Baixo
+Noroeste Matogrossense,Centro Noroeste,acelerado,2039,126232,37.01428571428571,5.958571428571429,29.864285714285714,7,Epidemiológica,Baixo
+Araguaia Xingu,Leste,acelerado,2037,89467,37.18571428571428,5.404285714285714,29.86,7,Epidemiológica,Baixo
+Alto Tapajós,Norte,acelerado,2039,110899,38.016666666666666,5.701666666666666,29.798333333333332,6,Epidemiológica,Baixo
+Oeste Matogrossense,Oeste,acelerado,2038,120966,36.291666666666664,5.819166666666667,29.689166666666665,12,Epidemiológica,Baixo
+Oeste Matogrossense,Oeste,provavel,2041,126225,38.1,5.819166666666667,29.618333333333332,12,Epidemiológica,Baixo
+Araguaia Xingu,Leste,provavel,2041,89701,39.614285714285714,5.404285714285714,29.557142857142857,7,Epidemiológica,Baixo
+Baixada Cuiabana,Centro Norte,acelerado,2041,981779,38.96363636363636,11.986363636363636,29.555454545454545,11,Epidemiológica,Baixo
+Vale do Arinos,Norte,provavel,2040,46104,37.325,7.175000000000001,29.552500000000002,4,Epidemiológica,Baixo
+Centro Norte,Centro Noroeste,provavel,2040,60068,37.65714285714286,5.147142857142857,29.411428571428573,7,Epidemiológica,Baixo
+Vale do Arinos,Norte,acelerado,2036,43734,34.8,7.175000000000001,29.365,4,Epidemiológica,Baixo
+Araguaia Xingu,Leste,acelerado,2038,88723,37.58571428571429,5.404285714285714,29.25,7,Epidemiológica,Baixo
+Centro Norte,Centro Noroeste,acelerado,2037,59475,35.957142857142856,5.147142857142857,29.244285714285713,7,Epidemiológica,Baixo
+Médio Norte Matogrossense,Centro Norte,acelerado,2040,319728,40.04,4.8950000000000005,29.021,10,Epidemiológica,Baixo
+Vale do Arinos,Norte,provavel,2041,45170,37.75,7.175000000000001,28.7025,4,Epidemiológica,Baixo
+Oeste Matogrossense,Oeste,acelerado,2039,115543,36.59166666666667,5.819166666666667,28.635,12,Epidemiológica,Baixo
+Vale do Peixoto,Norte,acelerado,2040,87164,38.54,6.3,28.582,5,Epidemiológica,Baixo
+Vale do Arinos,Norte,acelerado,2037,42367,35.075,7.175000000000001,28.56,4,Epidemiológica,Baixo
+Centro Norte,Centro Noroeste,acelerado,2038,56981,36.18571428571428,5.147142857142857,28.462857142857143,7,Epidemiológica,Baixo
+Noroeste Matogrossense,Centro Noroeste,acelerado,2040,123940,37.41428571428572,5.958571428571429,28.415714285714284,7,Epidemiológica,Baixo
+Centro Norte,Centro Noroeste,provavel,2041,58161,38.01428571428571,5.147142857142857,28.404285714285713,7,Epidemiológica,Baixo
+Alto Tapajós,Norte,acelerado,2040,109537,38.35,5.701666666666666,28.138333333333335,6,Epidemiológica,Baixo
+Araguaia Xingu,Leste,acelerado,2039,87899,37.92857142857143,5.404285714285714,28.115714285714287,7,Epidemiológica,Baixo
+Vale do Arinos,Norte,acelerado,2038,40973,35.375,7.175000000000001,27.932499999999997,4,Epidemiológica,Baixo
+Médio Norte Matogrossense,Centro Norte,acelerado,2041,322453,40.63,4.8950000000000005,27.754,10,Epidemiológica,Baixo
+Centro Norte,Centro Noroeste,acelerado,2039,54499,36.457142857142856,5.147142857142857,27.382857142857144,7,Epidemiológica,Baixo
+Vale do Peixoto,Norte,acelerado,2041,85842,39,6.3,27.316,5,Epidemiológica,Baixo
+Noroeste Matogrossense,Centro Noroeste,acelerado,2041,121557,37.82857142857143,5.958571428571429,27.232857142857142,7,Epidemiológica,Baixo
+Oeste Matogrossense,Oeste,acelerado,2040,110171,36.93333333333333,5.819166666666667,27.1725,12,Epidemiológica,Baixo
+Vale do Arinos,Norte,acelerado,2039,39556,35.675,7.175000000000001,26.98,4,Epidemiológica,Baixo
+Alto Tapajós,Norte,acelerado,2041,108053,38.733333333333334,5.701666666666666,26.796666666666667,6,Epidemiológica,Baixo
+Araguaia Xingu,Leste,acelerado,2040,86998,38.32857142857143,5.404285714285714,26.56142857142857,7,Epidemiológica,Baixo
+Oeste Matogrossense,Oeste,acelerado,2041,104875,37.266666666666666,5.819166666666667,25.941666666666666,12,Epidemiológica,Baixo
+Centro Norte,Centro Noroeste,acelerado,2040,52042,36.77142857142857,5.147142857142857,25.895714285714288,7,Epidemiológica,Baixo
+Vale do Arinos,Norte,acelerado,2040,38122,36.025,7.175000000000001,25.6475,4,Epidemiológica,Baixo
+Araguaia Xingu,Leste,acelerado,2041,86022,38.714285714285715,5.404285714285714,25.23,7,Epidemiológica,Baixo
+Centro Norte,Centro Noroeste,acelerado,2041,49611,37.1,5.147142857142857,24.685714285714287,7,Epidemiológica,Baixo
+Vale do Arinos,Norte,acelerado,2041,36679,36.375,7.175000000000001,24.515,4,Epidemiológica,Baixo

@@ -1,0 +1,7 @@
+indicador,valor
+base_estudo_vazios_encontrada,TRUE
+municipios_no_indice,140
+regioes_no_indice,16
+indice_preliminar,TRUE
+status,OK
+observacao,"Índice preliminar v34 calculado por normalização interna dos indicadores disponíveis nas dimensões epidemiológica, estrutural e operacional. As regiões são filtradas pela regionalização oficial para evitar linhas não territoriais. Validar pesos e interpretação com área técnica/estatístico antes de uso formal."

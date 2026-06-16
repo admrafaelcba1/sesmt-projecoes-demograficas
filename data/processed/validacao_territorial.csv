@@ -1,0 +1,2 @@
+total_municipios_entrada,total_municipios_saida,duplicidades_encontradas,codigos_corrigidos,municipios_sem_regionalizacao,municipios_com_regionalizacao,observacao
+142,142,0,0,0,142,Validação inicial da regionalização. A validação final é atualizada após a série municipal.

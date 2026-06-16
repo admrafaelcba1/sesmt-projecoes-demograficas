@@ -1,0 +1,8 @@
+indicador,valor
+cruzamento_realizado,TRUE
+municipios_cruzados,142
+regioes_cruzadas,16
+alertas_gerados,15
+usa_indice_municipal,TRUE
+usa_indice_regional_fallback,FALSE
+observacao,Cruzamento inicial entre pressão demográfica futura e vazios atuais do estudo técnico. Índice e pesos devem ser validados tecnicamente.

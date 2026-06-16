@@ -1,0 +1,11 @@
+indicador,valor,status,observacao
+municipios_base_planejamento,142,OK,"Lista municipal principal do planejamento SES/MT, baseada na série municipal/estimativas e regionalização validada."
+municipios_censo_sidra,142,OK,Lista retornada pela camada intercensitária Censo/SIDRA ou arquivos locais.
+municipios_comuns,142,OK,Municípios/códigos presentes simultaneamente na base de planejamento e no Censo/SIDRA.
+municipios_apenas_base_planejamento,0,OK,"Códigos usados no planejamento atual, mas ausentes na camada censitária carregada."
+municipios_apenas_censo_sidra,0,OK,"Códigos presentes no Censo/SIDRA, mas ausentes na lista principal do planejamento. Validar antes de usar em rankings."
+divergencias_nome,0,OK,Diferenças de nome/grafia para o mesmo código IBGE.
+municipios_para_validacao_territorial,0,OK,Total de registros que exigem algum tipo de validação territorial ou nota técnica.
+usar_base_planejamento_como_lista_principal,TRUE,OK,A lista principal do sistema permanece a base de planejamento/regionalização para não alterar rankings por ruído territorial.
+origem_censo_2010_2022,API_SIDRA_4709,Informativo,Origem informada pela qualidade do Censo 2010/2022.
+nota_tecnica_necessaria,FALSE,OK,Indica se há necessidade de nota técnica sobre diferenças territoriais entre Censo/SIDRA e base atual.

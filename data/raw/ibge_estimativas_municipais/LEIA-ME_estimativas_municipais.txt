@@ -1,0 +1,16 @@
+ESTIMATIVAS POPULACIONAIS MUNICIPAIS — IBGE
+
+Salve nesta pasta os arquivos de estimativas municipais do IBGE.
+
+Formatos aceitos: .xlsx, .xls e .csv.
+
+Recomendação de nomes:
+estimativa_municipal_2019.xlsx
+estimativa_municipal_2020.xlsx
+estimativa_municipal_2021.xlsx
+estimativa_municipal_2023.xlsx
+estimativa_municipal_2024.xlsx
+estimativa_municipal_2025.xlsx
+
+O ano de 2022 será fortalecido posteriormente pelo Censo 2022.
+Caso não exista estimativa municipal de 2026, o script estima a base de 2026 pela tendência observada até o último ano disponível.

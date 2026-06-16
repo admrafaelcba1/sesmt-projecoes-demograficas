@@ -1,0 +1,5 @@
+titulo,texto
+Base territorial principal do sistema,"Para fins de planejamento da SES/MT, a lista principal de municípios do sistema é a base municipal validada com estimativas populacionais, regionalização de saúde e códigos IBGE."
+Censo/SIDRA e compatibilização territorial,"A camada intercensitária usa a Tabela 4709/SIDRA, que trabalha com população 2010 compatibilizada à base territorial de 2022. Podem existir diferenças em relação à lista municipal atual usada para planejamento."
+Municípios presentes apenas em uma das bases,"Registros presentes apenas no Censo/SIDRA ou apenas na base municipal devem ser avaliados como diferença territorial, criação/alteração municipal, recorte antigo, duplicidade ou erro de nomenclatura antes de orientar decisão de investimento."
+Uso nos rankings executivos,Os rankings de pressão assistencial continuam usando a base de planejamento SES/MT; a camada censitária é usada para validação histórica e deve trazer nota técnica quando houver divergência territorial.

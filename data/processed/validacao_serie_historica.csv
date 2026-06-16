@@ -1,0 +1,9 @@
+ano,arquivo_encontrado,quantidade_municipios,total_populacional,observacao
+2019,TRUE,141,3484466,"Ano carregado, mas com quantidade municipal diferente de 142. Validar."
+2020,TRUE,141,3526220,"Ano carregado, mas com quantidade municipal diferente de 142. Validar."
+2021,TRUE,141,3567234,"Ano carregado, mas com quantidade municipal diferente de 142. Validar."
+2022,TRUE,141,3658649,"Ano carregado, mas com quantidade municipal diferente de 142. Validar."
+2023,FALSE,0,0,Ano ausente na série municipal carregada. Não será tratado como dado histórico real.
+2024,TRUE,141,3836399,"Ano carregado, mas com quantidade municipal diferente de 142. Validar."
+2025,TRUE,142,3893659,Ano carregado com 142 municípios da base de planejamento.
+2026,FALSE,0,0,Ano ausente na série municipal carregada. Não será tratado como dado histórico real.

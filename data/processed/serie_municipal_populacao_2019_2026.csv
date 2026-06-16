@@ -1,0 +1,848 @@
+codigo_ibge,municipio,regiao_saude,macrorregiao,polo_regional,fator_economico,ano,populacao,fonte,fonte_arquivo,dado_simulado,regionalizacao_informada,nome_corrigido
+5100102,Acorizal,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2019,5399,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5100102,Acorizal,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2020,5334,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5100102,Acorizal,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2021,5309,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5100102,Acorizal,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2022,5014,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5100102,Acorizal,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2024,4990,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5100102,Acorizal,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2025,4948,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5100250,Alta Floresta,Alto Tapajós,Norte,Alta Floresta,outro,2019,51782,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5100250,Alta Floresta,Alto Tapajós,Norte,Alta Floresta,outro,2020,51959,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5100250,Alta Floresta,Alto Tapajós,Norte,Alta Floresta,outro,2021,52105,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5100250,Alta Floresta,Alto Tapajós,Norte,Alta Floresta,outro,2022,58613,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5100250,Alta Floresta,Alto Tapajós,Norte,Alta Floresta,outro,2024,61291,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5100250,Alta Floresta,Alto Tapajós,Norte,Alta Floresta,outro,2025,62158,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5100300,Alto Araguaia,Sul Matogrossense,Sul,Rondonópolis,outro,2019,19044,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5100300,Alto Araguaia,Sul Matogrossense,Sul,Rondonópolis,outro,2020,19385,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5100300,Alto Araguaia,Sul Matogrossense,Sul,Rondonópolis,outro,2021,19714,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5100300,Alto Araguaia,Sul Matogrossense,Sul,Rondonópolis,outro,2022,17193,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5100300,Alto Araguaia,Sul Matogrossense,Sul,Rondonópolis,outro,2024,17657,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5100300,Alto Araguaia,Sul Matogrossense,Sul,Rondonópolis,outro,2025,17751,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5100359,Alto Boa Vista,Norte Araguaia Karajá,Leste,São Félix do Araguaia,outro,2019,6822,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5100359,Alto Boa Vista,Norte Araguaia Karajá,Leste,São Félix do Araguaia,outro,2020,6936,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5100359,Alto Boa Vista,Norte Araguaia Karajá,Leste,São Félix do Araguaia,outro,2021,7092,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5100359,Alto Boa Vista,Norte Araguaia Karajá,Leste,São Félix do Araguaia,outro,2022,5715,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5100359,Alto Boa Vista,Norte Araguaia Karajá,Leste,São Félix do Araguaia,outro,2024,5875,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5100359,Alto Boa Vista,Norte Araguaia Karajá,Leste,São Félix do Araguaia,outro,2025,5920,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5100409,Alto Garças,Sul Matogrossense,Sul,Rondonópolis,outro,2019,12030,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5100409,Alto Garças,Sul Matogrossense,Sul,Rondonópolis,outro,2020,12151,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5100409,Alto Garças,Sul Matogrossense,Sul,Rondonópolis,outro,2021,12323,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5100409,Alto Garças,Sul Matogrossense,Sul,Rondonópolis,outro,2022,13052,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5100409,Alto Garças,Sul Matogrossense,Sul,Rondonópolis,outro,2024,13707,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5100409,Alto Garças,Sul Matogrossense,Sul,Rondonópolis,outro,2025,13956,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5100508,Alto Paraguai,Centro Norte,Centro Noroeste,Diamantino,outro,2019,11356,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5100508,Alto Paraguai,Centro Norte,Centro Noroeste,Diamantino,outro,2020,11473,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5100508,Alto Paraguai,Centro Norte,Centro Noroeste,Diamantino,outro,2021,11587,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5100508,Alto Paraguai,Centro Norte,Centro Noroeste,Diamantino,outro,2022,8009,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5100508,Alto Paraguai,Centro Norte,Centro Noroeste,Diamantino,outro,2024,7717,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5100508,Alto Paraguai,Centro Norte,Centro Noroeste,Diamantino,outro,2025,7525,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5100607,Alto Taquari,Sul Matogrossense,Sul,Rondonópolis,outro,2019,10847,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5100607,Alto Taquari,Sul Matogrossense,Sul,Rondonópolis,outro,2020,11133,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5100607,Alto Taquari,Sul Matogrossense,Sul,Rondonópolis,outro,2021,11413,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5100607,Alto Taquari,Sul Matogrossense,Sul,Rondonópolis,outro,2022,10904,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5100607,Alto Taquari,Sul Matogrossense,Sul,Rondonópolis,outro,2024,11571,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5100607,Alto Taquari,Sul Matogrossense,Sul,Rondonópolis,outro,2025,11877,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5100805,Apiacás,Alto Tapajós,Norte,Alta Floresta,outro,2019,10133,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5100805,Apiacás,Alto Tapajós,Norte,Alta Floresta,outro,2020,10283,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5100805,Apiacás,Alto Tapajós,Norte,Alta Floresta,outro,2021,10431,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5100805,Apiacás,Alto Tapajós,Norte,Alta Floresta,outro,2022,8590,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5100805,Apiacás,Alto Tapajós,Norte,Alta Floresta,outro,2024,8692,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5100805,Apiacás,Alto Tapajós,Norte,Alta Floresta,outro,2025,8693,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5101001,Araguaiana,Garças Araguaia,Leste,Barra do Garças,outro,2019,3100,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5101001,Araguaiana,Garças Araguaia,Leste,Barra do Garças,outro,2020,3109,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5101001,Araguaiana,Garças Araguaia,Leste,Barra do Garças,outro,2021,3064,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5101001,Araguaiana,Garças Araguaia,Leste,Barra do Garças,outro,2022,3795,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5101001,Araguaiana,Garças Araguaia,Leste,Barra do Garças,outro,2024,3950,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5101001,Araguaiana,Garças Araguaia,Leste,Barra do Garças,outro,2025,4005,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5101209,Araguainha,Sul Matogrossense,Sul,Rondonópolis,outro,2019,935,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5101209,Araguainha,Sul Matogrossense,Sul,Rondonópolis,outro,2020,946,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5101209,Araguainha,Sul Matogrossense,Sul,Rondonópolis,outro,2021,909,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5101209,Araguainha,Sul Matogrossense,Sul,Rondonópolis,outro,2022,1010,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5101209,Araguainha,Sul Matogrossense,Sul,Rondonópolis,outro,2024,1006,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5101209,Araguainha,Sul Matogrossense,Sul,Rondonópolis,outro,2025,997,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5101258,Araputanga,Oeste Matogrossense,Oeste,Cáceres,outro,2019,16822,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5101258,Araputanga,Oeste Matogrossense,Oeste,Cáceres,outro,2020,16951,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5101258,Araputanga,Oeste Matogrossense,Oeste,Cáceres,outro,2021,17078,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5101258,Araputanga,Oeste Matogrossense,Oeste,Cáceres,outro,2022,14786,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5101258,Araputanga,Oeste Matogrossense,Oeste,Cáceres,outro,2024,14854,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5101258,Araputanga,Oeste Matogrossense,Oeste,Cáceres,outro,2025,14805,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5101308,Arenápolis,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2019,9607,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5101308,Arenápolis,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2020,9502,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5101308,Arenápolis,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2021,9399,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5101308,Arenápolis,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2022,10576,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5101308,Arenápolis,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2024,10747,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5101308,Arenápolis,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2025,10769,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5101407,Aripuanã,Noroeste Matogrossense,Centro Noroeste,Juína,outro,2019,22354,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5101407,Aripuanã,Noroeste Matogrossense,Centro Noroeste,Juína,outro,2020,22714,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5101407,Aripuanã,Noroeste Matogrossense,Centro Noroeste,Juína,outro,2021,23067,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5101407,Aripuanã,Noroeste Matogrossense,Centro Noroeste,Juína,outro,2022,24626,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5101407,Aripuanã,Noroeste Matogrossense,Centro Noroeste,Juína,outro,2024,26010,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5101407,Aripuanã,Noroeste Matogrossense,Centro Noroeste,Juína,outro,2025,26558,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5101704,Barra Do Bugres,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2019,34966,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5101704,Barra Do Bugres,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2020,35307,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5101704,Barra Do Bugres,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2021,35642,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5101704,Barra Do Bugres,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2022,29403,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5101704,Barra Do Bugres,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2024,29576,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5101704,Barra Do Bugres,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2025,29406,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5101803,Barra Do Garças,Garças Araguaia,Leste,Barra do Garças,outro,2019,61012,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5101803,Barra Do Garças,Garças Araguaia,Leste,Barra do Garças,outro,2020,61135,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5101803,Barra Do Garças,Garças Araguaia,Leste,Barra do Garças,outro,2021,61702,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5101803,Barra Do Garças,Garças Araguaia,Leste,Barra do Garças,outro,2022,69210,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5101803,Barra Do Garças,Garças Araguaia,Leste,Barra do Garças,outro,2024,72694,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5101803,Barra Do Garças,Garças Araguaia,Leste,Barra do Garças,outro,2025,73878,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5101605,Barão De Melgaço,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2019,8564,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5101605,Barão De Melgaço,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2020,8164,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5101605,Barão De Melgaço,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2021,8165,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5101605,Barão De Melgaço,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2022,7253,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5101605,Barão De Melgaço,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2024,7204,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5101605,Barão De Melgaço,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2025,7137,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5101837,Boa Esperança do Norte,Teles Pires,Norte,Sinop,outro,2025,5877,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5101852,Bom Jesus Do Araguaia,Médio Araguaia,Leste,Água Boa,outro,2019,6580,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5101852,Bom Jesus Do Araguaia,Médio Araguaia,Leste,Água Boa,outro,2020,6706,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5101852,Bom Jesus Do Araguaia,Médio Araguaia,Leste,Água Boa,outro,2021,6830,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5101852,Bom Jesus Do Araguaia,Médio Araguaia,Leste,Água Boa,outro,2022,7280,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5101852,Bom Jesus Do Araguaia,Médio Araguaia,Leste,Água Boa,outro,2024,7731,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5101852,Bom Jesus Do Araguaia,Médio Araguaia,Leste,Água Boa,outro,2025,7912,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5101902,Brasnorte,Noroeste Matogrossense,Centro Noroeste,Juína,outro,2019,19695,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5101902,Brasnorte,Noroeste Matogrossense,Centro Noroeste,Juína,outro,2020,20140,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5101902,Brasnorte,Noroeste Matogrossense,Centro Noroeste,Juína,outro,2021,20571,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5101902,Brasnorte,Noroeste Matogrossense,Centro Noroeste,Juína,outro,2022,17004,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5101902,Brasnorte,Noroeste Matogrossense,Centro Noroeste,Juína,outro,2024,17496,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5101902,Brasnorte,Noroeste Matogrossense,Centro Noroeste,Juína,outro,2025,17645,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5102603,Campinápolis,Garças Araguaia,Leste,Barra do Garças,outro,2019,15980,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5102603,Campinápolis,Garças Araguaia,Leste,Barra do Garças,outro,2020,16919,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5102603,Campinápolis,Garças Araguaia,Leste,Barra do Garças,outro,2021,16223,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5102603,Campinápolis,Garças Araguaia,Leste,Barra do Garças,outro,2022,15347,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5102603,Campinápolis,Garças Araguaia,Leste,Barra do Garças,outro,2024,15713,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5102603,Campinápolis,Garças Araguaia,Leste,Barra do Garças,outro,2025,15808,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5102637,Campo Novo Do Parecis,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2019,35360,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5102637,Campo Novo Do Parecis,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2020,36143,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5102637,Campo Novo Do Parecis,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2021,36917,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5102637,Campo Novo Do Parecis,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2022,45899,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5102637,Campo Novo Do Parecis,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2024,50033,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5102637,Campo Novo Do Parecis,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2025,51722,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5102678,Campo Verde,Sul Matogrossense,Sul,Rondonópolis,outro,2019,44041,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5102678,Campo Verde,Sul Matogrossense,Sul,Rondonópolis,outro,2020,45740,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5102678,Campo Verde,Sul Matogrossense,Sul,Rondonópolis,outro,2021,44033,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5102678,Campo Verde,Sul Matogrossense,Sul,Rondonópolis,outro,2022,44585,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5102678,Campo Verde,Sul Matogrossense,Sul,Rondonópolis,outro,2024,47831,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5102678,Campo Verde,Sul Matogrossense,Sul,Rondonópolis,outro,2025,49053,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5102686,Campos De Júlio,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2019,6891,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5102686,Campos De Júlio,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2020,7070,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5102686,Campos De Júlio,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2021,7245,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5102686,Campos De Júlio,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2022,8822,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5102686,Campos De Júlio,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2024,9608,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5102686,Campos De Júlio,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2025,9946,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5102694,Canabrava Do Norte,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,2019,4743,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5102694,Canabrava Do Norte,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,2020,4728,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5102694,Canabrava Do Norte,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,2021,4711,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5102694,Canabrava Do Norte,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,2022,4485,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5102694,Canabrava Do Norte,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,2024,4480,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5102694,Canabrava Do Norte,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,2025,4451,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5102702,Canarana,Médio Araguaia,Leste,Água Boa,outro,2019,21579,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5102702,Canarana,Médio Araguaia,Leste,Água Boa,outro,2020,21842,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5102702,Canarana,Médio Araguaia,Leste,Água Boa,outro,2021,22101,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5102702,Canarana,Médio Araguaia,Leste,Água Boa,outro,2022,25858,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5102702,Canarana,Médio Araguaia,Leste,Água Boa,outro,2024,27657,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5102702,Canarana,Médio Araguaia,Leste,Água Boa,outro,2025,28324,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5102793,Carlinda,Alto Tapajós,Norte,Alta Floresta,outro,2019,10305,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5102793,Carlinda,Alto Tapajós,Norte,Alta Floresta,outro,2020,10199,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5102793,Carlinda,Alto Tapajós,Norte,Alta Floresta,outro,2021,10094,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5102793,Carlinda,Alto Tapajós,Norte,Alta Floresta,outro,2022,10332,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5102793,Carlinda,Alto Tapajós,Norte,Alta Floresta,outro,2024,10324,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5102793,Carlinda,Alto Tapajós,Norte,Alta Floresta,outro,2025,10260,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5102850,Castanheira,Noroeste Matogrossense,Centro Noroeste,Juína,outro,2019,8729,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5102850,Castanheira,Noroeste Matogrossense,Centro Noroeste,Juína,outro,2020,8749,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5102850,Castanheira,Noroeste Matogrossense,Centro Noroeste,Juína,outro,2021,8782,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5102850,Castanheira,Noroeste Matogrossense,Centro Noroeste,Juína,outro,2022,7506,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5102850,Castanheira,Noroeste Matogrossense,Centro Noroeste,Juína,outro,2024,7459,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5102850,Castanheira,Noroeste Matogrossense,Centro Noroeste,Juína,outro,2025,7392,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5103007,Chapada Dos Guimarães,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2019,19752,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5103007,Chapada Dos Guimarães,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2020,19453,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5103007,Chapada Dos Guimarães,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2021,22521,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5103007,Chapada Dos Guimarães,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2022,18990,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5103007,Chapada Dos Guimarães,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2024,19374,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5103007,Chapada Dos Guimarães,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2025,19458,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5103056,Cláudia,Teles Pires,Norte,Sinop,outro,2019,12149,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5103056,Cláudia,Teles Pires,Norte,Sinop,outro,2020,12245,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5103056,Cláudia,Teles Pires,Norte,Sinop,outro,2021,12338,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5103056,Cláudia,Teles Pires,Norte,Sinop,outro,2022,9593,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5103056,Cláudia,Teles Pires,Norte,Sinop,outro,2024,9436,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5103056,Cláudia,Teles Pires,Norte,Sinop,outro,2025,9301,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5103106,Cocalinho,Médio Araguaia,Leste,Água Boa,outro,2019,5700,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5103106,Cocalinho,Médio Araguaia,Leste,Água Boa,outro,2020,5681,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5103106,Cocalinho,Médio Araguaia,Leste,Água Boa,outro,2021,5716,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5103106,Cocalinho,Médio Araguaia,Leste,Água Boa,outro,2022,6220,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5103106,Cocalinho,Médio Araguaia,Leste,Água Boa,outro,2024,6428,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5103106,Cocalinho,Médio Araguaia,Leste,Água Boa,outro,2025,6495,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5103254,Colniza,Noroeste Matogrossense,Centro Noroeste,Juína,outro,2019,38582,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5103254,Colniza,Noroeste Matogrossense,Centro Noroeste,Juína,outro,2020,39861,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5103254,Colniza,Noroeste Matogrossense,Centro Noroeste,Juína,outro,2021,41117,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5103254,Colniza,Noroeste Matogrossense,Centro Noroeste,Juína,outro,2022,25766,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5103254,Colniza,Noroeste Matogrossense,Centro Noroeste,Juína,outro,2024,26090,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5103254,Colniza,Noroeste Matogrossense,Centro Noroeste,Juína,outro,2025,26026,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5103205,Colíder,Norte Matogrossense,Norte,Colíder,outro,2019,33438,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5103205,Colíder,Norte Matogrossense,Norte,Colíder,outro,2020,33649,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5103205,Colíder,Norte Matogrossense,Norte,Colíder,outro,2021,33855,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5103205,Colíder,Norte Matogrossense,Norte,Colíder,outro,2022,31370,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5103205,Colíder,Norte Matogrossense,Norte,Colíder,outro,2024,32010,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5103205,Colíder,Norte Matogrossense,Norte,Colíder,outro,2025,32054,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5103304,Comodoro,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2019,20763,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5103304,Comodoro,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2020,21008,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5103304,Comodoro,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2021,21249,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5103304,Comodoro,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2022,18238,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5103304,Comodoro,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2024,18461,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5103304,Comodoro,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2025,18469,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5103353,Confresa,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,2019,30933,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5103353,Confresa,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,2020,31510,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5103353,Confresa,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,2021,32076,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5103353,Confresa,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,2022,35075,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5103353,Confresa,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,2024,37541,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5103353,Confresa,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,2025,38460,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5103361,Conquista D'oeste,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2019,4038,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5103361,Conquista D'oeste,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2020,4101,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5103361,Conquista D'oeste,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2021,4163,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5103361,Conquista D'oeste,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2022,3760,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5103361,Conquista D'oeste,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2024,3874,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5103361,Conquista D'oeste,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2025,3908,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5103379,Cotriguaçu,Noroeste Matogrossense,Centro Noroeste,Juína,outro,2019,19750,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5103379,Cotriguaçu,Noroeste Matogrossense,Centro Noroeste,Juína,outro,2020,20238,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5103379,Cotriguaçu,Noroeste Matogrossense,Centro Noroeste,Juína,outro,2021,20717,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5103379,Cotriguaçu,Noroeste Matogrossense,Centro Noroeste,Juína,outro,2022,11011,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5103379,Cotriguaçu,Noroeste Matogrossense,Centro Noroeste,Juína,outro,2024,10398,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5103379,Cotriguaçu,Noroeste Matogrossense,Centro Noroeste,Juína,outro,2025,10030,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5103403,Cuiabá,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2019,612547,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5103403,Cuiabá,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2020,618124,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5103403,Cuiabá,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2021,623614,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5103403,Cuiabá,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2022,650877,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5103403,Cuiabá,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2024,682932,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5103403,Cuiabá,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2025,691875,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5103437,Curvelândia,Oeste Matogrossense,Oeste,Cáceres,outro,2019,5219,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5103437,Curvelândia,Oeste Matogrossense,Oeste,Cáceres,outro,2020,5241,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5103437,Curvelândia,Oeste Matogrossense,Oeste,Cáceres,outro,2021,5267,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5103437,Curvelândia,Oeste Matogrossense,Oeste,Cáceres,outro,2022,4903,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5103437,Curvelândia,Oeste Matogrossense,Oeste,Cáceres,outro,2024,4967,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5103437,Curvelândia,Oeste Matogrossense,Oeste,Cáceres,outro,2025,4970,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5102504,Cáceres,Oeste Matogrossense,Oeste,Cáceres,outro,2019,94376,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5102504,Cáceres,Oeste Matogrossense,Oeste,Cáceres,outro,2020,94861,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5102504,Cáceres,Oeste Matogrossense,Oeste,Cáceres,outro,2021,95339,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5102504,Cáceres,Oeste Matogrossense,Oeste,Cáceres,outro,2022,89681,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5102504,Cáceres,Oeste Matogrossense,Oeste,Cáceres,outro,2024,91626,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5102504,Cáceres,Oeste Matogrossense,Oeste,Cáceres,outro,2025,91767,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5103452,Denise,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2019,9462,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5103452,Denise,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2020,9544,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5103452,Denise,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2021,9626,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5103452,Denise,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2022,7014,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5103452,Denise,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2024,6815,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5103452,Denise,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2025,6675,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5103502,Diamantino,Centro Norte,Centro Noroeste,Diamantino,outro,2019,22041,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5103502,Diamantino,Centro Norte,Centro Noroeste,Diamantino,outro,2020,22178,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5103502,Diamantino,Centro Norte,Centro Noroeste,Diamantino,outro,2021,22311,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5103502,Diamantino,Centro Norte,Centro Noroeste,Diamantino,outro,2022,21941,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5103502,Diamantino,Centro Norte,Centro Noroeste,Diamantino,outro,2024,22479,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5103502,Diamantino,Centro Norte,Centro Noroeste,Diamantino,outro,2025,22623,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5103601,Dom Aquino,Sul Matogrossense,Sul,Rondonópolis,outro,2019,8178,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5103601,Dom Aquino,Sul Matogrossense,Sul,Rondonópolis,outro,2020,8159,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5103601,Dom Aquino,Sul Matogrossense,Sul,Rondonópolis,outro,2021,8087,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5103601,Dom Aquino,Sul Matogrossense,Sul,Rondonópolis,outro,2022,7872,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5103601,Dom Aquino,Sul Matogrossense,Sul,Rondonópolis,outro,2024,7915,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5103601,Dom Aquino,Sul Matogrossense,Sul,Rondonópolis,outro,2025,7890,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5103700,Feliz Natal,Teles Pires,Norte,Sinop,outro,2019,14192,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5103700,Feliz Natal,Teles Pires,Norte,Sinop,outro,2020,14522,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5103700,Feliz Natal,Teles Pires,Norte,Sinop,outro,2021,14847,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5103700,Feliz Natal,Teles Pires,Norte,Sinop,outro,2022,10521,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5103700,Feliz Natal,Teles Pires,Norte,Sinop,outro,2024,10564,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5103700,Feliz Natal,Teles Pires,Norte,Sinop,outro,2025,10523,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5103809,Figueirópolis D'oeste,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2019,3494,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5103809,Figueirópolis D'oeste,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2020,3452,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5103809,Figueirópolis D'oeste,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2021,3411,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5103809,Figueirópolis D'oeste,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2022,3187,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5103809,Figueirópolis D'oeste,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2024,3112,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5103809,Figueirópolis D'oeste,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2025,3056,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5103858,Gaúcha Do Norte,Médio Araguaia,Leste,Água Boa,outro,2019,7648,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5103858,Gaúcha Do Norte,Médio Araguaia,Leste,Água Boa,outro,2020,7782,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5103858,Gaúcha Do Norte,Médio Araguaia,Leste,Água Boa,outro,2021,7913,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5103858,Gaúcha Do Norte,Médio Araguaia,Leste,Água Boa,outro,2022,8642,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5103858,Gaúcha Do Norte,Médio Araguaia,Leste,Água Boa,outro,2024,9181,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5103858,Gaúcha Do Norte,Médio Araguaia,Leste,Água Boa,outro,2025,9397,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5103908,General Carneiro,Garças Araguaia,Leste,Barra do Garças,outro,2019,5540,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5103908,General Carneiro,Garças Araguaia,Leste,Barra do Garças,outro,2020,5592,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5103908,General Carneiro,Garças Araguaia,Leste,Barra do Garças,outro,2021,5726,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5103908,General Carneiro,Garças Araguaia,Leste,Barra do Garças,outro,2022,6037,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5103908,General Carneiro,Garças Araguaia,Leste,Barra do Garças,outro,2024,6250,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5103908,General Carneiro,Garças Araguaia,Leste,Barra do Garças,outro,2025,6319,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5103957,Glória D'oeste,Oeste Matogrossense,Oeste,Cáceres,outro,2019,3026,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5103957,Glória D'oeste,Oeste Matogrossense,Oeste,Cáceres,outro,2020,3008,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5103957,Glória D'oeste,Oeste Matogrossense,Oeste,Cáceres,outro,2021,2990,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5103957,Glória D'oeste,Oeste Matogrossense,Oeste,Cáceres,outro,2022,2905,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5103957,Glória D'oeste,Oeste Matogrossense,Oeste,Cáceres,outro,2024,2899,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5103957,Glória D'oeste,Oeste Matogrossense,Oeste,Cáceres,outro,2025,2878,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5104104,Guarantã Do Norte,Vale do Peixoto,Norte,Peixoto de Azevedo,outro,2019,35816,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5104104,Guarantã Do Norte,Vale do Peixoto,Norte,Peixoto de Azevedo,outro,2020,36130,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5104104,Guarantã Do Norte,Vale do Peixoto,Norte,Peixoto de Azevedo,outro,2021,36439,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5104104,Guarantã Do Norte,Vale do Peixoto,Norte,Peixoto de Azevedo,outro,2022,31024,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5104104,Guarantã Do Norte,Vale do Peixoto,Norte,Peixoto de Azevedo,outro,2024,31328,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5104104,Guarantã Do Norte,Vale do Peixoto,Norte,Peixoto de Azevedo,outro,2025,31209,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5104203,Guiratinga,Sul Matogrossense,Sul,Rondonópolis,outro,2019,15141,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5104203,Guiratinga,Sul Matogrossense,Sul,Rondonópolis,outro,2020,15245,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5104203,Guiratinga,Sul Matogrossense,Sul,Rondonópolis,outro,2021,15740,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5104203,Guiratinga,Sul Matogrossense,Sul,Rondonópolis,outro,2022,10966,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5104203,Guiratinga,Sul Matogrossense,Sul,Rondonópolis,outro,2024,10532,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5104203,Guiratinga,Sul Matogrossense,Sul,Rondonópolis,outro,2025,10252,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5104500,Indiavaí,Oeste Matogrossense,Oeste,Cáceres,outro,2019,2752,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5104500,Indiavaí,Oeste Matogrossense,Oeste,Cáceres,outro,2020,2779,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5104500,Indiavaí,Oeste Matogrossense,Oeste,Cáceres,outro,2021,2806,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5104500,Indiavaí,Oeste Matogrossense,Oeste,Cáceres,outro,2022,2213,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5104500,Indiavaí,Oeste Matogrossense,Oeste,Cáceres,outro,2024,2194,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5104500,Indiavaí,Oeste Matogrossense,Oeste,Cáceres,outro,2025,2172,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5104526,Ipiranga Do Norte,Teles Pires,Norte,Sinop,outro,2019,7667,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5104526,Ipiranga Do Norte,Teles Pires,Norte,Sinop,outro,2020,7920,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5104526,Ipiranga Do Norte,Teles Pires,Norte,Sinop,outro,2021,8182,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5104526,Ipiranga Do Norte,Teles Pires,Norte,Sinop,outro,2022,7815,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5104526,Ipiranga Do Norte,Teles Pires,Norte,Sinop,outro,2024,8409,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5104526,Ipiranga Do Norte,Teles Pires,Norte,Sinop,outro,2025,8658,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5104542,Itanhangá,Teles Pires,Norte,Sinop,outro,2019,6737,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5104542,Itanhangá,Teles Pires,Norte,Sinop,outro,2020,6885,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5104542,Itanhangá,Teles Pires,Norte,Sinop,outro,2021,7030,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5104542,Itanhangá,Teles Pires,Norte,Sinop,outro,2022,7539,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5104542,Itanhangá,Teles Pires,Norte,Sinop,outro,2024,8049,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5104542,Itanhangá,Teles Pires,Norte,Sinop,outro,2025,8257,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5104559,Itaúba,Norte Matogrossense,Norte,Colíder,outro,2019,3802,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5104559,Itaúba,Norte Matogrossense,Norte,Colíder,outro,2020,3704,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5104559,Itaúba,Norte Matogrossense,Norte,Colíder,outro,2021,3609,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5104559,Itaúba,Norte Matogrossense,Norte,Colíder,outro,2022,5020,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5104559,Itaúba,Norte Matogrossense,Norte,Colíder,outro,2024,5161,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5104559,Itaúba,Norte Matogrossense,Norte,Colíder,outro,2025,5201,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5104609,Itiquira,Sul Matogrossense,Sul,Rondonópolis,outro,2019,13345,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5104609,Itiquira,Sul Matogrossense,Sul,Rondonópolis,outro,2020,13552,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5104609,Itiquira,Sul Matogrossense,Sul,Rondonópolis,outro,2021,13727,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5104609,Itiquira,Sul Matogrossense,Sul,Rondonópolis,outro,2022,12236,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5104609,Itiquira,Sul Matogrossense,Sul,Rondonópolis,outro,2024,12519,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5104609,Itiquira,Sul Matogrossense,Sul,Rondonópolis,outro,2025,12587,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5104807,Jaciara,Sul Matogrossense,Sul,Rondonópolis,outro,2019,27776,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5104807,Jaciara,Sul Matogrossense,Sul,Rondonópolis,outro,2020,27807,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5104807,Jaciara,Sul Matogrossense,Sul,Rondonópolis,outro,2021,27696,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5104807,Jaciara,Sul Matogrossense,Sul,Rondonópolis,outro,2022,28569,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5104807,Jaciara,Sul Matogrossense,Sul,Rondonópolis,outro,2024,29560,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5104807,Jaciara,Sul Matogrossense,Sul,Rondonópolis,outro,2025,29803,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5104906,Jangada,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2019,8409,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5104906,Jangada,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2020,8451,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5104906,Jangada,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2021,8420,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5104906,Jangada,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2022,7426,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5104906,Jangada,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2024,7447,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5104906,Jangada,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2025,7413,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5105002,Jauru,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2019,8793,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5105002,Jauru,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2020,8582,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5105002,Jauru,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2021,8377,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5105002,Jauru,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2022,8367,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5105002,Jauru,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2024,8076,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5105002,Jauru,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2025,7881,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5105101,Juara,Vale do Arinos,Norte,Juara,outro,2019,34974,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5105101,Juara,Vale do Arinos,Norte,Juara,outro,2020,35121,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5105101,Juara,Vale do Arinos,Norte,Juara,outro,2021,35275,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5105101,Juara,Vale do Arinos,Norte,Juara,outro,2022,34906,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5105101,Juara,Vale do Arinos,Norte,Juara,outro,2024,35899,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5105101,Juara,Vale do Arinos,Norte,Juara,outro,2025,36089,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5105176,Juruena,Noroeste Matogrossense,Centro Noroeste,Juína,outro,2019,15865,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5105176,Juruena,Noroeste Matogrossense,Centro Noroeste,Juína,outro,2020,16335,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5105176,Juruena,Noroeste Matogrossense,Centro Noroeste,Juína,outro,2021,16811,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5105176,Juruena,Noroeste Matogrossense,Centro Noroeste,Juína,outro,2022,10213,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5105176,Juruena,Noroeste Matogrossense,Centro Noroeste,Juína,outro,2024,10149,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5105176,Juruena,Noroeste Matogrossense,Centro Noroeste,Juína,outro,2025,10057,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5105200,Juscimeira,Sul Matogrossense,Sul,Rondonópolis,outro,2019,11221,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5105200,Juscimeira,Sul Matogrossense,Sul,Rondonópolis,outro,2020,11176,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5105200,Juscimeira,Sul Matogrossense,Sul,Rondonópolis,outro,2021,11124,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5105200,Juscimeira,Sul Matogrossense,Sul,Rondonópolis,outro,2022,11480,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5105200,Juscimeira,Sul Matogrossense,Sul,Rondonópolis,outro,2024,11620,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5105200,Juscimeira,Sul Matogrossense,Sul,Rondonópolis,outro,2025,11622,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5105150,Juína,Noroeste Matogrossense,Centro Noroeste,Juína,outro,2019,40997,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5105150,Juína,Noroeste Matogrossense,Centro Noroeste,Juína,outro,2020,41101,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5105150,Juína,Noroeste Matogrossense,Centro Noroeste,Juína,outro,2021,41190,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5105150,Juína,Noroeste Matogrossense,Centro Noroeste,Juína,outro,2022,45869,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5105150,Juína,Noroeste Matogrossense,Centro Noroeste,Juína,outro,2024,47800,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5105150,Juína,Noroeste Matogrossense,Centro Noroeste,Juína,outro,2025,48396,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5105234,Lambari D'oeste,Oeste Matogrossense,Oeste,Cáceres,outro,2019,6121,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5105234,Lambari D'oeste,Oeste Matogrossense,Oeste,Cáceres,outro,2020,6186,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5105234,Lambari D'oeste,Oeste Matogrossense,Oeste,Cáceres,outro,2021,6246,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5105234,Lambari D'oeste,Oeste Matogrossense,Oeste,Cáceres,outro,2022,4790,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5105234,Lambari D'oeste,Oeste Matogrossense,Oeste,Cáceres,outro,2024,4724,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5105234,Lambari D'oeste,Oeste Matogrossense,Oeste,Cáceres,outro,2025,4662,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5105259,Lucas Do Rio Verde,Teles Pires,Norte,Sinop,outro,2019,65534,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5105259,Lucas Do Rio Verde,Teles Pires,Norte,Sinop,outro,2020,67620,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5105259,Lucas Do Rio Verde,Teles Pires,Norte,Sinop,outro,2021,69671,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5105259,Lucas Do Rio Verde,Teles Pires,Norte,Sinop,outro,2022,83798,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5105259,Lucas Do Rio Verde,Teles Pires,Norte,Sinop,outro,2024,92256,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5105259,Lucas Do Rio Verde,Teles Pires,Norte,Sinop,outro,2025,95792,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5105309,Luciara,Norte Araguaia Karajá,Leste,São Félix do Araguaia,outro,2019,2077,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5105309,Luciara,Norte Araguaia Karajá,Leste,São Félix do Araguaia,outro,2020,2058,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5105309,Luciara,Norte Araguaia Karajá,Leste,São Félix do Araguaia,outro,2021,2036,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5105309,Luciara,Norte Araguaia Karajá,Leste,São Félix do Araguaia,outro,2022,2509,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5105309,Luciara,Norte Araguaia Karajá,Leste,São Félix do Araguaia,outro,2024,2591,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5105309,Luciara,Norte Araguaia Karajá,Leste,São Félix do Araguaia,outro,2025,2616,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5105580,Marcelândia,Norte Matogrossense,Norte,Colíder,outro,2019,10499,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5105580,Marcelândia,Norte Matogrossense,Norte,Colíder,outro,2020,10301,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5105580,Marcelândia,Norte Matogrossense,Norte,Colíder,outro,2021,10107,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5105580,Marcelândia,Norte Matogrossense,Norte,Colíder,outro,2022,11396,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5105580,Marcelândia,Norte Matogrossense,Norte,Colíder,outro,2024,11414,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5105580,Marcelândia,Norte Matogrossense,Norte,Colíder,outro,2025,11355,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5105606,Matupá,Vale do Peixoto,Norte,Peixoto de Azevedo,outro,2019,16566,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5105606,Matupá,Vale do Peixoto,Norte,Peixoto de Azevedo,outro,2020,16793,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5105606,Matupá,Vale do Peixoto,Norte,Peixoto de Azevedo,outro,2021,17017,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5105606,Matupá,Vale do Peixoto,Norte,Peixoto de Azevedo,outro,2022,20091,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5105606,Matupá,Vale do Peixoto,Norte,Peixoto de Azevedo,outro,2024,21415,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5105606,Matupá,Vale do Peixoto,Norte,Peixoto de Azevedo,outro,2025,21959,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5105622,Mirassol D'oeste,Oeste Matogrossense,Oeste,Cáceres,outro,2019,27739,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5105622,Mirassol D'oeste,Oeste Matogrossense,Oeste,Cáceres,outro,2020,27941,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5105622,Mirassol D'oeste,Oeste Matogrossense,Oeste,Cáceres,outro,2021,28135,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5105622,Mirassol D'oeste,Oeste Matogrossense,Oeste,Cáceres,outro,2022,26785,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5105622,Mirassol D'oeste,Oeste Matogrossense,Oeste,Cáceres,outro,2024,27511,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5105622,Mirassol D'oeste,Oeste Matogrossense,Oeste,Cáceres,outro,2025,27637,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5105903,Nobres,Centro Norte,Centro Noroeste,Diamantino,outro,2019,15336,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5105903,Nobres,Centro Norte,Centro Noroeste,Diamantino,outro,2020,15334,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5105903,Nobres,Centro Norte,Centro Noroeste,Diamantino,outro,2021,15332,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5105903,Nobres,Centro Norte,Centro Noroeste,Diamantino,outro,2022,15492,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5105903,Nobres,Centro Norte,Centro Noroeste,Diamantino,outro,2024,15753,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5105903,Nobres,Centro Norte,Centro Noroeste,Diamantino,outro,2025,15796,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5106000,Nortelândia,Centro Norte,Centro Noroeste,Diamantino,outro,2019,5989,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5106000,Nortelândia,Centro Norte,Centro Noroeste,Diamantino,outro,2020,5923,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5106000,Nortelândia,Centro Norte,Centro Noroeste,Diamantino,outro,2021,5858,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5106000,Nortelândia,Centro Norte,Centro Noroeste,Diamantino,outro,2022,5956,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5106000,Nortelândia,Centro Norte,Centro Noroeste,Diamantino,outro,2024,5935,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5106000,Nortelândia,Centro Norte,Centro Noroeste,Diamantino,outro,2025,5890,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5106109,Nossa Senhora Do Livramento,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2019,13216,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5106109,Nossa Senhora Do Livramento,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2020,13104,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5106109,Nossa Senhora Do Livramento,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2021,13093,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5106109,Nossa Senhora Do Livramento,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2022,12940,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5106109,Nossa Senhora Do Livramento,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2024,11658,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5106109,Nossa Senhora Do Livramento,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2025,11658,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5106158,Nova Bandeirantes,Alto Tapajós,Norte,Alta Floresta,outro,2019,15288,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5106158,Nova Bandeirantes,Alto Tapajós,Norte,Alta Floresta,outro,2020,15685,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5106158,Nova Bandeirantes,Alto Tapajós,Norte,Alta Floresta,outro,2021,16052,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5106158,Nova Bandeirantes,Alto Tapajós,Norte,Alta Floresta,outro,2022,13635,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5106158,Nova Bandeirantes,Alto Tapajós,Norte,Alta Floresta,outro,2024,14160,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5106158,Nova Bandeirantes,Alto Tapajós,Norte,Alta Floresta,outro,2025,14340,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5106208,Nova Brasilândia,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2019,3829,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5106208,Nova Brasilândia,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2020,3805,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5106208,Nova Brasilândia,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2021,3656,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5106208,Nova Brasilândia,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2022,3932,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5106208,Nova Brasilândia,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2024,3853,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5106208,Nova Brasilândia,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2025,3791,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5106216,Nova Canaã Do Norte,Norte Matogrossense,Norte,Colíder,outro,2019,12787,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5106216,Nova Canaã Do Norte,Norte Matogrossense,Norte,Colíder,outro,2020,12831,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5106216,Nova Canaã Do Norte,Norte Matogrossense,Norte,Colíder,outro,2021,12876,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5106216,Nova Canaã Do Norte,Norte Matogrossense,Norte,Colíder,outro,2022,11707,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5106216,Nova Canaã Do Norte,Norte Matogrossense,Norte,Colíder,outro,2024,11771,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5106216,Nova Canaã Do Norte,Norte Matogrossense,Norte,Colíder,outro,2025,11734,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5108808,Nova Guarita,Norte Matogrossense,Norte,Colíder,outro,2019,4519,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5108808,Nova Guarita,Norte Matogrossense,Norte,Colíder,outro,2020,4464,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5108808,Nova Guarita,Norte Matogrossense,Norte,Colíder,outro,2021,4407,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5108808,Nova Guarita,Norte Matogrossense,Norte,Colíder,outro,2022,4590,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5108808,Nova Guarita,Norte Matogrossense,Norte,Colíder,outro,2024,4579,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5108808,Nova Guarita,Norte Matogrossense,Norte,Colíder,outro,2025,4546,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5106182,Nova Lacerda,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2019,6640,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5106182,Nova Lacerda,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2020,6751,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5106182,Nova Lacerda,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2021,6861,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5106182,Nova Lacerda,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2022,6670,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5106182,Nova Lacerda,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2024,6965,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5106182,Nova Lacerda,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2025,7072,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5108857,Nova Marilândia,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2019,3278,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5108857,Nova Marilândia,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2020,3304,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5108857,Nova Marilândia,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2021,3332,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5108857,Nova Marilândia,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2022,3529,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5108857,Nova Marilândia,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2024,3678,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5108857,Nova Marilândia,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2025,3731,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5108907,Nova Maringá,Centro Norte,Centro Noroeste,Diamantino,outro,2019,8641,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5108907,Nova Maringá,Centro Norte,Centro Noroeste,Diamantino,outro,2020,8850,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5108907,Nova Maringá,Centro Norte,Centro Noroeste,Diamantino,outro,2021,9056,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5108907,Nova Maringá,Centro Norte,Centro Noroeste,Diamantino,outro,2022,5846,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5108907,Nova Maringá,Centro Norte,Centro Noroeste,Diamantino,outro,2024,5775,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5108907,Nova Maringá,Centro Norte,Centro Noroeste,Diamantino,outro,2025,5705,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5108956,Nova Monte Verde,Alto Tapajós,Norte,Alta Floresta,outro,2019,9178,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5108956,Nova Monte Verde,Alto Tapajós,Norte,Alta Floresta,outro,2020,9277,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5108956,Nova Monte Verde,Alto Tapajós,Norte,Alta Floresta,outro,2021,9375,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5108956,Nova Monte Verde,Alto Tapajós,Norte,Alta Floresta,outro,2022,8313,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5108956,Nova Monte Verde,Alto Tapajós,Norte,Alta Floresta,outro,2024,8451,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5108956,Nova Monte Verde,Alto Tapajós,Norte,Alta Floresta,outro,2025,8470,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5106224,Nova Mutum,Teles Pires,Norte,Sinop,outro,2019,45378,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5106224,Nova Mutum,Teles Pires,Norte,Sinop,outro,2020,46813,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5106224,Nova Mutum,Teles Pires,Norte,Sinop,outro,2021,48222,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5106224,Nova Mutum,Teles Pires,Norte,Sinop,outro,2022,55839,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5106224,Nova Mutum,Teles Pires,Norte,Sinop,outro,2024,61223,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5106224,Nova Mutum,Teles Pires,Norte,Sinop,outro,2025,63455,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5106174,Nova Nazaré,Médio Araguaia,Leste,Água Boa,outro,2019,3849,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5106174,Nova Nazaré,Médio Araguaia,Leste,Água Boa,outro,2020,3932,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5106174,Nova Nazaré,Médio Araguaia,Leste,Água Boa,outro,2021,4013,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5106174,Nova Nazaré,Médio Araguaia,Leste,Água Boa,outro,2022,4200,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5106174,Nova Nazaré,Médio Araguaia,Leste,Água Boa,outro,2024,4467,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5106174,Nova Nazaré,Médio Araguaia,Leste,Água Boa,outro,2025,4575,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5106232,Nova Olímpia,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2019,20301,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5106232,Nova Olímpia,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2020,20563,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5106232,Nova Olímpia,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2021,20820,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5106232,Nova Olímpia,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2022,16352,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5106232,Nova Olímpia,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2024,16314,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5106232,Nova Olímpia,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2025,16204,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5106190,Nova Santa Helena,Norte Matogrossense,Norte,Colíder,outro,2019,3718,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5106190,Nova Santa Helena,Norte Matogrossense,Norte,Colíder,outro,2020,3737,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5106190,Nova Santa Helena,Norte Matogrossense,Norte,Colíder,outro,2021,3755,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5106190,Nova Santa Helena,Norte Matogrossense,Norte,Colíder,outro,2022,4239,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5106190,Nova Santa Helena,Norte Matogrossense,Norte,Colíder,outro,2024,4431,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5106190,Nova Santa Helena,Norte Matogrossense,Norte,Colíder,outro,2025,4502,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5106240,Nova Ubiratã,Teles Pires,Norte,Sinop,outro,2019,11982,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5106240,Nova Ubiratã,Teles Pires,Norte,Sinop,outro,2020,12298,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5106240,Nova Ubiratã,Teles Pires,Norte,Sinop,outro,2021,12492,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5106240,Nova Ubiratã,Teles Pires,Norte,Sinop,outro,2022,11530,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5106240,Nova Ubiratã,Teles Pires,Norte,Sinop,outro,2024,12108,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5106240,Nova Ubiratã,Teles Pires,Norte,Sinop,outro,2025,9760,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5106257,Nova Xavantina,Garças Araguaia,Leste,Barra do Garças,outro,2019,21374,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5106257,Nova Xavantina,Garças Araguaia,Leste,Barra do Garças,outro,2020,20944,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5106257,Nova Xavantina,Garças Araguaia,Leste,Barra do Garças,outro,2021,21695,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5106257,Nova Xavantina,Garças Araguaia,Leste,Barra do Garças,outro,2022,24345,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5106257,Nova Xavantina,Garças Araguaia,Leste,Barra do Garças,outro,2024,25486,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5106257,Nova Xavantina,Garças Araguaia,Leste,Barra do Garças,outro,2025,25915,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5106273,Novo Horizonte Do Norte,Vale do Arinos,Norte,Juara,outro,2019,4004,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5106273,Novo Horizonte Do Norte,Vale do Arinos,Norte,Juara,outro,2020,4051,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5106273,Novo Horizonte Do Norte,Vale do Arinos,Norte,Juara,outro,2021,4069,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5106273,Novo Horizonte Do Norte,Vale do Arinos,Norte,Juara,outro,2022,3349,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5106273,Novo Horizonte Do Norte,Vale do Arinos,Norte,Juara,outro,2024,3307,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5106273,Novo Horizonte Do Norte,Vale do Arinos,Norte,Juara,outro,2025,3267,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5106265,Novo Mundo,Vale do Peixoto,Norte,Peixoto de Azevedo,outro,2019,9178,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5106265,Novo Mundo,Vale do Peixoto,Norte,Peixoto de Azevedo,outro,2020,9363,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5106265,Novo Mundo,Vale do Peixoto,Norte,Peixoto de Azevedo,outro,2021,9545,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5106265,Novo Mundo,Vale do Peixoto,Norte,Peixoto de Azevedo,outro,2022,6520,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5106265,Novo Mundo,Vale do Peixoto,Norte,Peixoto de Azevedo,outro,2024,6444,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5106265,Novo Mundo,Vale do Peixoto,Norte,Peixoto de Azevedo,outro,2025,6368,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5106315,Novo Santo Antônio,Norte Araguaia Karajá,Leste,São Félix do Araguaia,outro,2019,2640,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5106315,Novo Santo Antônio,Norte Araguaia Karajá,Leste,São Félix do Araguaia,outro,2020,2705,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5106315,Novo Santo Antônio,Norte Araguaia Karajá,Leste,São Félix do Araguaia,outro,2021,2769,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5106315,Novo Santo Antônio,Norte Araguaia Karajá,Leste,São Félix do Araguaia,outro,2022,2015,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5106315,Novo Santo Antônio,Norte Araguaia Karajá,Leste,São Félix do Araguaia,outro,2024,2040,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5106315,Novo Santo Antônio,Norte Araguaia Karajá,Leste,São Félix do Araguaia,outro,2025,2041,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5106281,Novo São Joaquim,Garças Araguaia,Leste,Barra do Garças,outro,2019,5074,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5106281,Novo São Joaquim,Garças Araguaia,Leste,Barra do Garças,outro,2020,4938,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5106281,Novo São Joaquim,Garças Araguaia,Leste,Barra do Garças,outro,2021,4837,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5106281,Novo São Joaquim,Garças Araguaia,Leste,Barra do Garças,outro,2022,6919,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5106281,Novo São Joaquim,Garças Araguaia,Leste,Barra do Garças,outro,2024,7160,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5106281,Novo São Joaquim,Garças Araguaia,Leste,Barra do Garças,outro,2025,7239,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5106307,Paranatinga,Sul Matogrossense,Sul,Rondonópolis,outro,2019,22563,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5106307,Paranatinga,Sul Matogrossense,Sul,Rondonópolis,outro,2020,22861,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5106307,Paranatinga,Sul Matogrossense,Sul,Rondonópolis,outro,2021,23250,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5106307,Paranatinga,Sul Matogrossense,Sul,Rondonópolis,outro,2022,26423,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5106307,Paranatinga,Sul Matogrossense,Sul,Rondonópolis,outro,2024,28228,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5106307,Paranatinga,Sul Matogrossense,Sul,Rondonópolis,outro,2025,28870,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5106299,Paranaíta,Alto Tapajós,Norte,Alta Floresta,outro,2019,11225,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5106299,Paranaíta,Alto Tapajós,Norte,Alta Floresta,outro,2020,11244,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5106299,Paranaíta,Alto Tapajós,Norte,Alta Floresta,outro,2021,11291,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5106299,Paranaíta,Alto Tapajós,Norte,Alta Floresta,outro,2022,11671,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5106299,Paranaíta,Alto Tapajós,Norte,Alta Floresta,outro,2024,11989,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5106299,Paranaíta,Alto Tapajós,Norte,Alta Floresta,outro,2025,12079,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5106372,Pedra Preta,Sul Matogrossense,Sul,Rondonópolis,outro,2019,17626,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5106372,Pedra Preta,Sul Matogrossense,Sul,Rondonópolis,outro,2020,17446,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5106372,Pedra Preta,Sul Matogrossense,Sul,Rondonópolis,outro,2021,17547,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5106372,Pedra Preta,Sul Matogrossense,Sul,Rondonópolis,outro,2022,18066,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5106372,Pedra Preta,Sul Matogrossense,Sul,Rondonópolis,outro,2024,18722,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5106372,Pedra Preta,Sul Matogrossense,Sul,Rondonópolis,outro,2025,18946,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5106422,Peixoto De Azevedo,Vale do Peixoto,Norte,Peixoto de Azevedo,outro,2019,34976,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5106422,Peixoto De Azevedo,Vale do Peixoto,Norte,Peixoto de Azevedo,outro,2020,35338,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5106422,Peixoto De Azevedo,Vale do Peixoto,Norte,Peixoto de Azevedo,outro,2021,35695,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5106422,Peixoto De Azevedo,Vale do Peixoto,Norte,Peixoto de Azevedo,outro,2022,32714,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5106422,Peixoto De Azevedo,Vale do Peixoto,Norte,Peixoto de Azevedo,outro,2024,33599,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5106422,Peixoto De Azevedo,Vale do Peixoto,Norte,Peixoto de Azevedo,outro,2025,33754,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5106455,Planalto Da Serra,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2019,2662,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5106455,Planalto Da Serra,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2020,2649,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5106455,Planalto Da Serra,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2021,2637,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5106455,Planalto Da Serra,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2022,3166,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5106455,Planalto Da Serra,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2024,3287,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5106455,Planalto Da Serra,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2025,3328,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5106505,Poconé,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2019,32843,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5106505,Poconé,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2020,33315,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5106505,Poconé,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2021,33386,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5106505,Poconé,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2022,31217,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5106505,Poconé,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2024,31269,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5106505,Poconé,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2025,31203,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5106653,Pontal Do Araguaia,Garças Araguaia,Leste,Barra do Garças,outro,2019,6711,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5106653,Pontal Do Araguaia,Garças Araguaia,Leste,Barra do Garças,outro,2020,6843,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5106653,Pontal Do Araguaia,Garças Araguaia,Leste,Barra do Garças,outro,2021,6972,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5106653,Pontal Do Araguaia,Garças Araguaia,Leste,Barra do Garças,outro,2022,6932,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5106653,Pontal Do Araguaia,Garças Araguaia,Leste,Barra do Garças,outro,2024,7299,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5106653,Pontal Do Araguaia,Garças Araguaia,Leste,Barra do Garças,outro,2025,7441,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5106703,Ponte Branca,Garças Araguaia,Leste,Barra do Garças,outro,2019,1576,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5106703,Ponte Branca,Garças Araguaia,Leste,Barra do Garças,outro,2020,1550,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5106703,Ponte Branca,Garças Araguaia,Leste,Barra do Garças,outro,2021,1525,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5106703,Ponte Branca,Garças Araguaia,Leste,Barra do Garças,outro,2022,2008,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5106703,Ponte Branca,Garças Araguaia,Leste,Barra do Garças,outro,2024,2076,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5106703,Ponte Branca,Garças Araguaia,Leste,Barra do Garças,outro,2025,2098,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5106752,Pontes E Lacerda,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2019,45436,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5106752,Pontes E Lacerda,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2020,45774,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5106752,Pontes E Lacerda,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2021,46105,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5106752,Pontes E Lacerda,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2022,52018,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5106752,Pontes E Lacerda,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2024,54795,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5106752,Pontes E Lacerda,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2025,55762,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5106778,Porto Alegre Do Norte,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,2019,12517,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5106778,Porto Alegre Do Norte,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,2020,12685,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5106778,Porto Alegre Do Norte,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,2021,12849,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5106778,Porto Alegre Do Norte,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,2022,12127,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5106778,Porto Alegre Do Norte,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,2024,12524,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5106778,Porto Alegre Do Norte,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,2025,12649,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5106802,Porto Dos Gaúchos,Vale do Arinos,Norte,Juara,outro,2019,5410,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5106802,Porto Dos Gaúchos,Vale do Arinos,Norte,Juara,outro,2020,5363,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5106802,Porto Dos Gaúchos,Vale do Arinos,Norte,Juara,outro,2021,5344,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5106802,Porto Dos Gaúchos,Vale do Arinos,Norte,Juara,outro,2022,5593,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5106802,Porto Dos Gaúchos,Vale do Arinos,Norte,Juara,outro,2024,5690,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5106802,Porto Dos Gaúchos,Vale do Arinos,Norte,Juara,outro,2025,5705,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5106828,Porto Esperidião,Oeste Matogrossense,Oeste,Cáceres,outro,2019,12017,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5106828,Porto Esperidião,Oeste Matogrossense,Oeste,Cáceres,outro,2020,12097,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5106828,Porto Esperidião,Oeste Matogrossense,Oeste,Cáceres,outro,2021,12176,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5106828,Porto Esperidião,Oeste Matogrossense,Oeste,Cáceres,outro,2022,10204,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5106828,Porto Esperidião,Oeste Matogrossense,Oeste,Cáceres,outro,2024,10167,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5106828,Porto Esperidião,Oeste Matogrossense,Oeste,Cáceres,outro,2025,10088,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5106851,Porto Estrela,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2019,2963,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5106851,Porto Estrela,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2020,2877,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5106851,Porto Estrela,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2021,2794,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5106851,Porto Estrela,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2022,3224,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5106851,Porto Estrela,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2024,3181,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5106851,Porto Estrela,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2025,3141,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5107008,Poxoréu,Sul Matogrossense,Sul,Rondonópolis,outro,2019,16219,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5107008,Poxoréu,Sul Matogrossense,Sul,Rondonópolis,outro,2020,15916,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5107008,Poxoréu,Sul Matogrossense,Sul,Rondonópolis,outro,2021,15936,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5107008,Poxoréu,Sul Matogrossense,Sul,Rondonópolis,outro,2022,23283,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5107008,Poxoréu,Sul Matogrossense,Sul,Rondonópolis,outro,2024,24587,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5107008,Poxoréu,Sul Matogrossense,Sul,Rondonópolis,outro,2025,25103,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5107040,Primavera Do Leste,Sul Matogrossense,Sul,Rondonópolis,outro,2019,62019,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5107040,Primavera Do Leste,Sul Matogrossense,Sul,Rondonópolis,outro,2020,63092,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5107040,Primavera Do Leste,Sul Matogrossense,Sul,Rondonópolis,outro,2021,63876,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5107040,Primavera Do Leste,Sul Matogrossense,Sul,Rondonópolis,outro,2022,85146,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5107040,Primavera Do Leste,Sul Matogrossense,Sul,Rondonópolis,outro,2024,92927,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5107040,Primavera Do Leste,Sul Matogrossense,Sul,Rondonópolis,outro,2025,96006,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5107065,Querência,Médio Araguaia,Leste,Água Boa,outro,2019,17479,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5107065,Querência,Médio Araguaia,Leste,Água Boa,outro,2020,17937,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5107065,Querência,Médio Araguaia,Leste,Água Boa,outro,2021,18386,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5107065,Querência,Médio Araguaia,Leste,Água Boa,outro,2022,26769,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5107065,Querência,Médio Araguaia,Leste,Água Boa,outro,2024,29820,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5107065,Querência,Médio Araguaia,Leste,Água Boa,outro,2025,31100,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5107156,Reserva Do Cabaçal,Oeste Matogrossense,Oeste,Cáceres,outro,2019,2732,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5107156,Reserva Do Cabaçal,Oeste Matogrossense,Oeste,Cáceres,outro,2020,2743,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5107156,Reserva Do Cabaçal,Oeste Matogrossense,Oeste,Cáceres,outro,2021,2754,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5107156,Reserva Do Cabaçal,Oeste Matogrossense,Oeste,Cáceres,outro,2022,2122,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5107156,Reserva Do Cabaçal,Oeste Matogrossense,Oeste,Cáceres,outro,2024,2062,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5107156,Reserva Do Cabaçal,Oeste Matogrossense,Oeste,Cáceres,outro,2025,2020,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5107180,Ribeirão Cascalheira,Médio Araguaia,Leste,Água Boa,outro,2019,10206,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5107180,Ribeirão Cascalheira,Médio Araguaia,Leste,Água Boa,outro,2020,10329,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5107180,Ribeirão Cascalheira,Médio Araguaia,Leste,Água Boa,outro,2021,10450,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5107180,Ribeirão Cascalheira,Médio Araguaia,Leste,Água Boa,outro,2022,10089,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5107180,Ribeirão Cascalheira,Médio Araguaia,Leste,Água Boa,outro,2024,10431,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5107180,Ribeirão Cascalheira,Médio Araguaia,Leste,Água Boa,outro,2025,10541,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5107198,Ribeirãozinho,Garças Araguaia,Leste,Barra do Garças,outro,2019,2405,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5107198,Ribeirãozinho,Garças Araguaia,Leste,Barra do Garças,outro,2020,2422,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5107198,Ribeirãozinho,Garças Araguaia,Leste,Barra do Garças,outro,2021,2439,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5107198,Ribeirãozinho,Garças Araguaia,Leste,Barra do Garças,outro,2022,2593,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5107198,Ribeirãozinho,Garças Araguaia,Leste,Barra do Garças,outro,2024,2697,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5107198,Ribeirãozinho,Garças Araguaia,Leste,Barra do Garças,outro,2025,2733,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5107206,Rio Branco,Oeste Matogrossense,Oeste,Cáceres,outro,2019,5156,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5107206,Rio Branco,Oeste Matogrossense,Oeste,Cáceres,outro,2020,5150,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5107206,Rio Branco,Oeste Matogrossense,Oeste,Cáceres,outro,2021,5147,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5107206,Rio Branco,Oeste Matogrossense,Oeste,Cáceres,outro,2022,4535,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5107206,Rio Branco,Oeste Matogrossense,Oeste,Cáceres,outro,2024,4489,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5107206,Rio Branco,Oeste Matogrossense,Oeste,Cáceres,outro,2025,4440,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5107578,Rondolândia,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2019,4001,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5107578,Rondolândia,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2020,4036,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5107578,Rondolândia,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2021,4069,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5107578,Rondolândia,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2022,3505,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5107578,Rondolândia,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2024,3527,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5107578,Rondolândia,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2025,3518,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5107602,Rondonópolis,Sul Matogrossense,Sul,Rondonópolis,outro,2019,232491,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5107602,Rondonópolis,Sul Matogrossense,Sul,Rondonópolis,outro,2020,236042,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5107602,Rondonópolis,Sul Matogrossense,Sul,Rondonópolis,outro,2021,239613,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5107602,Rondonópolis,Sul Matogrossense,Sul,Rondonópolis,outro,2022,244911,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5107602,Rondonópolis,Sul Matogrossense,Sul,Rondonópolis,outro,2024,259167,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5107602,Rondonópolis,Sul Matogrossense,Sul,Rondonópolis,outro,2025,263708,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5107701,Rosário Oeste,Centro Norte,Centro Noroeste,Diamantino,outro,2019,17151,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5107701,Rosário Oeste,Centro Norte,Centro Noroeste,Diamantino,outro,2020,17054,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5107701,Rosário Oeste,Centro Norte,Centro Noroeste,Diamantino,outro,2021,16999,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5107701,Rosário Oeste,Centro Norte,Centro Noroeste,Diamantino,outro,2022,15453,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5107701,Rosário Oeste,Centro Norte,Centro Noroeste,Diamantino,outro,2024,15236,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5107701,Rosário Oeste,Centro Norte,Centro Noroeste,Diamantino,outro,2025,15041,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5107750,Salto Do Céu,Oeste Matogrossense,Oeste,Cáceres,outro,2019,3365,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5107750,Salto Do Céu,Oeste Matogrossense,Oeste,Cáceres,outro,2020,3295,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5107750,Salto Do Céu,Oeste Matogrossense,Oeste,Cáceres,outro,2021,3226,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5107750,Salto Do Céu,Oeste Matogrossense,Oeste,Cáceres,outro,2022,3679,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5107750,Salto Do Céu,Oeste Matogrossense,Oeste,Cáceres,outro,2024,3679,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5107750,Salto Do Céu,Oeste Matogrossense,Oeste,Cáceres,outro,2025,3657,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5107248,Santa Carmem,Teles Pires,Norte,Sinop,outro,2019,4525,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5107248,Santa Carmem,Teles Pires,Norte,Sinop,outro,2020,4563,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5107248,Santa Carmem,Teles Pires,Norte,Sinop,outro,2021,4600,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5107248,Santa Carmem,Teles Pires,Norte,Sinop,outro,2022,5374,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5107248,Santa Carmem,Teles Pires,Norte,Sinop,outro,2024,5677,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5107248,Santa Carmem,Teles Pires,Norte,Sinop,outro,2025,5795,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5107743,Santa Cruz Do Xingu,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,2019,2564,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5107743,Santa Cruz Do Xingu,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,2020,2633,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5107743,Santa Cruz Do Xingu,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,2021,2700,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5107743,Santa Cruz Do Xingu,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,2022,2661,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5107743,Santa Cruz Do Xingu,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,2024,2834,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5107743,Santa Cruz Do Xingu,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,2025,2904,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5107768,Santa Rita Do Trivelato,Teles Pires,Norte,Sinop,outro,2019,3429,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5107768,Santa Rita Do Trivelato,Teles Pires,Norte,Sinop,outro,2020,3506,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5107768,Santa Rita Do Trivelato,Teles Pires,Norte,Sinop,outro,2021,3602,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5107768,Santa Rita Do Trivelato,Teles Pires,Norte,Sinop,outro,2022,3276,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5107768,Santa Rita Do Trivelato,Teles Pires,Norte,Sinop,outro,2024,3463,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5107768,Santa Rita Do Trivelato,Teles Pires,Norte,Sinop,outro,2025,3536,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5107776,Santa Terezinha,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,2019,8371,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5107776,Santa Terezinha,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,2020,8460,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5107776,Santa Terezinha,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,2021,8547,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5107776,Santa Terezinha,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,2022,7596,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5107776,Santa Terezinha,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,2024,7720,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5107776,Santa Terezinha,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,2025,7737,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5107263,Santo Afonso,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2019,3146,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5107263,Santo Afonso,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2020,3155,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5107263,Santo Afonso,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2021,3164,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5107263,Santo Afonso,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2022,2519,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5107263,Santo Afonso,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2024,2460,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5107263,Santo Afonso,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2025,2416,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5107800,Santo Antônio De Leverger,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2019,16628,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5107800,Santo Antônio De Leverger,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2020,16999,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5107800,Santo Antônio De Leverger,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2021,17188,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5107800,Santo Antônio De Leverger,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2022,15246,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5107800,Santo Antônio De Leverger,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2024,16795,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5107800,Santo Antônio De Leverger,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2025,16839,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5107792,Santo Antônio Do Leste,Sul Matogrossense,Sul,Rondonópolis,outro,2019,5174,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5107792,Santo Antônio Do Leste,Sul Matogrossense,Sul,Rondonópolis,outro,2020,5334,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5107792,Santo Antônio Do Leste,Sul Matogrossense,Sul,Rondonópolis,outro,2021,5459,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5107792,Santo Antônio Do Leste,Sul Matogrossense,Sul,Rondonópolis,outro,2022,4099,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5107792,Santo Antônio Do Leste,Sul Matogrossense,Sul,Rondonópolis,outro,2024,4212,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5107792,Santo Antônio Do Leste,Sul Matogrossense,Sul,Rondonópolis,outro,2025,4244,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5107875,Sapezal,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2019,25881,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5107875,Sapezal,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2020,26688,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5107875,Sapezal,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2021,27485,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5107875,Sapezal,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2022,28944,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5107875,Sapezal,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2024,31499,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5107875,Sapezal,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2025,32514,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5107883,Serra Nova Dourada,Norte Araguaia Karajá,Leste,São Félix do Araguaia,outro,2019,1650,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5107883,Serra Nova Dourada,Norte Araguaia Karajá,Leste,São Félix do Araguaia,outro,2020,1678,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5107883,Serra Nova Dourada,Norte Araguaia Karajá,Leste,São Félix do Araguaia,outro,2021,1705,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5107883,Serra Nova Dourada,Norte Araguaia Karajá,Leste,São Félix do Araguaia,outro,2022,1800,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5107883,Serra Nova Dourada,Norte Araguaia Karajá,Leste,São Félix do Araguaia,outro,2024,1901,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5107883,Serra Nova Dourada,Norte Araguaia Karajá,Leste,São Félix do Araguaia,outro,2025,1941,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5107909,Sinop,Teles Pires,Norte,Sinop,outro,2019,142996,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5107909,Sinop,Teles Pires,Norte,Sinop,outro,2020,146005,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5107909,Sinop,Teles Pires,Norte,Sinop,outro,2021,148960,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5107909,Sinop,Teles Pires,Norte,Sinop,outro,2022,196312,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5107909,Sinop,Teles Pires,Norte,Sinop,outro,2024,216029,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5107909,Sinop,Teles Pires,Norte,Sinop,outro,2025,223780,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5107925,Sorriso,Teles Pires,Norte,Sinop,outro,2019,90313,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5107925,Sorriso,Teles Pires,Norte,Sinop,outro,2020,92769,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5107925,Sorriso,Teles Pires,Norte,Sinop,outro,2021,94941,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5107925,Sorriso,Teles Pires,Norte,Sinop,outro,2022,110635,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5107925,Sorriso,Teles Pires,Norte,Sinop,outro,2024,120985,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5107925,Sorriso,Teles Pires,Norte,Sinop,outro,2025,124665,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5107859,São Félix Do Araguaia,Norte Araguaia Karajá,Leste,São Félix do Araguaia,outro,2019,11708,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5107859,São Félix Do Araguaia,Norte Araguaia Karajá,Leste,São Félix do Araguaia,outro,2020,11843,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5107859,São Félix Do Araguaia,Norte Araguaia Karajá,Leste,São Félix do Araguaia,outro,2021,11934,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5107859,São Félix Do Araguaia,Norte Araguaia Karajá,Leste,São Félix do Araguaia,outro,2022,13621,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5107859,São Félix Do Araguaia,Norte Araguaia Karajá,Leste,São Félix do Araguaia,outro,2024,14332,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5107859,São Félix Do Araguaia,Norte Araguaia Karajá,Leste,São Félix do Araguaia,outro,2025,14604,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5107297,São José Do Povo,Sul Matogrossense,Sul,Rondonópolis,outro,2019,4063,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5107297,São José Do Povo,Sul Matogrossense,Sul,Rondonópolis,outro,2020,4450,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5107297,São José Do Povo,Sul Matogrossense,Sul,Rondonópolis,outro,2021,4102,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5107297,São José Do Povo,Sul Matogrossense,Sul,Rondonópolis,outro,2022,2875,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5107297,São José Do Povo,Sul Matogrossense,Sul,Rondonópolis,outro,2024,2780,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5107297,São José Do Povo,Sul Matogrossense,Sul,Rondonópolis,outro,2025,2716,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5107305,São José Do Rio Claro,Centro Norte,Centro Noroeste,Diamantino,outro,2019,20664,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5107305,São José Do Rio Claro,Centro Norte,Centro Noroeste,Diamantino,outro,2020,21011,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5107305,São José Do Rio Claro,Centro Norte,Centro Noroeste,Diamantino,outro,2021,21351,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5107305,São José Do Rio Claro,Centro Norte,Centro Noroeste,Diamantino,outro,2022,14911,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5107305,São José Do Rio Claro,Centro Norte,Centro Noroeste,Diamantino,outro,2024,14662,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5107305,São José Do Rio Claro,Centro Norte,Centro Noroeste,Diamantino,outro,2025,14455,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5107354,São José Do Xingu,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,2019,5595,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5107354,São José Do Xingu,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,2020,5620,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5107354,São José Do Xingu,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,2021,5646,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5107354,São José Do Xingu,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,2022,5964,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5107354,São José Do Xingu,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,2024,6168,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5107354,São José Do Xingu,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,2025,6234,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5107107,São José Dos Quatro Marcos,Oeste Matogrossense,Oeste,Cáceres,outro,2019,18906,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5107107,São José Dos Quatro Marcos,Oeste Matogrossense,Oeste,Cáceres,outro,2020,18846,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5107107,São José Dos Quatro Marcos,Oeste Matogrossense,Oeste,Cáceres,outro,2021,18788,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5107107,São José Dos Quatro Marcos,Oeste Matogrossense,Oeste,Cáceres,outro,2022,17849,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5107107,São José Dos Quatro Marcos,Oeste Matogrossense,Oeste,Cáceres,outro,2024,17830,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5107107,São José Dos Quatro Marcos,Oeste Matogrossense,Oeste,Cáceres,outro,2025,17721,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5107404,São Pedro Da Cipa,Sul Matogrossense,Sul,Rondonópolis,outro,2019,4727,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5107404,São Pedro Da Cipa,Sul Matogrossense,Sul,Rondonópolis,outro,2020,4771,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5107404,São Pedro Da Cipa,Sul Matogrossense,Sul,Rondonópolis,outro,2021,4823,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5107404,São Pedro Da Cipa,Sul Matogrossense,Sul,Rondonópolis,outro,2022,4191,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5107404,São Pedro Da Cipa,Sul Matogrossense,Sul,Rondonópolis,outro,2024,4247,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5107404,São Pedro Da Cipa,Sul Matogrossense,Sul,Rondonópolis,outro,2025,4250,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5107941,Tabaporã,Vale do Arinos,Norte,Juara,outro,2019,9489,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5107941,Tabaporã,Vale do Arinos,Norte,Juara,outro,2020,9429,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5107941,Tabaporã,Vale do Arinos,Norte,Juara,outro,2021,9357,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5107941,Tabaporã,Vale do Arinos,Norte,Juara,outro,2022,9818,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5107941,Tabaporã,Vale do Arinos,Norte,Juara,outro,2024,9908,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5107941,Tabaporã,Vale do Arinos,Norte,Juara,outro,2025,9895,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5107958,Tangará Da Serra,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2019,103750,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5107958,Tangará Da Serra,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2020,105711,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5107958,Tangará Da Serra,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2021,107631,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5107958,Tangará Da Serra,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2022,106434,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5107958,Tangará Da Serra,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2024,112547,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5107958,Tangará Da Serra,Médio Norte Matogrossense,Centro Norte,Tangará da Serra,outro,2025,114603,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5108006,Tapurah,Teles Pires,Norte,Sinop,outro,2019,13705,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5108006,Tapurah,Teles Pires,Norte,Sinop,outro,2020,14046,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5108006,Tapurah,Teles Pires,Norte,Sinop,outro,2021,14380,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5108006,Tapurah,Teles Pires,Norte,Sinop,outro,2022,14370,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5108006,Tapurah,Teles Pires,Norte,Sinop,outro,2024,15272,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5108006,Tapurah,Teles Pires,Norte,Sinop,outro,2025,15638,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5108055,Terra Nova Do Norte,Vale do Peixoto,Norte,Peixoto de Azevedo,outro,2019,9667,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5108055,Terra Nova Do Norte,Vale do Peixoto,Norte,Peixoto de Azevedo,outro,2020,9473,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5108055,Terra Nova Do Norte,Vale do Peixoto,Norte,Peixoto de Azevedo,outro,2021,9284,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5108055,Terra Nova Do Norte,Vale do Peixoto,Norte,Peixoto de Azevedo,outro,2022,10616,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5108055,Terra Nova Do Norte,Vale do Peixoto,Norte,Peixoto de Azevedo,outro,2024,10641,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5108055,Terra Nova Do Norte,Vale do Peixoto,Norte,Peixoto de Azevedo,outro,2025,10591,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5108105,Tesouro,Sul Matogrossense,Sul,Rondonópolis,outro,2019,3805,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5108105,Tesouro,Sul Matogrossense,Sul,Rondonópolis,outro,2020,3824,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5108105,Tesouro,Sul Matogrossense,Sul,Rondonópolis,outro,2021,3761,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5108105,Tesouro,Sul Matogrossense,Sul,Rondonópolis,outro,2022,3025,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5108105,Tesouro,Sul Matogrossense,Sul,Rondonópolis,outro,2024,2977,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5108105,Tesouro,Sul Matogrossense,Sul,Rondonópolis,outro,2025,2935,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5108204,Torixoréu,Garças Araguaia,Leste,Barra do Garças,outro,2019,3609,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5108204,Torixoréu,Garças Araguaia,Leste,Barra do Garças,outro,2020,3547,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5108204,Torixoréu,Garças Araguaia,Leste,Barra do Garças,outro,2021,3487,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5108204,Torixoréu,Garças Araguaia,Leste,Barra do Garças,outro,2022,4164,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5108204,Torixoréu,Garças Araguaia,Leste,Barra do Garças,outro,2024,4230,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5108204,Torixoréu,Garças Araguaia,Leste,Barra do Garças,outro,2025,4238,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5108303,União Do Sul,Teles Pires,Norte,Sinop,outro,2019,3525,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5108303,União Do Sul,Teles Pires,Norte,Sinop,outro,2020,3490,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5108303,União Do Sul,Teles Pires,Norte,Sinop,outro,2021,3455,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5108303,União Do Sul,Teles Pires,Norte,Sinop,outro,2022,3838,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5108303,União Do Sul,Teles Pires,Norte,Sinop,outro,2024,3897,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5108303,União Do Sul,Teles Pires,Norte,Sinop,outro,2025,3904,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5108352,Vale De São Domingos,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2019,3127,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5108352,Vale De São Domingos,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2020,3126,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5108352,Vale De São Domingos,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2021,3124,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5108352,Vale De São Domingos,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2022,2904,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5108352,Vale De São Domingos,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2024,2907,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5108352,Vale De São Domingos,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2025,2892,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5108501,Vera,Teles Pires,Norte,Sinop,outro,2019,11309,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5108501,Vera,Teles Pires,Norte,Sinop,outro,2020,11402,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5108501,Vera,Teles Pires,Norte,Sinop,outro,2021,11731,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5108501,Vera,Teles Pires,Norte,Sinop,outro,2022,12800,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5108501,Vera,Teles Pires,Norte,Sinop,outro,2024,13389,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5108501,Vera,Teles Pires,Norte,Sinop,outro,2025,10758,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5105507,Vila Bela Da Santíssima Trindade,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2019,16128,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5105507,Vila Bela Da Santíssima Trindade,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2020,16271,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5105507,Vila Bela Da Santíssima Trindade,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2021,16412,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5105507,Vila Bela Da Santíssima Trindade,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2022,16774,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5105507,Vila Bela Da Santíssima Trindade,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2024,17384,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5105507,Vila Bela Da Santíssima Trindade,Sudoeste Matogrossense,Oeste,Pontes e Lacerda,outro,2025,17592,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5108600,Vila Rica,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,2019,26037,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5108600,Vila Rica,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,2020,26496,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5108600,Vila Rica,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,2021,26946,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5108600,Vila Rica,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,2022,19888,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5108600,Vila Rica,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,2024,19827,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5108600,Vila Rica,Araguaia Xingu,Leste,Porto Alegre do Norte,outro,2025,19686,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5108402,Várzea Grande,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2019,284971,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5108402,Várzea Grande,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2020,287526,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5108402,Várzea Grande,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2021,290383,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5108402,Várzea Grande,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2022,300078,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5108402,Várzea Grande,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2024,314627,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5108402,Várzea Grande,Baixada Cuiabana,Centro Norte,Cuiabá,outro,2025,318922,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE
+5100201,Água Boa,Médio Araguaia,Leste,Água Boa,outro,2019,25721,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2019",,FALSE,TRUE,FALSE
+5100201,Água Boa,Médio Araguaia,Leste,Água Boa,outro,2020,26204,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2020",,FALSE,TRUE,FALSE
+5100201,Água Boa,Médio Araguaia,Leste,Água Boa,outro,2021,26679,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2021",,FALSE,TRUE,FALSE
+5100201,Água Boa,Médio Araguaia,Leste,Água Boa,outro,2022,29219,"IBGE/SIDRA API - Tabela 4709, Censo Demográfico 2022, população residente",,FALSE,TRUE,FALSE
+5100201,Água Boa,Médio Araguaia,Leste,Água Boa,outro,2024,31314,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2024",,FALSE,TRUE,FALSE
+5100201,Água Boa,Médio Araguaia,Leste,Água Boa,outro,2025,32099,"IBGE/SIDRA API - Tabela 6579, população residente estimada, ano 2025",,FALSE,TRUE,FALSE

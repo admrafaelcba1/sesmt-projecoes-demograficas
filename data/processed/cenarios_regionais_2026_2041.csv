@@ -1,0 +1,769 @@
+regiao_saude,macrorregiao,cenario,ano,ano_chave,horizonte,populacao_projetada,pop_60mais,pop_80mais,pressao_aps,pressao_hospitalar,pressao_especializada,demanda_equipes_aps,deficit_equipes_aps,necessidade_novas_ubs,demanda_leitos,deficit_leitos,demanda_uti,deficit_uti,demanda_exames_ano,demanda_consultas_especializadas_ano,indice_pressao_assistencial,classificacao_pressao,municipios
+Alto Tapajós,Norte,acelerado,2026,TRUE,curto prazo,116597,15205,1839,15.2,19.9,54.2,42,15,8,218,86,16,16,234715,73558,34.4,Alto,6
+Alto Tapajós,Norte,acelerado,2027,FALSE,curto prazo,116921,15710,1921,15,19.9,54.2,42,15,8,220,88,16,16,235944,74156,34.6,Alto,6
+Alto Tapajós,Norte,acelerado,2028,TRUE,curto prazo,117131,16204,2007,14.8,19.9,54.2,42,15,8,220,88,16,16,236951,74686,34.8,Alto,6
+Alto Tapajós,Norte,acelerado,2029,FALSE,médio prazo,117227,16682,2100,14.6,19.9,54.3,42,15,8,221,89,16,16,237726,75141,35,Moderado,6
+Alto Tapajós,Norte,acelerado,2030,FALSE,médio prazo,117208,17146,2198,14.5,20.1,54.3,43,16,8,221,89,17,17,238270,75525,35.3,Moderado,6
+Alto Tapajós,Norte,acelerado,2031,FALSE,médio prazo,117058,17591,2303,14.2,20.1,54.3,42,15,8,221,89,17,17,238549,75825,35.6,Moderado,6
+Alto Tapajós,Norte,acelerado,2032,FALSE,médio prazo,116772,18018,2414,14,20.1,54.3,41,14,8,221,89,17,17,238553,76040,35.8,Moderado,6
+Alto Tapajós,Norte,acelerado,2033,FALSE,médio prazo,116342,18424,2525,13.8,20,54.2,42,15,9,221,89,16,16,238266,76161,36,Moderado,6
+Alto Tapajós,Norte,acelerado,2034,FALSE,médio prazo,115778,18804,2641,13.6,20,54.2,42,15,9,220,88,16,16,237697,76191,36.4,Moderado,6
+Alto Tapajós,Norte,acelerado,2035,TRUE,médio prazo,115071,19169,2760,13.2,20,54.2,41,14,8,219,87,16,16,236845,76134,36.6,Moderado,6
+Alto Tapajós,Norte,acelerado,2036,FALSE,longo prazo,114231,19523,2882,13,20,54.2,40,13,7,219,87,16,16,235734,75997,36.9,Moderado,6
+Alto Tapajós,Norte,acelerado,2037,FALSE,longo prazo,113253,19873,3005,12.8,20,54.2,41,14,7,217,85,16,16,234363,75787,37.3,Moderado,6
+Alto Tapajós,Norte,acelerado,2038,FALSE,longo prazo,112140,20214,3128,12.6,20,54.3,41,14,7,216,84,16,16,232729,75497,37.6,Moderado,6
+Alto Tapajós,Norte,acelerado,2039,FALSE,longo prazo,110899,20544,3250,12.2,20.1,54.2,40,13,6,213,81,17,17,230846,75133,38,Moderado,6
+Alto Tapajós,Norte,acelerado,2040,FALSE,longo prazo,109537,20850,3373,12,20,54.2,40,13,6,213,81,16,16,228708,74685,38.4,Moderado,6
+Alto Tapajós,Norte,acelerado,2041,TRUE,longo prazo,108053,21121,3492,11.7,20,54.2,40,13,6,210,78,16,16,226303,74143,38.7,Moderado,6
+Alto Tapajós,Norte,conservador,2026,TRUE,curto prazo,116597,15205,1839,15.2,19.9,54.2,42,15,8,218,86,16,16,234715,73558,34.4,Alto,6
+Alto Tapajós,Norte,conservador,2027,FALSE,curto prazo,117566,15797,1933,15.1,19.9,54.2,42,15,8,220,88,16,16,237246,74564,34.7,Alto,6
+Alto Tapajós,Norte,conservador,2028,TRUE,curto prazo,118487,16391,2032,15.1,19.9,54.2,42,15,8,222,90,16,16,239693,75549,35.1,Alto,6
+Alto Tapajós,Norte,conservador,2029,FALSE,médio prazo,119360,16986,2139,15.2,20,54.3,43,16,8,223,91,16,16,242051,76508,35.5,Alto,6
+Alto Tapajós,Norte,conservador,2030,FALSE,médio prazo,120188,17582,2255,15.1,20,54.3,43,16,8,226,94,16,16,244329,77446,35.9,Alto,6
+Alto Tapajós,Norte,conservador,2031,FALSE,médio prazo,120959,18177,2380,15.1,20.2,54.3,44,17,8,229,97,17,17,246498,78353,36.3,Alto,6
+Alto Tapajós,Norte,conservador,2032,FALSE,médio prazo,121661,18774,2514,15.1,20.2,54.3,44,17,8,231,99,17,17,248543,79225,36.8,Alto,6
+Alto Tapajós,Norte,conservador,2033,FALSE,médio prazo,122299,19366,2655,15,20.2,54.3,44,17,8,231,99,17,17,250463,80060,37.2,Alto,6
+Alto Tapajós,Norte,conservador,2034,FALSE,médio prazo,122869,19956,2803,15.1,20.2,54.3,45,18,9,233,101,17,17,252257,80858,37.7,Alto,6
+Alto Tapajós,Norte,conservador,2035,TRUE,médio prazo,123373,20552,2960,15,20.3,54.3,45,18,9,235,103,17,17,253932,81625,38.1,Moderado,6
+Alto Tapajós,Norte,conservador,2036,FALSE,longo prazo,123812,21162,3123,14.9,20.3,54.3,45,18,9,237,105,17,17,255507,82373,38.6,Moderado,6
+Alto Tapajós,Norte,conservador,2037,FALSE,longo prazo,124182,21791,3295,14.8,20.3,54.3,45,18,9,236,104,17,17,256979,83101,39.1,Moderado,6
+Alto Tapajós,Norte,conservador,2038,FALSE,longo prazo,124487,22441,3473,14.8,20.4,54.4,46,19,9,239,107,17,17,258355,83810,39.6,Moderado,6
+Alto Tapajós,Norte,conservador,2039,FALSE,longo prazo,124725,23105,3656,14.7,20.6,54.4,46,19,9,241,109,18,18,259626,84499,40.2,Moderado,6
+Alto Tapajós,Norte,conservador,2040,FALSE,longo prazo,124897,23774,3846,14.7,20.6,54.4,46,19,9,243,111,18,18,260779,85156,40.7,Moderado,6
+Alto Tapajós,Norte,conservador,2041,TRUE,longo prazo,125008,24435,4040,14.6,20.6,54.4,45,18,9,243,111,18,18,261812,85776,41.3,Moderado,6
+Alto Tapajós,Norte,provavel,2026,TRUE,curto prazo,116597,15205,1839,15.2,19.9,54.2,42,15,8,218,86,16,16,234715,73558,34.4,Alto,6
+Alto Tapajós,Norte,provavel,2027,FALSE,curto prazo,117119,15737,1925,15,19.9,54.2,42,15,8,219,87,16,16,236344,74281,34.6,Alto,6
+Alto Tapajós,Norte,provavel,2028,TRUE,curto prazo,117564,16263,2016,15,19.9,54.2,43,16,8,221,89,16,16,237825,74960,34.9,Alto,6
+Alto Tapajós,Norte,provavel,2029,FALSE,médio prazo,117932,16783,2111,14.8,20,54.3,43,16,8,223,91,16,16,239156,75594,35.2,Alto,6
+Alto Tapajós,Norte,provavel,2030,FALSE,médio prazo,118226,17295,2218,14.7,20,54.3,43,16,8,223,91,16,16,240340,76181,35.5,Moderado,6
+Alto Tapajós,Norte,provavel,2031,FALSE,médio prazo,118434,17799,2331,14.6,20.1,54.3,44,17,8,224,92,17,17,241355,76718,35.9,Alto,6
+Alto Tapajós,Norte,provavel,2032,FALSE,médio prazo,118543,18292,2450,14.5,20.1,54.3,44,17,8,224,92,17,17,242172,77192,36.1,Moderado,6
+Alto Tapajós,Norte,provavel,2033,FALSE,médio prazo,118555,18772,2574,14.2,20.2,54.3,43,16,8,225,93,17,17,242794,77608,36.5,Moderado,6
+Alto Tapajós,Norte,provavel,2034,FALSE,médio prazo,118473,19242,2703,14.1,20.2,54.3,44,17,9,225,93,17,17,243230,77964,36.8,Moderado,6
+Alto Tapajós,Norte,provavel,2035,TRUE,médio prazo,118297,19705,2839,13.9,20.2,54.3,41,14,8,226,94,17,17,243483,78268,37.2,Moderado,6
+Alto Tapajós,Norte,provavel,2036,FALSE,longo prazo,118026,20172,2977,13.7,20.2,54.3,41,14,8,225,93,17,17,243565,78522,37.5,Moderado,6
+Alto Tapajós,Norte,provavel,2037,FALSE,longo prazo,117659,20645,3122,13.6,20.2,54.3,42,15,8,227,95,17,17,243479,78733,38,Moderado,6
+Alto Tapajós,Norte,provavel,2038,FALSE,longo prazo,117199,21127,3268,13.3,20.1,54.3,41,14,7,226,94,16,16,243230,78904,38.4,Moderado,6
+Alto Tapajós,Norte,provavel,2039,FALSE,longo prazo,116648,21609,3419,13.2,20.3,54.3,41,14,7,224,92,17,17,242812,79027,38.8,Moderado,6
+Alto Tapajós,Norte,provavel,2040,FALSE,longo prazo,116006,22082,3571,13,20.3,54.3,41,14,7,224,92,17,17,242217,79095,39.3,Moderado,6
+Alto Tapajós,Norte,provavel,2041,TRUE,longo prazo,115279,22534,3725,12.8,20.3,54.3,41,14,7,224,92,17,17,241435,79103,39.7,Moderado,6
+Araguaia Xingu,Leste,acelerado,2026,TRUE,curto prazo,92319,11315,1368,13.5,18.8,53.5,35,12,7,174,105,14,14,184937,57627,33.9,Alto,7
+Araguaia Xingu,Leste,acelerado,2027,FALSE,curto prazo,92425,11650,1426,13.4,18.8,53.5,35,12,7,172,103,14,14,185551,57967,34.1,Alto,7
+Araguaia Xingu,Leste,acelerado,2028,TRUE,curto prazo,92467,11975,1484,13.3,18.8,53.5,35,12,7,174,105,14,14,186036,58264,34.4,Alto,7
+Araguaia Xingu,Leste,acelerado,2029,FALSE,médio prazo,92443,12291,1547,13.2,18.7,53.5,34,11,7,173,104,13,13,186388,58521,34.6,Alto,7
+Araguaia Xingu,Leste,acelerado,2030,FALSE,médio prazo,92354,12597,1616,13.1,18.8,53.5,34,11,7,174,105,14,14,186604,58736,34.9,Alto,7
+Araguaia Xingu,Leste,acelerado,2031,FALSE,médio prazo,92191,12892,1689,13,18.8,53.5,35,12,8,174,105,14,14,186671,58901,35.2,Alto,7
+Araguaia Xingu,Leste,acelerado,2032,FALSE,médio prazo,91944,13174,1764,12.8,18.8,53.5,35,12,8,174,105,14,14,186567,59012,35.5,Baixo,7
+Araguaia Xingu,Leste,acelerado,2033,FALSE,médio prazo,91614,13443,1843,12.6,18.8,53.5,33,10,6,174,106,14,14,186293,59070,35.8,Baixo,7
+Araguaia Xingu,Leste,acelerado,2034,FALSE,médio prazo,91202,13700,1925,12.5,18.8,53.5,34,11,6,173,105,14,14,185852,59074,36.2,Baixo,7
+Araguaia Xingu,Leste,acelerado,2035,TRUE,médio prazo,90704,13947,2007,12.4,18.8,53.5,34,11,6,173,106,14,14,185240,59024,36.5,Moderado,7
+Araguaia Xingu,Leste,acelerado,2036,FALSE,longo prazo,90128,14190,2095,12.2,18.8,53.5,33,10,5,172,105,14,14,184478,58931,36.8,Moderado,7
+Araguaia Xingu,Leste,acelerado,2037,FALSE,longo prazo,89467,14433,2181,12,19,53.5,32,10,4,172,106,15,15,183557,58794,37.2,Moderado,7
+Araguaia Xingu,Leste,acelerado,2038,FALSE,longo prazo,88723,14674,2270,11.8,19,53.5,31,9,3,171,106,15,15,182482,58614,37.6,Moderado,7
+Araguaia Xingu,Leste,acelerado,2039,FALSE,longo prazo,87899,14910,2361,11.6,19,53.5,31,9,3,170,105,15,15,181254,58384,37.9,Moderado,7
+Araguaia Xingu,Leste,acelerado,2040,FALSE,longo prazo,86998,15134,2448,11.4,18.9,53.5,31,9,3,168,104,14,14,179867,58104,38.3,Moderado,7
+Araguaia Xingu,Leste,acelerado,2041,TRUE,longo prazo,86022,15339,2536,11.3,18.9,53.5,31,9,3,167,103,14,14,178317,57773,38.7,Moderado,7
+Araguaia Xingu,Leste,conservador,2026,TRUE,curto prazo,92319,11315,1368,13.5,18.8,53.5,35,12,7,174,105,14,14,184937,57627,33.9,Alto,7
+Araguaia Xingu,Leste,conservador,2027,FALSE,curto prazo,92934,11727,1434,13.5,18.8,53.5,35,12,7,174,105,14,14,186589,58297,34.2,Alto,7
+Araguaia Xingu,Leste,conservador,2028,TRUE,curto prazo,93514,12136,1505,13.6,18.8,53.5,36,13,8,175,106,14,14,188174,58946,34.6,Alto,7
+Araguaia Xingu,Leste,conservador,2029,FALSE,médio prazo,94064,12545,1579,13.6,18.8,53.5,37,14,8,177,108,14,14,189703,59580,35,Alto,7
+Araguaia Xingu,Leste,conservador,2030,FALSE,médio prazo,94584,12955,1663,13.6,18.8,53.5,36,13,8,179,110,14,14,191177,60200,35.4,Alto,7
+Araguaia Xingu,Leste,conservador,2031,FALSE,médio prazo,95065,13365,1750,13.6,19,53.5,36,13,8,179,110,15,15,192580,60797,35.9,Alto,7
+Araguaia Xingu,Leste,conservador,2032,FALSE,médio prazo,95500,13771,1845,13.6,19,53.5,36,13,8,181,112,15,15,193893,61370,36.3,Alto,7
+Araguaia Xingu,Leste,conservador,2033,FALSE,médio prazo,95890,14174,1943,13.6,18.9,53.5,37,14,9,182,113,14,14,195117,61915,36.8,Alto,7
+Araguaia Xingu,Leste,conservador,2034,FALSE,médio prazo,96233,14579,2049,13.6,18.9,53.5,37,14,9,183,114,14,14,196259,62436,37.2,Alto,7
+Araguaia Xingu,Leste,conservador,2035,TRUE,médio prazo,96534,14984,2158,13.6,18.9,53.5,37,14,9,184,115,14,14,197320,62937,37.7,Alto,7
+Araguaia Xingu,Leste,conservador,2036,FALSE,longo prazo,96791,15401,2274,13.6,18.9,53.6,37,14,9,184,115,14,14,198318,63426,38.2,Alto,7
+Araguaia Xingu,Leste,conservador,2037,FALSE,longo prazo,96999,15828,2393,13.6,18.9,53.5,38,15,9,186,117,14,14,199236,63898,38.7,Alto,7
+Araguaia Xingu,Leste,conservador,2038,FALSE,longo prazo,97166,16273,2519,13.5,19,53.5,38,15,9,188,119,14,14,200102,64363,39.2,Moderado,7
+Araguaia Xingu,Leste,conservador,2039,FALSE,longo prazo,97287,16728,2647,13.5,19,53.6,37,14,8,189,120,14,14,200894,64812,39.8,Moderado,7
+Araguaia Xingu,Leste,conservador,2040,FALSE,longo prazo,97365,17184,2779,13.4,19,53.5,36,13,8,189,120,14,14,201609,65240,40.3,Moderado,7
+Araguaia Xingu,Leste,conservador,2041,TRUE,longo prazo,97401,17639,2917,13.4,19.1,53.6,37,14,8,190,121,15,15,202243,65646,40.8,Moderado,7
+Araguaia Xingu,Leste,provavel,2026,TRUE,curto prazo,92319,11315,1368,13.5,18.8,53.5,35,12,7,174,105,14,14,184937,57627,33.9,Alto,7
+Araguaia Xingu,Leste,provavel,2027,FALSE,curto prazo,92480,11663,1426,13.5,18.8,53.5,35,12,7,173,104,14,14,185671,58008,34.1,Alto,7
+Araguaia Xingu,Leste,provavel,2028,TRUE,curto prazo,92599,12003,1489,13.4,18.8,53.5,35,12,8,173,104,14,14,186315,58358,34.5,Alto,7
+Araguaia Xingu,Leste,provavel,2029,FALSE,médio prazo,92679,12337,1551,13.4,18.7,53.5,36,13,8,174,105,13,13,186881,58682,34.8,Alto,7
+Araguaia Xingu,Leste,provavel,2030,FALSE,médio prazo,92719,12668,1624,13.3,18.8,53.5,36,13,8,175,106,14,14,187368,58986,35.1,Alto,7
+Araguaia Xingu,Leste,provavel,2031,FALSE,médio prazo,92712,12991,1701,13.2,18.8,53.5,35,12,8,176,107,14,14,187760,59255,35.5,Alto,7
+Araguaia Xingu,Leste,provavel,2032,FALSE,médio prazo,92649,13309,1782,13.1,18.8,53.5,36,13,9,177,108,14,14,188041,59492,35.8,Alto,7
+Araguaia Xingu,Leste,provavel,2033,FALSE,médio prazo,92535,13618,1869,13,18.8,53.5,35,12,8,175,106,14,14,188216,59698,36.2,Alto,7
+Araguaia Xingu,Leste,provavel,2034,FALSE,médio prazo,92364,13921,1955,12.9,18.9,53.5,35,12,8,176,107,14,14,188279,59865,36.6,Moderado,7
+Araguaia Xingu,Leste,provavel,2035,TRUE,médio prazo,92142,14220,2047,12.8,18.9,53.5,35,12,7,176,107,14,14,188242,60003,37,Moderado,7
+Araguaia Xingu,Leste,provavel,2036,FALSE,longo prazo,91867,14524,2145,12.7,18.9,53.5,35,12,7,175,106,14,14,188112,60120,37.3,Moderado,7
+Araguaia Xingu,Leste,provavel,2037,FALSE,longo prazo,91537,14834,2243,12.6,18.9,53.5,35,12,7,176,107,14,14,187889,60212,37.8,Moderado,7
+Araguaia Xingu,Leste,provavel,2038,FALSE,longo prazo,91155,15152,2345,12.5,18.9,53.5,34,12,7,176,107,14,14,187579,60283,38.2,Moderado,7
+Araguaia Xingu,Leste,provavel,2039,FALSE,longo prazo,90722,15472,2447,12.4,19,53.5,35,13,7,174,106,15,15,187180,60331,38.7,Moderado,7
+Araguaia Xingu,Leste,provavel,2040,FALSE,longo prazo,90236,15791,2554,12.3,19,53.5,34,12,6,174,106,15,15,186678,60349,39.2,Moderado,7
+Araguaia Xingu,Leste,provavel,2041,TRUE,longo prazo,89701,16096,2660,12.1,19,53.5,34,12,6,175,107,15,15,186069,60330,39.6,Moderado,7
+Baixada Cuiabana,Centro Norte,acelerado,2026,TRUE,curto prazo,1126489,149560,18093,17.1,19.7,55.2,382,140,53,2083,353,135,19,2270960,712905,34.7,Crítico,11
+Baixada Cuiabana,Centro Norte,acelerado,2027,FALSE,curto prazo,1128694,154426,18893,17,19.8,55.3,382,140,52,2094,354,135,19,2281123,718188,34.9,Crítico,11
+Baixada Cuiabana,Centro Norte,acelerado,2028,TRUE,curto prazo,1129254,159066,19712,16.8,19.8,55.3,383,141,53,2098,350,136,19,2287957,722423,35.2,Crítico,11
+Baixada Cuiabana,Centro Norte,acelerado,2029,FALSE,médio prazo,1128157,163479,20578,16.7,19.8,55.3,382,140,53,2105,351,136,19,2291445,725602,35.4,Alto,11
+Baixada Cuiabana,Centro Norte,acelerado,2030,FALSE,médio prazo,1125395,167645,21502,16.5,19.9,55.3,382,140,52,2103,345,136,19,2291541,727708,35.7,Alto,11
+Baixada Cuiabana,Centro Norte,acelerado,2031,FALSE,médio prazo,1120877,171538,22466,16.2,19.8,55.3,379,137,52,2100,340,136,18,2288049,728667,35.9,Alto,11
+Baixada Cuiabana,Centro Norte,acelerado,2032,FALSE,médio prazo,1114506,175143,23458,16,19.7,55.3,377,135,50,2092,333,135,17,2280769,728421,36.1,Alto,11
+Baixada Cuiabana,Centro Norte,acelerado,2033,FALSE,médio prazo,1106320,178417,24460,15.7,19.8,55.3,375,133,48,2082,326,134,17,2269720,726945,36.4,Alto,11
+Baixada Cuiabana,Centro Norte,acelerado,2034,FALSE,médio prazo,1096363,181363,25472,15.4,19.6,55.3,370,128,47,2067,316,132,15,2254979,724273,36.7,Alto,11
+Baixada Cuiabana,Centro Norte,acelerado,2035,TRUE,médio prazo,1084683,184036,26500,15.1,19.6,55.3,366,124,45,2053,309,132,15,2236713,720471,37,Alto,11
+Baixada Cuiabana,Centro Norte,acelerado,2036,FALSE,longo prazo,1071319,186509,27532,14.9,19.7,55.3,363,121,43,2033,298,131,15,2215083,715623,37.3,Alto,11
+Baixada Cuiabana,Centro Norte,acelerado,2037,FALSE,longo prazo,1056325,188810,28552,14.5,19.7,55.2,357,115,41,2009,286,131,15,2190218,709783,37.6,Alto,11
+Baixada Cuiabana,Centro Norte,acelerado,2038,FALSE,longo prazo,1039782,190929,29544,14.2,19.6,55.2,352,110,38,1983,273,129,14,2162265,702982,37.9,Alto,11
+Baixada Cuiabana,Centro Norte,acelerado,2039,FALSE,longo prazo,1021776,192811,30507,13.8,19.6,55.1,346,104,36,1954,259,128,14,2131305,695218,38.3,Alto,11
+Baixada Cuiabana,Centro Norte,acelerado,2040,FALSE,longo prazo,1002404,194373,31437,13.5,19.5,55.1,339,98,34,1922,245,126,13,2097419,686473,38.6,Alto,11
+Baixada Cuiabana,Centro Norte,acelerado,2041,TRUE,longo prazo,981779,195507,32316,13.2,19.5,55,332,93,32,1891,233,125,13,2060680,676713,39,Alto,11
+Baixada Cuiabana,Centro Norte,conservador,2026,TRUE,curto prazo,1126489,149560,18093,17.1,19.7,55.2,382,140,53,2083,353,135,19,2270960,712905,34.7,Crítico,11
+Baixada Cuiabana,Centro Norte,conservador,2027,FALSE,curto prazo,1138169,155718,19052,17.2,19.8,55.3,386,144,54,2111,362,136,19,2300265,724212,35.1,Crítico,11
+Baixada Cuiabana,Centro Norte,conservador,2028,TRUE,curto prazo,1149295,161882,20061,17.2,19.9,55.4,389,147,55,2136,369,137,19,2328554,735238,35.5,Crítico,11
+Baixada Cuiabana,Centro Norte,conservador,2029,FALSE,médio prazo,1159868,168064,21155,17.3,20,55.4,393,151,57,2161,376,139,20,2355841,745992,35.9,Crítico,11
+Baixada Cuiabana,Centro Norte,conservador,2030,FALSE,médio prazo,1169890,174260,22348,17.4,20.1,55.5,396,154,57,2185,382,140,20,2382126,756468,36.4,Crítico,11
+Baixada Cuiabana,Centro Norte,conservador,2031,FALSE,médio prazo,1179251,180455,23634,17.4,20.3,55.5,399,157,57,2208,389,142,21,2407187,766602,36.8,Crítico,11
+Baixada Cuiabana,Centro Norte,conservador,2032,FALSE,médio prazo,1187841,186648,24997,17.4,20.4,55.6,402,160,59,2231,396,143,21,2430821,776334,37.3,Crítico,11
+Baixada Cuiabana,Centro Norte,conservador,2033,FALSE,médio prazo,1195662,192801,26433,17.4,20.6,55.7,405,163,60,2251,401,145,22,2452981,785632,37.8,Crítico,11
+Baixada Cuiabana,Centro Norte,conservador,2034,FALSE,médio prazo,1202721,198932,27940,17.5,20.7,55.7,408,166,60,2270,406,146,22,2473704,794511,38.3,Alto,11
+Baixada Cuiabana,Centro Norte,conservador,2035,TRUE,médio prazo,1209019,205101,29536,17.4,20.8,55.8,410,168,61,2286,409,147,22,2493065,803032,38.7,Alto,11
+Baixada Cuiabana,Centro Norte,conservador,2036,FALSE,longo prazo,1214540,211409,31209,17.4,21,55.8,411,169,61,2303,413,149,23,2511166,811264,39.2,Alto,11
+Baixada Cuiabana,Centro Norte,conservador,2037,FALSE,longo prazo,1219269,217896,32950,17.4,21.1,55.9,414,172,62,2319,417,150,23,2528023,819236,39.8,Alto,11
+Baixada Cuiabana,Centro Norte,conservador,2038,FALSE,longo prazo,1223213,224571,34750,17.3,21.2,55.9,414,172,61,2332,419,150,23,2543662,826963,40.3,Alto,11
+Baixada Cuiabana,Centro Norte,conservador,2039,FALSE,longo prazo,1226384,231374,36610,17.3,21.4,56,415,173,62,2345,422,152,24,2558034,834394,40.9,Alto,11
+Baixada Cuiabana,Centro Norte,conservador,2040,FALSE,longo prazo,1228783,238225,38531,17.2,21.5,56,414,172,61,2357,424,153,24,2571035,841462,41.4,Alto,11
+Baixada Cuiabana,Centro Norte,conservador,2041,TRUE,longo prazo,1230439,244968,40491,17.1,21.6,56,415,173,61,2365,424,153,24,2582526,848056,42,Alto,11
+Baixada Cuiabana,Centro Norte,provavel,2026,TRUE,curto prazo,1126489,149560,18093,17.1,19.7,55.2,382,140,53,2083,353,135,19,2270960,712905,34.7,Crítico,11
+Baixada Cuiabana,Centro Norte,provavel,2027,FALSE,curto prazo,1135369,155338,19006,17.1,19.8,55.3,385,143,54,2105,358,136,19,2294612,722434,35,Crítico,11
+Baixada Cuiabana,Centro Norte,provavel,2028,TRUE,curto prazo,1143181,161028,19956,17,19.9,55.3,388,146,54,2124,361,137,19,2316173,731333,35.3,Crítico,11
+Baixada Cuiabana,Centro Norte,provavel,2029,FALSE,médio prazo,1149918,166632,20975,17,20,55.4,391,149,55,2144,366,139,20,2335644,739602,35.6,Crítico,11
+Baixada Cuiabana,Centro Norte,provavel,2030,FALSE,médio prazo,1155574,172139,22078,16.9,20.1,55.4,392,150,55,2160,368,140,20,2352990,747222,36,Crítico,11
+Baixada Cuiabana,Centro Norte,provavel,2031,FALSE,médio prazo,1160035,177529,23250,16.8,20.1,55.5,393,151,55,2172,368,140,20,2367981,754122,36.3,Alto,11
+Baixada Cuiabana,Centro Norte,provavel,2032,FALSE,médio prazo,1163194,182791,24480,16.7,20.2,55.5,394,152,55,2184,369,141,20,2380400,760238,36.6,Alto,11
+Baixada Cuiabana,Centro Norte,provavel,2033,FALSE,médio prazo,1165058,187888,25758,16.5,20.3,55.5,394,152,54,2193,369,143,21,2390223,765539,37,Alto,11
+Baixada Cuiabana,Centro Norte,provavel,2034,FALSE,médio prazo,1165637,192822,27083,16.4,20.3,55.6,394,152,54,2199,368,142,20,2397461,770035,37.4,Alto,11
+Baixada Cuiabana,Centro Norte,provavel,2035,TRUE,médio prazo,1164941,197650,28461,16.3,20.2,55.6,395,153,55,2204,367,141,18,2402210,773776,37.7,Alto,11
+Baixada Cuiabana,Centro Norte,provavel,2036,FALSE,longo prazo,1162969,202463,29888,16.1,20.3,55.6,394,152,55,2206,364,141,18,2404577,776844,38.1,Alto,11
+Baixada Cuiabana,Centro Norte,provavel,2037,FALSE,longo prazo,1159721,207286,31348,15.9,20.4,55.6,392,150,55,2205,360,141,18,2404598,779254,38.5,Alto,11
+Baixada Cuiabana,Centro Norte,provavel,2038,FALSE,longo prazo,1155223,212121,32826,15.7,20.4,55.6,391,149,54,2203,356,141,18,2402319,781023,38.9,Alto,11
+Baixada Cuiabana,Centro Norte,provavel,2039,FALSE,longo prazo,1149500,216908,34320,15.5,20.5,55.6,390,148,53,2198,351,141,18,2397715,782116,39.4,Alto,11
+Baixada Cuiabana,Centro Norte,provavel,2040,FALSE,longo prazo,1142583,221551,35834,15.3,20.5,55.7,387,145,52,2193,347,141,18,2390722,782468,39.8,Alto,11
+Baixada Cuiabana,Centro Norte,provavel,2041,TRUE,longo prazo,1134523,225916,37343,15.1,20.6,55.6,383,141,49,2182,339,141,18,2381266,781985,40.3,Alto,11
+Centro Norte,Centro Noroeste,acelerado,2026,TRUE,curto prazo,85457,11144,1347,15.3,19.4,54.9,31,11,7,161,95,12,12,172029,53914,34.3,Moderado,7
+Centro Norte,Centro Noroeste,acelerado,2027,FALSE,curto prazo,83334,11198,1371,15,19.4,54.9,31,11,7,156,90,12,12,168168,52856,34.3,Baixo,7
+Centro Norte,Centro Noroeste,acelerado,2028,TRUE,curto prazo,81143,11226,1390,14.7,19.4,54.9,31,11,7,155,89,12,12,164151,51741,34.4,Baixo,7
+Centro Norte,Centro Noroeste,acelerado,2029,FALSE,médio prazo,78896,11227,1415,14.3,19.3,54.9,30,10,7,151,85,12,12,159995,50572,34.6,Baixo,7
+Centro Norte,Centro Noroeste,acelerado,2030,FALSE,médio prazo,76598,11205,1438,14,19.3,54.8,29,9,7,145,79,12,12,155716,49359,34.7,Baixo,7
+Centro Norte,Centro Noroeste,acelerado,2031,FALSE,médio prazo,74250,11157,1462,13.6,19.3,54.8,28,8,7,142,76,12,12,151313,48098,34.8,Baixo,7
+Centro Norte,Centro Noroeste,acelerado,2032,FALSE,médio prazo,71854,11089,1485,13.2,19.3,54.8,26,6,5,138,72,12,12,146794,46794,34.9,Baixo,7
+Centro Norte,Centro Noroeste,acelerado,2033,FALSE,médio prazo,69419,10991,1507,12.9,19.2,54.8,26,6,5,133,68,12,12,142168,45444,35.1,Baixo,7
+Centro Norte,Centro Noroeste,acelerado,2034,FALSE,médio prazo,66955,10874,1527,12.6,19.2,54.8,26,6,5,129,65,12,12,137464,44063,35.3,Baixo,7
+Centro Norte,Centro Noroeste,acelerado,2035,TRUE,médio prazo,64470,10739,1547,12.2,19.2,54.8,26,6,5,126,63,12,12,132698,42654,35.5,Baixo,7
+Centro Norte,Centro Noroeste,acelerado,2036,FALSE,longo prazo,61973,10593,1563,11.9,19.2,54.8,25,5,5,121,59,12,12,127894,41234,35.7,Baixo,7
+Centro Norte,Centro Noroeste,acelerado,2037,FALSE,longo prazo,59475,10436,1578,11.5,19.2,54.7,24,4,4,115,54,12,12,123077,39801,36,Baixo,7
+Centro Norte,Centro Noroeste,acelerado,2038,FALSE,longo prazo,56981,10272,1589,11.1,18.9,54.7,22,3,3,112,52,10,10,118257,38365,36.2,Baixo,7
+Centro Norte,Centro Noroeste,acelerado,2039,FALSE,longo prazo,54499,10096,1598,10.8,18.7,54.7,22,3,3,106,47,9,9,113447,36925,36.5,Baixo,7
+Centro Norte,Centro Noroeste,acelerado,2040,FALSE,longo prazo,52042,9907,1603,10.4,18.7,54.7,21,2,2,103,45,9,9,108664,35487,36.8,Baixo,7
+Centro Norte,Centro Noroeste,acelerado,2041,TRUE,longo prazo,49611,9696,1603,10.1,18.7,54.7,20,1,1,99,42,9,9,103903,34041,37.1,Baixo,7
+Centro Norte,Centro Noroeste,conservador,2026,TRUE,curto prazo,85457,11144,1347,15.3,19.4,54.9,31,11,7,161,95,12,12,172029,53914,34.3,Moderado,7
+Centro Norte,Centro Noroeste,conservador,2027,FALSE,curto prazo,84951,11415,1397,15.2,19.4,54.9,31,11,7,161,95,12,12,171431,53881,34.5,Baixo,7
+Centro Norte,Centro Noroeste,conservador,2028,TRUE,curto prazo,84403,11677,1446,15.1,19.4,54.9,31,11,7,160,94,12,12,170746,53818,34.8,Baixo,7
+Centro Norte,Centro Noroeste,conservador,2029,FALSE,médio prazo,83815,11927,1502,15,19.4,54.9,31,11,7,158,92,12,12,169971,53726,35.2,Baixo,7
+Centro Norte,Centro Noroeste,conservador,2030,FALSE,médio prazo,83189,12170,1561,14.9,19.4,54.9,31,11,7,158,92,12,12,169115,53608,35.5,Baixo,7
+Centro Norte,Centro Noroeste,conservador,2031,FALSE,médio prazo,82516,12400,1623,14.8,19.4,54.9,31,11,7,158,92,12,12,168157,53452,35.8,Baixo,7
+Centro Norte,Centro Noroeste,conservador,2032,FALSE,médio prazo,81798,12622,1690,14.7,19.4,54.9,31,11,7,156,90,12,12,167107,53268,36.2,Baixo,7
+Centro Norte,Centro Noroeste,conservador,2033,FALSE,médio prazo,81030,12830,1758,14.6,19.4,54.9,31,11,7,156,90,12,12,165947,53046,36.5,Baixo,7
+Centro Norte,Centro Noroeste,conservador,2034,FALSE,médio prazo,80221,13028,1829,14.5,19.4,54.9,31,11,7,154,88,12,12,164697,52792,36.9,Baixo,7
+Centro Norte,Centro Noroeste,conservador,2035,TRUE,médio prazo,79370,13223,1905,14.3,19.4,54.9,30,10,7,152,86,12,12,163366,52516,37.3,Baixo,7
+Centro Norte,Centro Noroeste,conservador,2036,FALSE,longo prazo,78480,13413,1979,14.2,19.4,54.9,30,10,7,152,86,12,12,161957,52215,37.7,Baixo,7
+Centro Norte,Centro Noroeste,conservador,2037,FALSE,longo prazo,77551,13608,2058,14,19.4,54.9,29,9,6,151,85,12,12,160483,51897,38.1,Baixo,7
+Centro Norte,Centro Noroeste,conservador,2038,FALSE,longo prazo,76586,13804,2136,13.8,19.4,54.9,28,8,5,150,84,12,12,158942,51562,38.6,Baixo,7
+Centro Norte,Centro Noroeste,conservador,2039,FALSE,longo prazo,75588,14002,2215,13.7,19.4,54.8,28,8,5,148,82,12,12,157344,51211,39,Baixo,7
+Centro Norte,Centro Noroeste,conservador,2040,FALSE,longo prazo,74559,14192,2295,13.5,19.4,54.8,28,8,5,146,80,12,12,155677,50839,39.5,Baixo,7
+Centro Norte,Centro Noroeste,conservador,2041,TRUE,longo prazo,73503,14369,2374,13.4,19.4,54.8,28,8,5,144,78,12,12,153944,50439,40,Baixo,7
+Centro Norte,Centro Noroeste,provavel,2026,TRUE,curto prazo,85457,11144,1347,15.3,19.4,54.9,31,11,7,161,95,12,12,172029,53914,34.3,Moderado,7
+Centro Norte,Centro Noroeste,provavel,2027,FALSE,curto prazo,83834,11265,1380,15.1,19.4,54.9,31,11,7,157,91,12,12,169176,53172,34.4,Baixo,7
+Centro Norte,Centro Noroeste,provavel,2028,TRUE,curto prazo,82168,11368,1408,14.8,19.4,54.9,31,11,7,156,90,12,12,166223,52393,34.5,Baixo,7
+Centro Norte,Centro Noroeste,provavel,2029,FALSE,médio prazo,80470,11451,1441,14.5,19.4,54.9,31,11,7,154,88,12,12,163186,51582,34.7,Baixo,7
+Centro Norte,Centro Noroeste,provavel,2030,FALSE,médio prazo,78739,11519,1477,14.3,19.4,54.9,31,11,7,149,83,12,12,160070,50739,34.9,Baixo,7
+Centro Norte,Centro Noroeste,provavel,2031,FALSE,médio prazo,76973,11567,1516,14,19.4,54.9,30,10,7,148,82,12,12,156863,49862,35.1,Baixo,7
+Centro Norte,Centro Noroeste,provavel,2032,FALSE,médio prazo,75173,11600,1553,13.7,19.3,54.8,28,8,5,144,78,12,12,153574,48954,35.3,Baixo,7
+Centro Norte,Centro Noroeste,provavel,2033,FALSE,médio prazo,73341,11614,1592,13.4,19.3,54.8,27,7,5,140,74,12,12,150202,48013,35.5,Baixo,7
+Centro Norte,Centro Noroeste,provavel,2034,FALSE,médio prazo,71485,11612,1630,13.1,19.3,54.8,26,6,5,138,72,12,12,146765,47046,35.8,Baixo,7
+Centro Norte,Centro Noroeste,provavel,2035,TRUE,médio prazo,69606,11595,1670,12.8,19.3,54.8,26,6,5,134,68,12,12,143269,46054,36.1,Baixo,7
+Centro Norte,Centro Noroeste,provavel,2036,FALSE,longo prazo,67715,11573,1709,12.5,19.3,54.8,26,6,5,132,66,12,12,139743,45052,36.3,Baixo,7
+Centro Norte,Centro Noroeste,provavel,2037,FALSE,longo prazo,65809,11548,1747,12.2,19.2,54.8,25,5,4,127,61,12,12,136184,44041,36.6,Baixo,7
+Centro Norte,Centro Noroeste,provavel,2038,FALSE,longo prazo,63896,11519,1782,12,19.2,54.8,25,5,4,125,59,12,12,132609,43021,36.9,Baixo,7
+Centro Norte,Centro Noroeste,provavel,2039,FALSE,longo prazo,61982,11481,1816,11.7,19.1,54.8,24,5,4,121,56,11,11,129021,41993,37.3,Baixo,7
+Centro Norte,Centro Noroeste,provavel,2040,FALSE,longo prazo,60068,11435,1849,11.4,19,54.8,24,5,4,118,53,11,11,125423,40960,37.7,Baixo,7
+Centro Norte,Centro Noroeste,provavel,2041,TRUE,longo prazo,58161,11367,1878,11.1,18.9,54.7,23,4,3,116,52,10,10,121810,39908,38,Baixo,7
+Garças Araguaia,Leste,acelerado,2026,TRUE,curto prazo,152761,21103,2552,13.5,20,55.7,56,19,10,287,116,22,22,308990,97377,36.3,Alto,10
+Garças Araguaia,Leste,acelerado,2027,FALSE,curto prazo,156042,22220,2719,13.7,20,55.7,57,20,11,295,124,22,22,316457,100035,36.9,Alto,10
+Garças Araguaia,Leste,acelerado,2028,TRUE,curto prazo,159204,23342,2894,13.9,20.2,55.8,57,20,12,302,131,23,23,323710,102631,37.5,Alto,10
+Garças Araguaia,Leste,acelerado,2029,FALSE,médio prazo,162241,24478,3081,14.2,20.3,55.8,59,22,12,308,137,24,24,330748,105178,38.1,Crítico,10
+Garças Araguaia,Leste,acelerado,2030,FALSE,médio prazo,165137,25615,3285,14.3,20.3,55.8,59,22,12,315,144,24,24,337526,107649,38.8,Alto,10
+Garças Araguaia,Leste,acelerado,2031,FALSE,médio prazo,167867,26753,3503,14.6,20.4,55.8,60,23,12,320,149,24,24,344001,110036,39.5,Alto,10
+Garças Araguaia,Leste,acelerado,2032,FALSE,médio prazo,170405,27891,3736,14.7,20.5,55.8,61,24,12,324,153,25,25,350118,112322,40.1,Alto,10
+Garças Araguaia,Leste,acelerado,2033,FALSE,médio prazo,172739,29016,3980,14.9,20.6,55.8,62,25,13,331,160,25,25,355843,114493,40.8,Alto,10
+Garças Araguaia,Leste,acelerado,2034,FALSE,médio prazo,174861,30132,4232,15.1,20.6,55.9,64,27,14,335,164,25,25,361162,116546,41.5,Alto,10
+Garças Araguaia,Leste,acelerado,2035,TRUE,médio prazo,176766,31246,4500,15.3,20.6,55.9,64,27,14,341,170,25,25,366079,118483,42.1,Alto,10
+Garças Araguaia,Leste,acelerado,2036,FALSE,longo prazo,178437,32364,4778,15.4,20.6,55.9,64,27,13,345,174,25,25,370569,120300,42.8,Alto,10
+Garças Araguaia,Leste,acelerado,2037,FALSE,longo prazo,179866,33494,5067,15.5,20.7,55.9,64,27,13,350,179,25,25,374626,122005,43.5,Alto,10
+Garças Araguaia,Leste,acelerado,2038,FALSE,longo prazo,181051,34637,5358,15.7,20.8,55.9,66,29,14,350,179,26,26,378245,123593,44.3,Alto,10
+Garças Araguaia,Leste,acelerado,2039,FALSE,longo prazo,181990,35779,5662,15.8,20.8,55.9,66,29,14,354,183,26,26,381408,125052,45,Alto,10
+Garças Araguaia,Leste,acelerado,2040,FALSE,longo prazo,182674,36903,5967,15.9,20.9,55.9,67,30,14,356,185,26,26,384080,126364,45.7,Alto,10
+Garças Araguaia,Leste,acelerado,2041,TRUE,longo prazo,183112,37987,6280,15.9,21,55.9,67,30,14,359,188,27,27,386245,127512,46.4,Alto,10
+Garças Araguaia,Leste,conservador,2026,TRUE,curto prazo,152761,21103,2552,13.5,20,55.7,56,19,10,287,116,22,22,308990,97377,36.3,Alto,10
+Garças Araguaia,Leste,conservador,2027,FALSE,curto prazo,155435,22129,2709,13.7,20,55.7,57,20,11,293,122,22,22,315220,99641,36.8,Alto,10
+Garças Araguaia,Leste,conservador,2028,TRUE,curto prazo,158070,23169,2872,13.9,20.2,55.8,58,21,12,301,130,23,23,321396,101894,37.4,Alto,10
+Garças Araguaia,Leste,conservador,2029,FALSE,médio prazo,160665,24230,3050,14,20.2,55.8,58,21,12,305,134,23,23,327522,104147,38,Alto,10
+Garças Araguaia,Leste,conservador,2030,FALSE,médio prazo,163219,25305,3245,14.2,20.3,55.8,59,22,12,310,139,24,24,333591,106389,38.7,Alto,10
+Garças Araguaia,Leste,conservador,2031,FALSE,médio prazo,165712,26394,3457,14.4,20.4,55.8,60,23,12,314,143,24,24,339564,108611,39.3,Alto,10
+Garças Araguaia,Leste,conservador,2032,FALSE,médio prazo,168129,27498,3682,14.6,20.4,55.8,61,24,12,319,148,24,24,345416,110806,39.9,Alto,10
+Garças Araguaia,Leste,conservador,2033,FALSE,médio prazo,170468,28615,3922,14.7,20.5,55.8,61,24,12,325,154,25,25,351140,112973,40.5,Alto,10
+Garças Araguaia,Leste,conservador,2034,FALSE,médio prazo,172730,29742,4178,14.9,20.6,55.9,63,26,13,333,162,25,25,356732,115106,41.2,Alto,10
+Garças Araguaia,Leste,conservador,2035,TRUE,médio prazo,174912,30892,4449,15.1,20.6,55.9,64,27,14,338,167,25,25,362206,117218,41.9,Alto,10
+Garças Araguaia,Leste,conservador,2036,FALSE,longo prazo,177011,32079,4735,15.2,20.6,55.9,64,27,14,341,170,25,25,367573,119318,42.6,Alto,10
+Garças Araguaia,Leste,conservador,2037,FALSE,longo prazo,179021,33311,5037,15.3,20.7,55.9,64,27,14,346,175,25,25,372832,121411,43.3,Alto,10
+Garças Araguaia,Leste,conservador,2038,FALSE,longo prazo,180941,34589,5353,15.4,20.7,55.9,64,27,14,351,180,25,25,377981,123495,44,Alto,10
+Garças Araguaia,Leste,conservador,2039,FALSE,longo prazo,182772,35907,5682,15.6,20.8,55.9,65,28,15,353,182,26,26,383018,125567,44.8,Alto,10
+Garças Araguaia,Leste,conservador,2040,FALSE,longo prazo,184512,37249,6025,15.7,20.9,55.9,66,29,15,358,187,26,26,387912,127612,45.6,Alto,10
+Garças Araguaia,Leste,conservador,2041,TRUE,longo prazo,186159,38596,6379,15.9,20.9,55.9,68,31,15,363,192,26,26,392643,129615,46.3,Alto,10
+Garças Araguaia,Leste,provavel,2026,TRUE,curto prazo,152761,21103,2552,13.5,20,55.7,56,19,10,287,116,22,22,308990,97377,36.3,Alto,10
+Garças Araguaia,Leste,provavel,2027,FALSE,curto prazo,155768,22180,2712,13.7,20,55.7,57,20,11,294,123,22,22,315900,99859,36.9,Alto,10
+Garças Araguaia,Leste,provavel,2028,TRUE,curto prazo,158692,23265,2884,13.9,20.2,55.8,58,21,12,302,131,23,23,322667,102301,37.5,Alto,10
+Garças Araguaia,Leste,provavel,2029,FALSE,médio prazo,161528,24363,3067,14.1,20.3,55.8,58,21,12,307,136,24,24,329285,104709,38.1,Alto,10
+Garças Araguaia,Leste,provavel,2030,FALSE,médio prazo,164269,25474,3266,14.3,20.3,55.8,59,22,12,312,141,24,24,335746,107076,38.7,Alto,10
+Garças Araguaia,Leste,provavel,2031,FALSE,médio prazo,166895,26590,3482,14.4,20.4,55.8,59,22,12,318,147,24,24,341998,109390,39.4,Crítico,10
+Garças Araguaia,Leste,provavel,2032,FALSE,médio prazo,169391,27715,3711,14.7,20.4,55.8,60,23,12,322,151,24,24,348022,111647,40,Alto,10
+Garças Araguaia,Leste,provavel,2033,FALSE,médio prazo,171746,28840,3953,14.8,20.5,55.8,61,24,12,327,156,25,25,353786,113825,40.7,Alto,10
+Garças Araguaia,Leste,provavel,2034,FALSE,médio prazo,173961,29964,4210,15,20.6,55.9,62,25,13,333,162,25,25,359287,115935,41.4,Alto,10
+Garças Araguaia,Leste,provavel,2035,TRUE,médio prazo,176028,31102,4479,15.2,20.6,55.9,62,25,13,338,167,25,25,364533,117977,42,Alto,10
+Garças Araguaia,Leste,provavel,2036,FALSE,longo prazo,177942,32261,4764,15.3,20.6,55.9,64,27,14,344,173,25,25,369524,119955,42.7,Alto,10
+Garças Araguaia,Leste,provavel,2037,FALSE,longo prazo,179697,33450,5058,15.5,20.7,55.9,65,28,14,347,176,25,25,374257,121878,43.4,Alto,10
+Garças Araguaia,Leste,provavel,2038,FALSE,longo prazo,181288,34669,5365,15.6,20.7,55.9,65,28,14,352,181,25,25,378723,123743,44.2,Alto,10
+Garças Araguaia,Leste,provavel,2039,FALSE,longo prazo,182716,35911,5681,15.7,20.8,55.9,65,28,14,356,185,26,26,382918,125541,44.9,Alto,10
+Garças Araguaia,Leste,provavel,2040,FALSE,longo prazo,183976,37155,6011,15.8,20.9,55.9,66,29,14,359,188,26,26,386803,127254,45.7,Alto,10
+Garças Araguaia,Leste,provavel,2041,TRUE,longo prazo,185069,38384,6345,15.9,20.9,55.9,67,30,13,362,191,26,26,390361,128867,46.4,Alto,10
+Médio Araguaia,Leste,acelerado,2026,TRUE,curto prazo,135065,16404,1986,14.3,18.9,53.3,50,17,10,252,131,19,19,270379,84182,34.7,Alto,8
+Médio Araguaia,Leste,acelerado,2027,FALSE,curto prazo,140714,17592,2152,14.7,19,53.3,51,18,11,263,142,20,20,282314,88128,35.4,Crítico,8
+Médio Araguaia,Leste,acelerado,2028,TRUE,curto prazo,146475,18832,2333,15,19.2,53.3,52,19,11,273,152,21,21,294523,92179,36,Crítico,8
+Médio Araguaia,Leste,acelerado,2029,FALSE,médio prazo,152339,20126,2534,15.4,19.3,53.4,55,22,11,286,165,21,21,306988,96326,36.7,Crítico,8
+Médio Araguaia,Leste,acelerado,2030,FALSE,médio prazo,158299,21473,2754,15.7,19.7,53.4,56,23,12,297,176,24,24,319698,100572,37.5,Crítico,8
+Médio Araguaia,Leste,acelerado,2031,FALSE,médio prazo,164332,22875,2996,16.1,19.8,53.4,59,26,12,307,186,24,24,332612,104900,38.2,Crítico,8
+Médio Araguaia,Leste,acelerado,2032,FALSE,médio prazo,170411,24329,3259,16.5,19.9,53.5,62,29,13,321,200,24,24,345676,109297,38.9,Crítico,8
+Médio Araguaia,Leste,acelerado,2033,FALSE,médio prazo,176525,25833,3543,16.8,20.1,53.5,64,31,14,333,212,25,25,358865,113755,39.6,Crítico,8
+Médio Araguaia,Leste,acelerado,2034,FALSE,médio prazo,182664,27389,3847,17.1,20.2,53.6,64,31,13,344,223,25,25,372169,118269,40.4,Crítico,8
+Médio Araguaia,Leste,acelerado,2035,TRUE,médio prazo,188809,29004,4176,17.4,20.4,53.6,66,33,15,357,236,26,26,385555,122837,41.2,Crítico,8
+Médio Araguaia,Leste,acelerado,2036,FALSE,longo prazo,194948,30691,4529,17.8,20.5,53.6,70,37,15,369,248,26,26,399022,127466,41.9,Crítico,8
+Médio Araguaia,Leste,acelerado,2037,FALSE,longo prazo,201064,32462,4910,18,20.8,53.7,71,38,16,384,263,28,28,412550,132150,42.7,Crítico,8
+Médio Araguaia,Leste,acelerado,2038,FALSE,longo prazo,207140,34317,5310,18.4,20.9,53.7,74,41,16,394,273,28,28,426109,136886,43.5,Crítico,8
+Médio Araguaia,Leste,acelerado,2039,FALSE,longo prazo,213164,36250,5734,18.6,21.1,53.7,75,42,17,407,286,29,29,439671,141663,44.3,Crítico,8
+Médio Araguaia,Leste,acelerado,2040,FALSE,longo prazo,219122,38247,6186,18.9,21.2,53.8,78,45,17,419,298,29,29,453188,146457,45.1,Crítico,8
+Médio Araguaia,Leste,acelerado,2041,TRUE,longo prazo,225003,40286,6659,19.2,21.4,53.8,80,47,19,431,310,30,30,466618,151248,46,Crítico,8
+Médio Araguaia,Leste,conservador,2026,TRUE,curto prazo,135065,16404,1986,14.3,18.9,53.3,50,17,10,252,131,19,19,270379,84182,34.7,Alto,8
+Médio Araguaia,Leste,conservador,2027,FALSE,curto prazo,138661,17345,2122,14.6,18.9,53.3,51,18,11,259,138,19,19,278207,86851,35.3,Crítico,8
+Médio Araguaia,Leste,conservador,2028,TRUE,curto prazo,142285,18313,2270,14.8,19.1,53.3,52,19,11,266,145,20,20,286122,89558,35.8,Crítico,8
+Médio Araguaia,Leste,conservador,2029,FALSE,médio prazo,145936,19314,2431,15.1,19.2,53.4,52,19,11,274,153,21,21,294129,92306,36.5,Crítico,8
+Médio Araguaia,Leste,conservador,2030,FALSE,médio prazo,149615,20342,2610,15.3,19.4,53.4,53,20,11,281,160,22,22,302220,95094,37.1,Crítico,8
+Médio Araguaia,Leste,conservador,2031,FALSE,médio prazo,153308,21403,2804,15.6,19.5,53.4,55,22,11,288,167,22,22,310375,97917,37.7,Crítico,8
+Médio Araguaia,Leste,conservador,2032,FALSE,médio prazo,156999,22496,3012,15.8,19.5,53.4,56,23,12,296,175,22,22,318573,100765,38.4,Crítico,8
+Médio Araguaia,Leste,conservador,2033,FALSE,médio prazo,160684,23615,3237,16,19.8,53.4,57,24,12,303,182,24,24,326787,103631,39.1,Crítico,8
+Médio Araguaia,Leste,conservador,2034,FALSE,médio prazo,164364,24761,3478,16.3,19.9,53.5,58,25,12,309,188,24,24,335027,106521,39.8,Crítico,8
+Médio Araguaia,Leste,conservador,2035,TRUE,médio prazo,168038,25951,3736,16.6,19.9,53.5,61,28,12,319,198,24,24,343313,109442,40.4,Crítico,8
+Médio Araguaia,Leste,conservador,2036,FALSE,longo prazo,171698,27193,4014,16.8,20,53.5,61,28,12,324,203,24,24,351637,112400,41.1,Crítico,8
+Médio Araguaia,Leste,conservador,2037,FALSE,longo prazo,175341,28495,4308,17,20.1,53.5,62,29,13,333,212,25,25,360004,115402,41.8,Crítico,8
+Médio Araguaia,Leste,conservador,2038,FALSE,longo prazo,178964,29862,4622,17.2,20.2,53.5,63,30,14,341,220,25,25,368414,118448,42.6,Crítico,8
+Médio Araguaia,Leste,conservador,2039,FALSE,longo prazo,182569,31288,4951,17.4,20.3,53.6,64,31,14,348,227,25,25,376867,121535,43.3,Crítico,8
+Médio Araguaia,Leste,conservador,2040,FALSE,longo prazo,186149,32763,5299,17.7,20.5,53.6,67,34,15,356,235,26,26,385333,124651,44.1,Crítico,8
+Médio Araguaia,Leste,conservador,2041,TRUE,longo prazo,189708,34270,5664,17.8,20.7,53.6,67,34,15,365,244,27,27,393801,127781,44.9,Crítico,8
+Médio Araguaia,Leste,provavel,2026,TRUE,curto prazo,135065,16404,1986,14.3,18.9,53.3,50,17,10,252,131,19,19,270379,84182,34.7,Alto,8
+Médio Araguaia,Leste,provavel,2027,FALSE,curto prazo,139754,17476,2139,14.6,19,53.3,51,18,11,262,141,20,20,280393,87531,35.3,Crítico,8
+Médio Araguaia,Leste,provavel,2028,TRUE,curto prazo,144506,18589,2306,14.9,19.1,53.3,52,19,11,269,148,20,20,290577,90949,36,Crítico,8
+Médio Araguaia,Leste,provavel,2029,FALSE,médio prazo,149318,19743,2485,15.2,19.3,53.4,53,20,11,280,159,21,21,300922,94431,36.6,Crítico,8
+Médio Araguaia,Leste,provavel,2030,FALSE,médio prazo,154186,20937,2685,15.6,19.4,53.4,56,23,12,289,168,22,22,311419,97976,37.3,Crítico,8
+Médio Araguaia,Leste,provavel,2031,FALSE,médio prazo,159098,22176,2904,15.8,19.8,53.4,56,23,12,299,178,24,24,322056,101585,38,Crítico,8
+Médio Araguaia,Leste,provavel,2032,FALSE,médio prazo,164030,23456,3142,16.1,19.8,53.4,58,25,12,308,187,24,24,332780,105236,38.7,Crítico,8
+Médio Araguaia,Leste,provavel,2033,FALSE,médio prazo,168978,24775,3396,16.5,19.9,53.5,61,28,12,320,199,24,24,343581,108931,39.4,Crítico,8
+Médio Araguaia,Leste,provavel,2034,FALSE,médio prazo,173939,26135,3671,16.7,20.1,53.5,62,29,13,328,207,25,25,354459,112667,40.1,Crítico,8
+Médio Araguaia,Leste,provavel,2035,TRUE,médio prazo,178906,27546,3967,17,20.2,53.5,64,31,14,339,218,25,25,365412,116449,40.9,Crítico,8
+Médio Araguaia,Leste,provavel,2036,FALSE,longo prazo,183872,29022,4284,17.3,20.3,53.6,65,32,14,349,228,25,25,376444,120286,41.6,Crítico,8
+Médio Araguaia,Leste,provavel,2037,FALSE,longo prazo,188826,30574,4623,17.6,20.4,53.6,67,34,16,359,238,26,26,387550,124182,42.3,Crítico,8
+Médio Araguaia,Leste,provavel,2038,FALSE,longo prazo,193768,32201,4983,17.9,20.5,53.6,69,36,16,368,247,26,26,398727,128135,43.1,Crítico,8
+Médio Araguaia,Leste,provavel,2039,FALSE,longo prazo,198688,33899,5364,18.1,20.9,53.7,71,38,16,380,259,29,29,409949,132135,43.9,Crítico,8
+Médio Araguaia,Leste,provavel,2040,FALSE,longo prazo,203579,35658,5767,18.4,21,53.7,72,39,16,389,268,29,29,421197,136174,44.7,Crítico,8
+Médio Araguaia,Leste,provavel,2041,TRUE,longo prazo,208444,37461,6192,18.6,21.1,53.7,73,40,16,398,277,29,29,432452,140237,45.5,Crítico,8
+Médio Norte Matogrossense,Centro Norte,acelerado,2026,TRUE,curto prazo,274377,34781,4208,13.8,19.1,53.7,98,32,15,508,173,37,23,551080,172244,33.7,Alto,10
+Médio Norte Matogrossense,Centro Norte,acelerado,2027,FALSE,curto prazo,277927,36240,4433,13.8,19.2,53.7,99,33,16,518,182,37,23,559470,175331,34,Alto,10
+Médio Norte Matogrossense,Centro Norte,acelerado,2028,TRUE,curto prazo,281454,37714,4675,13.8,19.4,53.8,99,33,16,527,191,39,25,567837,178418,34.4,Alto,10
+Médio Norte Matogrossense,Centro Norte,acelerado,2029,FALSE,médio prazo,284959,39205,4937,13.8,19.3,53.8,100,34,16,532,196,38,24,576186,181508,34.8,Alto,10
+Médio Norte Matogrossense,Centro Norte,acelerado,2030,FALSE,médio prazo,288446,40714,5221,13.8,19.5,53.8,102,36,16,540,204,39,25,584522,184604,35.2,Alto,10
+Médio Norte Matogrossense,Centro Norte,acelerado,2031,FALSE,médio prazo,291887,42240,5532,13.8,19.5,53.8,101,35,15,548,213,39,25,592795,187690,35.6,Alto,10
+Médio Norte Matogrossense,Centro Norte,acelerado,2032,FALSE,médio prazo,295262,43781,5863,13.9,19.7,53.8,103,37,15,557,223,40,26,600967,190755,36,Alto,10
+Médio Norte Matogrossense,Centro Norte,acelerado,2033,FALSE,médio prazo,298568,45336,6213,13.9,19.9,53.9,104,38,15,564,232,41,27,609026,193795,36.5,Alto,10
+Médio Norte Matogrossense,Centro Norte,acelerado,2034,FALSE,médio prazo,301807,46903,6588,13.9,19.9,53.9,105,39,16,570,240,40,27,616976,196813,36.9,Alto,10
+Médio Norte Matogrossense,Centro Norte,acelerado,2035,TRUE,médio prazo,304980,48501,6985,13.9,20.1,53.9,106,40,16,577,249,42,29,624846,199820,37.4,Alto,10
+Médio Norte Matogrossense,Centro Norte,acelerado,2036,FALSE,longo prazo,308083,50155,7402,13.9,20.3,53.9,107,41,17,585,259,43,30,632652,202840,37.9,Alto,10
+Médio Norte Matogrossense,Centro Norte,acelerado,2037,FALSE,longo prazo,311108,51875,7845,13.9,20.4,53.9,108,43,17,591,268,43,30,640400,205876,38.4,Alto,10
+Médio Norte Matogrossense,Centro Norte,acelerado,2038,FALSE,longo prazo,314060,53670,8306,13.9,20.4,54,110,45,17,597,277,43,30,648104,208936,38.9,Alto,10
+Médio Norte Matogrossense,Centro Norte,acelerado,2039,FALSE,longo prazo,316935,55521,8785,13.9,20.6,54,110,46,18,605,288,44,31,655736,212005,39.5,Alto,10
+Médio Norte Matogrossense,Centro Norte,acelerado,2040,FALSE,longo prazo,319728,57413,9285,13.9,20.7,54,113,49,19,611,298,43,31,663268,215064,40,Alto,10
+Médio Norte Matogrossense,Centro Norte,acelerado,2041,TRUE,longo prazo,322453,59319,9806,13.9,20.8,54,113,50,19,618,309,44,32,670692,218102,40.6,Alto,10
+Médio Norte Matogrossense,Centro Norte,conservador,2026,TRUE,curto prazo,274377,34781,4208,13.8,19.1,53.7,98,32,15,508,173,37,23,551080,172244,33.7,Alto,10
+Médio Norte Matogrossense,Centro Norte,conservador,2027,FALSE,curto prazo,277829,36264,4436,13.8,19.1,53.7,98,32,15,517,179,37,23,559319,175301,34.1,Alto,10
+Médio Norte Matogrossense,Centro Norte,conservador,2028,TRUE,curto prazo,281236,37763,4680,13.9,19.3,53.7,100,34,16,525,184,38,24,567495,178346,34.5,Alto,10
+Médio Norte Matogrossense,Centro Norte,conservador,2029,FALSE,médio prazo,284600,39281,4944,14,19.4,53.8,100,34,16,532,189,39,25,575615,181386,35,Alto,10
+Médio Norte Matogrossense,Centro Norte,conservador,2030,FALSE,médio prazo,287920,40817,5235,14,19.4,53.8,101,35,16,540,195,39,25,583679,184418,35.4,Alto,10
+Médio Norte Matogrossense,Centro Norte,conservador,2031,FALSE,médio prazo,291174,42372,5549,14.1,19.5,53.8,101,35,15,548,200,39,25,591640,187431,35.9,Alto,10
+Médio Norte Matogrossense,Centro Norte,conservador,2032,FALSE,médio prazo,294338,43945,5888,14.1,19.4,53.9,102,36,16,554,204,39,24,599462,190413,36.3,Alto,10
+Médio Norte Matogrossense,Centro Norte,conservador,2033,FALSE,médio prazo,297406,45531,6242,14.2,19.6,53.9,103,37,16,561,209,40,25,607120,193358,36.9,Alto,10
+Médio Norte Matogrossense,Centro Norte,conservador,2034,FALSE,médio prazo,300385,47129,6619,14.3,19.6,53.9,105,39,16,567,214,40,25,614627,196264,37.4,Alto,10
+Médio Norte Matogrossense,Centro Norte,conservador,2035,TRUE,médio prazo,303274,48760,7023,14.3,19.7,53.9,107,41,18,575,222,40,25,622012,199153,37.9,Alto,10
+Médio Norte Matogrossense,Centro Norte,conservador,2036,FALSE,longo prazo,306069,50449,7448,14.3,19.8,53.9,106,40,18,581,228,41,26,629293,202042,38.4,Alto,10
+Médio Norte Matogrossense,Centro Norte,conservador,2037,FALSE,longo prazo,308766,52205,7897,14.4,19.9,53.9,107,41,18,587,234,41,26,636478,204937,39,Alto,10
+Médio Norte Matogrossense,Centro Norte,conservador,2038,FALSE,longo prazo,311364,54033,8361,14.4,19.9,54,109,43,19,595,242,41,26,643570,207842,39.6,Alto,10
+Médio Norte Matogrossense,Centro Norte,conservador,2039,FALSE,longo prazo,313869,55923,8847,14.5,20.2,54,110,44,20,601,248,43,28,650567,210750,40.2,Alto,10
+Médio Norte Matogrossense,Centro Norte,conservador,2040,FALSE,longo prazo,316276,57855,9357,14.5,20.2,54,111,45,19,606,253,43,28,657434,213644,40.8,Alto,10
+Médio Norte Matogrossense,Centro Norte,conservador,2041,TRUE,longo prazo,318592,59792,9883,14.5,20.3,54,112,46,19,614,261,43,28,664142,216495,41.5,Alto,10
+Médio Norte Matogrossense,Centro Norte,provavel,2026,TRUE,curto prazo,274377,34781,4208,13.8,19.1,53.7,98,32,15,508,173,37,23,551080,172244,33.7,Alto,10
+Médio Norte Matogrossense,Centro Norte,provavel,2027,FALSE,curto prazo,277543,36211,4430,13.8,19.1,53.7,99,33,16,517,179,37,23,558722,175107,34,Alto,10
+Médio Norte Matogrossense,Centro Norte,provavel,2028,TRUE,curto prazo,280673,37650,4664,13.8,19.3,53.8,99,33,16,525,186,38,24,566313,177957,34.4,Alto,10
+Médio Norte Matogrossense,Centro Norte,provavel,2029,FALSE,médio prazo,283769,39108,4923,13.8,19.3,53.8,100,34,15,530,189,38,24,573863,180807,34.8,Alto,10
+Médio Norte Matogrossense,Centro Norte,provavel,2030,FALSE,médio prazo,286832,40579,5205,13.8,19.3,53.8,101,35,16,536,194,38,24,581367,183650,35.2,Alto,10
+Médio Norte Matogrossense,Centro Norte,provavel,2031,FALSE,médio prazo,289837,42066,5507,13.8,19.5,53.8,101,35,16,545,202,39,25,588786,186477,35.6,Alto,10
+Médio Norte Matogrossense,Centro Norte,provavel,2032,FALSE,médio prazo,292756,43569,5836,13.9,19.5,53.8,103,37,16,551,207,39,25,596066,189273,36,Alto,10
+Médio Norte Matogrossense,Centro Norte,provavel,2033,FALSE,médio prazo,295590,45079,6180,13.9,19.7,53.8,104,38,17,557,212,40,26,603193,192028,36.5,Alto,10
+Médio Norte Matogrossense,Centro Norte,provavel,2034,FALSE,médio prazo,298338,46602,6544,13.9,19.7,53.9,104,38,15,563,218,40,26,610183,194752,36.9,Alto,10
+Médio Norte Matogrossense,Centro Norte,provavel,2035,TRUE,médio prazo,301002,48152,6934,13.9,19.8,53.9,105,39,16,569,224,40,26,617049,197454,37.4,Alto,10
+Médio Norte Matogrossense,Centro Norte,provavel,2036,FALSE,longo prazo,303573,49753,7345,13.9,19.9,53.9,106,40,16,575,230,41,27,623805,200154,37.9,Alto,10
+Médio Norte Matogrossense,Centro Norte,provavel,2037,FALSE,longo prazo,306046,51419,7777,13.9,20,53.9,108,42,17,581,236,42,28,630462,202855,38.4,Alto,10
+Médio Norte Matogrossense,Centro Norte,provavel,2038,FALSE,longo prazo,308423,53152,8223,13.9,20.2,53.9,107,42,17,588,244,43,29,637026,205562,39,Alto,10
+Médio Norte Matogrossense,Centro Norte,provavel,2039,FALSE,longo prazo,310702,54937,8693,13.9,20.2,54,108,43,17,594,250,42,28,643474,208266,39.5,Alto,10
+Médio Norte Matogrossense,Centro Norte,provavel,2040,FALSE,longo prazo,312883,56759,9181,13.9,20.3,54,109,45,18,600,257,43,29,649788,210950,40.1,Alto,10
+Médio Norte Matogrossense,Centro Norte,provavel,2041,TRUE,longo prazo,314966,58582,9684,13.9,20.3,54,111,47,18,604,263,42,28,655920,213582,40.7,Alto,10
+Noroeste Matogrossense,Centro Noroeste,acelerado,2026,TRUE,curto prazo,145351,19724,2387,14.8,18.8,52.4,53,18,8,271,129,20,20,293557,92351,33.4,Alto,7
+Noroeste Matogrossense,Centro Noroeste,acelerado,2027,FALSE,curto prazo,144608,20243,2476,14.6,18.8,52.4,53,18,8,271,129,20,20,292831,92406,33.6,Moderado,7
+Noroeste Matogrossense,Centro Noroeste,acelerado,2028,TRUE,curto prazo,143749,20736,2569,14.4,18.9,52.3,53,18,8,270,128,20,20,291859,92379,33.7,Moderado,7
+Noroeste Matogrossense,Centro Noroeste,acelerado,2029,FALSE,médio prazo,142776,21205,2669,14.1,19,52.4,51,16,8,269,127,21,21,290645,92270,34,Moderado,7
+Noroeste Matogrossense,Centro Noroeste,acelerado,2030,FALSE,médio prazo,141691,21656,2777,13.9,18.7,52.4,51,16,8,268,126,19,19,289201,92090,34.2,Moderado,7
+Noroeste Matogrossense,Centro Noroeste,acelerado,2031,FALSE,médio prazo,140483,22078,2890,13.6,18.7,52.4,48,13,7,266,124,19,19,287493,91822,34.5,Moderado,7
+Noroeste Matogrossense,Centro Noroeste,acelerado,2032,FALSE,médio prazo,139140,22471,3010,13.5,18.7,52.4,50,15,9,266,124,19,19,285501,91458,34.7,Moderado,7
+Noroeste Matogrossense,Centro Noroeste,acelerado,2033,FALSE,médio prazo,137663,22837,3131,13.2,18.7,52.4,50,15,9,262,120,19,19,283227,90999,35,Moderado,7
+Noroeste Matogrossense,Centro Noroeste,acelerado,2034,FALSE,médio prazo,136058,23171,3255,13,18.7,52.4,50,15,9,261,119,19,19,280676,90449,35.3,Moderado,7
+Noroeste Matogrossense,Centro Noroeste,acelerado,2035,TRUE,médio prazo,134329,23485,3382,12.7,18.7,52.4,49,14,8,258,116,19,19,277868,89815,35.6,Moderado,7
+Noroeste Matogrossense,Centro Noroeste,acelerado,2036,FALSE,longo prazo,132479,23786,3511,12.5,18.6,52.3,48,13,7,256,114,18,18,274823,89110,35.9,Moderado,7
+Noroeste Matogrossense,Centro Noroeste,acelerado,2037,FALSE,longo prazo,130508,24077,3642,12.2,18.6,52.3,48,13,7,253,111,18,18,271539,88334,36.2,Moderado,7
+Noroeste Matogrossense,Centro Noroeste,acelerado,2038,FALSE,longo prazo,128425,24360,3770,11.9,18.6,52.3,45,11,5,249,107,18,18,268040,87491,36.6,Moderado,7
+Noroeste Matogrossense,Centro Noroeste,acelerado,2039,FALSE,longo prazo,126232,24625,3896,11.7,18.5,52.3,45,11,5,245,103,18,18,264314,86575,37,Moderado,7
+Noroeste Matogrossense,Centro Noroeste,acelerado,2040,FALSE,longo prazo,123940,24864,4020,11.4,18.5,52.3,45,11,5,241,99,18,18,260372,85587,37.4,Moderado,7
+Noroeste Matogrossense,Centro Noroeste,acelerado,2041,TRUE,longo prazo,121557,25063,4141,11.2,18.5,52.3,45,11,5,238,96,18,18,256213,84517,37.8,Moderado,7
+Noroeste Matogrossense,Centro Noroeste,conservador,2026,TRUE,curto prazo,145351,19724,2387,14.8,18.8,52.4,53,18,8,271,129,20,20,293557,92351,33.4,Alto,7
+Noroeste Matogrossense,Centro Noroeste,conservador,2027,FALSE,curto prazo,145675,20383,2493,14.8,18.9,52.4,53,18,8,273,131,20,20,294983,93080,33.7,Moderado,7
+Noroeste Matogrossense,Centro Noroeste,conservador,2028,TRUE,curto prazo,145945,21034,2608,14.7,18.9,52.4,53,18,8,275,133,20,20,296295,93773,34,Moderado,7
+Noroeste Matogrossense,Centro Noroeste,conservador,2029,FALSE,médio prazo,146164,21685,2729,14.6,19,52.4,53,18,8,276,134,21,21,297513,94442,34.4,Moderado,7
+Noroeste Matogrossense,Centro Noroeste,conservador,2030,FALSE,médio prazo,146332,22329,2865,14.6,19,52.4,53,18,8,275,133,21,21,298629,95076,34.8,Moderado,7
+Noroeste Matogrossense,Centro Noroeste,conservador,2031,FALSE,médio prazo,146441,22967,3008,14.4,19.1,52.4,51,16,8,278,136,21,21,299627,95674,35.2,Moderado,7
+Noroeste Matogrossense,Centro Noroeste,conservador,2032,FALSE,médio prazo,146475,23602,3161,14.3,19.1,52.4,51,16,8,279,137,21,21,300484,96232,35.5,Moderado,7
+Noroeste Matogrossense,Centro Noroeste,conservador,2033,FALSE,médio prazo,146439,24227,3322,14.3,19.1,52.4,53,18,10,279,137,21,21,301200,96746,36,Moderado,7
+Noroeste Matogrossense,Centro Noroeste,conservador,2034,FALSE,médio prazo,146335,24846,3489,14.2,18.9,52.4,53,18,10,280,138,19,19,301781,97216,36.4,Moderado,7
+Noroeste Matogrossense,Centro Noroeste,conservador,2035,TRUE,médio prazo,146162,25465,3668,14.1,18.9,52.4,53,18,10,280,138,19,19,302235,97653,36.8,Moderado,7
+Noroeste Matogrossense,Centro Noroeste,conservador,2036,FALSE,longo prazo,145925,26102,3853,13.9,18.9,52.4,50,15,9,282,140,19,19,302592,98070,37.3,Moderado,7
+Noroeste Matogrossense,Centro Noroeste,conservador,2037,FALSE,longo prazo,145622,26756,4047,13.9,18.9,52.4,51,16,9,280,138,19,19,302849,98468,37.8,Moderado,7
+Noroeste Matogrossense,Centro Noroeste,conservador,2038,FALSE,longo prazo,145251,27431,4244,13.7,18.9,52.4,51,16,9,280,138,19,19,303006,98850,38.2,Moderado,7
+Noroeste Matogrossense,Centro Noroeste,conservador,2039,FALSE,longo prazo,144821,28120,4449,13.6,19,52.4,51,16,9,281,139,19,19,303073,99212,38.8,Moderado,7
+Noroeste Matogrossense,Centro Noroeste,conservador,2040,FALSE,longo prazo,144327,28810,4660,13.5,19.1,52.4,51,16,9,282,140,20,20,303021,99543,39.3,Moderado,7
+Noroeste Matogrossense,Centro Noroeste,conservador,2041,TRUE,longo prazo,143781,29491,4875,13.4,19.1,52.5,51,16,9,280,138,20,20,302862,99837,39.9,Moderado,7
+Noroeste Matogrossense,Centro Noroeste,provavel,2026,TRUE,curto prazo,145351,19724,2387,14.8,18.8,52.4,53,18,8,271,129,20,20,293557,92351,33.4,Alto,7
+Noroeste Matogrossense,Centro Noroeste,provavel,2027,FALSE,curto prazo,144542,20233,2475,14.6,18.8,52.4,53,18,8,271,129,20,20,292696,92363,33.5,Moderado,7
+Noroeste Matogrossense,Centro Noroeste,provavel,2028,TRUE,curto prazo,143682,20724,2567,14.4,18.9,52.3,53,18,8,271,129,20,20,291721,92333,33.8,Moderado,7
+Noroeste Matogrossense,Centro Noroeste,provavel,2029,FALSE,médio prazo,142771,21204,2669,14.1,19,52.4,51,16,8,270,128,21,21,290634,92269,34,Moderado,7
+Noroeste Matogrossense,Centro Noroeste,provavel,2030,FALSE,médio prazo,141810,21669,2780,13.9,18.7,52.4,51,16,8,269,127,19,19,289439,92163,34.2,Moderado,7
+Noroeste Matogrossense,Centro Noroeste,provavel,2031,FALSE,médio prazo,140792,22122,2897,13.6,18.7,52.4,48,13,7,269,127,19,19,288120,92017,34.5,Moderado,7
+Noroeste Matogrossense,Centro Noroeste,provavel,2032,FALSE,médio prazo,139704,22559,3021,13.5,18.7,52.4,49,14,8,265,123,19,19,286654,91825,34.7,Moderado,7
+Noroeste Matogrossense,Centro Noroeste,provavel,2033,FALSE,médio prazo,138548,22980,3151,13.3,18.7,52.4,50,15,9,263,121,19,19,285042,91581,35.1,Moderado,7
+Noroeste Matogrossense,Centro Noroeste,provavel,2034,FALSE,médio prazo,137327,23383,3283,13.1,18.7,52.4,50,15,9,263,121,19,19,283285,91288,35.4,Moderado,7
+Noroeste Matogrossense,Centro Noroeste,provavel,2035,TRUE,médio prazo,136046,23779,3423,12.9,18.7,52.4,49,14,8,261,119,19,19,281412,90959,35.7,Moderado,7
+Noroeste Matogrossense,Centro Noroeste,provavel,2036,FALSE,longo prazo,134705,24179,3569,12.6,18.6,52.4,49,14,8,260,118,18,18,279432,90603,36.1,Moderado,7
+Noroeste Matogrossense,Centro Noroeste,provavel,2037,FALSE,longo prazo,133302,24586,3718,12.4,18.6,52.4,48,13,7,256,114,18,18,277344,90218,36.5,Moderado,7
+Noroeste Matogrossense,Centro Noroeste,provavel,2038,FALSE,longo prazo,131842,25000,3869,12.2,18.6,52.4,47,12,5,256,114,18,18,275161,89812,36.8,Moderado,7
+Noroeste Matogrossense,Centro Noroeste,provavel,2039,FALSE,longo prazo,130327,25416,4021,12,18.6,52.3,46,12,5,251,109,18,18,272877,89377,37.3,Moderado,7
+Noroeste Matogrossense,Centro Noroeste,provavel,2040,FALSE,longo prazo,128760,25821,4177,11.8,18.6,52.3,46,12,5,252,110,18,18,270486,88909,37.7,Moderado,7
+Noroeste Matogrossense,Centro Noroeste,provavel,2041,TRUE,longo prazo,127142,26204,4331,11.6,18.6,52.3,46,12,5,248,106,18,18,267971,88392,38.2,Moderado,7
+Norte Araguaia Karajá,Leste,acelerado,2026,TRUE,curto prazo,27405,3574,432,11.9,17.3,52.3,11,3,2,52,20,6,6,55168,17292,34.6,Baixo,5
+Norte Araguaia Karajá,Leste,acelerado,2027,FALSE,curto prazo,27788,3734,456,11.9,17.4,52.3,11,3,2,54,22,6,6,56078,17626,35,Baixo,5
+Norte Araguaia Karajá,Leste,acelerado,2028,TRUE,curto prazo,28156,3894,484,11.9,17.4,52.3,11,3,2,54,22,6,6,56958,17953,35.4,Baixo,5
+Norte Araguaia Karajá,Leste,acelerado,2029,FALSE,médio prazo,28512,4058,510,11.8,17.4,52.4,11,3,2,55,23,6,6,57822,18277,35.8,Baixo,5
+Norte Araguaia Karajá,Leste,acelerado,2030,FALSE,médio prazo,28848,4220,542,11.9,17.4,52.4,12,4,3,56,24,6,6,58646,18590,36.3,Baixo,5
+Norte Araguaia Karajá,Leste,acelerado,2031,FALSE,médio prazo,29164,4382,574,11.9,17.6,52.4,12,4,3,56,24,7,7,59433,18892,36.8,Baixo,5
+Norte Araguaia Karajá,Leste,acelerado,2032,FALSE,médio prazo,29456,4545,608,11.8,17.6,52.4,12,4,3,58,26,7,7,60177,19183,37.2,Moderado,5
+Norte Araguaia Karajá,Leste,acelerado,2033,FALSE,médio prazo,29719,4706,646,11.9,17.6,52.4,13,5,3,59,27,7,7,60864,19457,37.7,Moderado,5
+Norte Araguaia Karajá,Leste,acelerado,2034,FALSE,médio prazo,29954,4864,683,11.8,17.6,52.4,13,5,3,59,27,7,7,61497,19713,38.2,Moderado,5
+Norte Araguaia Karajá,Leste,acelerado,2035,TRUE,médio prazo,30158,5023,724,11.8,17.6,52.4,13,5,3,59,27,7,7,62073,19954,38.7,Moderado,5
+Norte Araguaia Karajá,Leste,acelerado,2036,FALSE,longo prazo,30332,5184,766,11.8,17.6,52.4,13,5,3,60,28,7,7,62596,20182,39.2,Moderado,5
+Norte Araguaia Karajá,Leste,acelerado,2037,FALSE,longo prazo,30470,5346,810,11.7,17.6,52.4,13,5,3,60,28,7,7,63055,20391,39.7,Moderado,5
+Norte Araguaia Karajá,Leste,acelerado,2038,FALSE,longo prazo,30575,5513,853,11.6,17.6,52.4,13,5,3,62,30,7,7,63458,20587,40.2,Moderado,5
+Norte Araguaia Karajá,Leste,acelerado,2039,FALSE,longo prazo,30647,5678,897,11.6,17.6,52.4,13,5,3,62,30,7,7,63797,20765,40.7,Moderado,5
+Norte Araguaia Karajá,Leste,acelerado,2040,FALSE,longo prazo,30678,5840,944,11.5,17.6,52.4,13,5,3,61,29,7,7,64057,20919,41.3,Moderado,5
+Norte Araguaia Karajá,Leste,acelerado,2041,TRUE,longo prazo,30675,5996,992,11.4,17.6,52.4,12,4,2,61,29,7,7,64245,21050,41.9,Moderado,5
+Norte Araguaia Karajá,Leste,conservador,2026,TRUE,curto prazo,27405,3574,432,11.9,17.3,52.3,11,3,2,52,20,6,6,55168,17292,34.6,Baixo,5
+Norte Araguaia Karajá,Leste,conservador,2027,FALSE,curto prazo,27728,3726,456,11.9,17.3,52.3,11,3,2,54,22,6,6,55956,17588,35,Baixo,5
+Norte Araguaia Karajá,Leste,conservador,2028,TRUE,curto prazo,28041,3878,480,11.9,17.4,52.3,11,3,2,55,23,6,6,56727,17881,35.4,Baixo,5
+Norte Araguaia Karajá,Leste,conservador,2029,FALSE,médio prazo,28351,4035,508,12,17.4,52.3,11,3,2,55,23,6,6,57495,18175,35.9,Baixo,5
+Norte Araguaia Karajá,Leste,conservador,2030,FALSE,médio prazo,28654,4191,537,12,17.4,52.4,11,3,2,56,24,6,6,58251,18465,36.4,Baixo,5
+Norte Araguaia Karajá,Leste,conservador,2031,FALSE,médio prazo,28949,4350,569,12,17.4,52.4,12,4,3,56,24,6,6,58996,18754,36.9,Baixo,5
+Norte Araguaia Karajá,Leste,conservador,2032,FALSE,médio prazo,29231,4511,604,12.1,17.4,52.4,12,4,3,57,25,6,6,59719,19036,37.4,Baixo,5
+Norte Araguaia Karajá,Leste,conservador,2033,FALSE,médio prazo,29504,4671,640,12.1,17.6,52.4,12,4,3,58,26,7,7,60424,19314,37.9,Baixo,5
+Norte Araguaia Karajá,Leste,conservador,2034,FALSE,médio prazo,29764,4834,679,12.1,17.6,52.4,12,4,3,59,27,7,7,61108,19589,38.5,Baixo,5
+Norte Araguaia Karajá,Leste,conservador,2035,TRUE,médio prazo,30013,4999,720,12.1,17.6,52.4,12,4,3,60,28,7,7,61774,19858,39,Baixo,5
+Norte Araguaia Karajá,Leste,conservador,2036,FALSE,longo prazo,30251,5170,764,12.2,17.6,52.4,13,5,3,61,29,7,7,62429,20127,39.6,Baixo,5
+Norte Araguaia Karajá,Leste,conservador,2037,FALSE,longo prazo,30475,5348,810,12.2,17.6,52.4,13,5,3,61,29,7,7,63065,20395,40.1,Baixo,5
+Norte Araguaia Karajá,Leste,conservador,2038,FALSE,longo prazo,30688,5533,856,12.2,17.6,52.4,13,5,3,60,28,7,7,63691,20663,40.8,Moderado,5
+Norte Araguaia Karajá,Leste,conservador,2039,FALSE,longo prazo,30888,5722,905,12.2,17.6,52.4,13,5,3,61,29,7,7,64298,20928,41.3,Moderado,5
+Norte Araguaia Karajá,Leste,conservador,2040,FALSE,longo prazo,31074,5915,956,12.2,17.6,52.4,13,5,3,61,29,7,7,64883,21189,42,Moderado,5
+Norte Araguaia Karajá,Leste,conservador,2041,TRUE,longo prazo,31249,6109,1010,12.2,17.6,52.4,13,5,3,62,30,7,7,65449,21444,42.6,Moderado,5
+Norte Araguaia Karajá,Leste,provavel,2026,TRUE,curto prazo,27405,3574,432,11.9,17.3,52.3,11,3,2,52,20,6,6,55168,17292,34.6,Baixo,5
+Norte Araguaia Karajá,Leste,provavel,2027,FALSE,curto prazo,27683,3719,455,11.8,17.4,52.3,11,3,2,54,22,6,6,55865,17558,35,Baixo,5
+Norte Araguaia Karajá,Leste,provavel,2028,TRUE,curto prazo,27954,3867,480,11.8,17.4,52.3,11,3,2,54,22,6,6,56551,17826,35.4,Baixo,5
+Norte Araguaia Karajá,Leste,provavel,2029,FALSE,médio prazo,28216,4015,506,11.8,17.4,52.3,11,3,2,55,23,6,6,57221,18088,35.8,Baixo,5
+Norte Araguaia Karajá,Leste,provavel,2030,FALSE,médio prazo,28470,4165,535,11.8,17.4,52.4,12,4,3,55,23,6,6,57877,18347,36.2,Baixo,5
+Norte Araguaia Karajá,Leste,provavel,2031,FALSE,médio prazo,28715,4316,565,11.8,17.4,52.4,12,4,3,55,23,6,6,58520,18603,36.6,Baixo,5
+Norte Araguaia Karajá,Leste,provavel,2032,FALSE,médio prazo,28944,4466,599,11.8,17.5,52.4,12,4,3,56,24,7,7,59132,18850,37.1,Baixo,5
+Norte Araguaia Karajá,Leste,provavel,2033,FALSE,médio prazo,29159,4617,632,11.8,17.6,52.4,12,4,3,58,26,7,7,59718,19089,37.6,Baixo,5
+Norte Araguaia Karajá,Leste,provavel,2034,FALSE,médio prazo,29360,4768,669,11.7,17.6,52.3,13,5,3,59,27,7,7,60279,19323,38.1,Moderado,5
+Norte Araguaia Karajá,Leste,provavel,2035,TRUE,médio prazo,29544,4921,708,11.7,17.6,52.4,13,5,3,58,26,7,7,60810,19549,38.6,Moderado,5
+Norte Araguaia Karajá,Leste,provavel,2036,FALSE,longo prazo,29711,5079,749,11.7,17.6,52.4,13,5,3,59,27,7,7,61316,19768,39.1,Moderado,5
+Norte Araguaia Karajá,Leste,provavel,2037,FALSE,longo prazo,29862,5240,793,11.6,17.6,52.4,13,5,3,60,28,7,7,61797,19985,39.6,Moderado,5
+Norte Araguaia Karajá,Leste,provavel,2038,FALSE,longo prazo,29993,5407,837,11.6,17.6,52.4,13,5,3,59,27,7,7,62248,20195,40.1,Moderado,5
+Norte Araguaia Karajá,Leste,provavel,2039,FALSE,longo prazo,30105,5576,883,11.6,17.6,52.4,13,5,3,60,28,7,7,62666,20396,40.7,Moderado,5
+Norte Araguaia Karajá,Leste,provavel,2040,FALSE,longo prazo,30199,5748,929,11.5,17.6,52.4,13,5,3,61,29,7,7,63055,20592,41.3,Moderado,5
+Norte Araguaia Karajá,Leste,provavel,2041,TRUE,longo prazo,30274,5917,979,11.4,17.6,52.4,13,5,3,60,28,7,7,63406,20774,41.9,Moderado,5
+Norte Matogrossense,Norte,acelerado,2026,TRUE,curto prazo,68997,8998,1089,14.8,18.9,53.9,25,8,6,132,62,11,11,138895,43529,34.7,Baixo,6
+Norte Matogrossense,Norte,acelerado,2027,FALSE,curto prazo,68157,9158,1121,14.8,18.9,53.9,25,8,6,128,58,11,11,137541,43229,35,Moderado,6
+Norte Matogrossense,Norte,acelerado,2028,TRUE,curto prazo,67269,9305,1153,14.9,18.9,53.9,25,8,6,128,58,11,11,136083,42891,35.4,Moderado,6
+Norte Matogrossense,Norte,acelerado,2029,FALSE,médio prazo,66332,9439,1189,14.9,18.9,53.9,25,8,6,126,56,11,11,134516,42518,35.8,Moderado,6
+Norte Matogrossense,Norte,acelerado,2030,FALSE,médio prazo,65352,9559,1226,14.9,18.8,53.9,25,8,6,124,55,11,11,132853,42111,36.3,Moderado,6
+Norte Matogrossense,Norte,acelerado,2031,FALSE,médio prazo,64328,9667,1266,15,18.8,53.9,25,8,6,124,56,11,11,131093,41670,36.7,Moderado,6
+Norte Matogrossense,Norte,acelerado,2032,FALSE,médio prazo,63255,9762,1306,15,18.9,53.9,24,7,6,121,55,11,11,129228,41194,37.1,Moderado,6
+Norte Matogrossense,Norte,acelerado,2033,FALSE,médio prazo,62141,9840,1349,15,18.7,53.9,24,7,6,120,56,10,10,127265,40681,37.5,Moderado,6
+Norte Matogrossense,Norte,acelerado,2034,FALSE,médio prazo,60988,9905,1391,15,18.7,53.9,23,6,5,118,55,10,10,125212,40136,38,Moderado,6
+Norte Matogrossense,Norte,acelerado,2035,TRUE,médio prazo,59807,9963,1435,14.9,18.6,53.9,22,5,4,115,54,9,9,123099,39572,38.5,Moderado,6
+Norte Matogrossense,Norte,acelerado,2036,FALSE,longo prazo,58593,10015,1479,14.9,18.7,53.8,22,5,4,114,55,10,10,120919,38985,38.9,Moderado,6
+Norte Matogrossense,Norte,acelerado,2037,FALSE,longo prazo,57356,10064,1522,14.9,18.8,53.9,23,6,4,112,54,10,10,118692,38382,39.5,Moderado,6
+Norte Matogrossense,Norte,acelerado,2038,FALSE,longo prazo,56098,10112,1565,14.9,18.7,53.9,22,6,4,109,53,10,10,116424,37769,40,Moderado,6
+Norte Matogrossense,Norte,acelerado,2039,FALSE,longo prazo,54829,10157,1606,14.9,18.7,53.8,22,6,4,107,53,10,10,114131,37147,40.5,Alto,6
+Norte Matogrossense,Norte,acelerado,2040,FALSE,longo prazo,53546,10193,1649,14.8,18.7,53.8,21,5,3,105,52,10,10,111804,36511,41.1,Alto,6
+Norte Matogrossense,Norte,acelerado,2041,TRUE,longo prazo,52259,10215,1688,14.8,18.7,53.8,20,4,2,103,52,10,10,109450,35862,41.6,Alto,6
+Norte Matogrossense,Norte,conservador,2026,TRUE,curto prazo,68997,8998,1089,14.8,18.9,53.9,25,8,6,132,62,11,11,138895,43529,34.7,Baixo,6
+Norte Matogrossense,Norte,conservador,2027,FALSE,curto prazo,69114,9288,1136,14.9,18.9,53.9,25,8,6,132,62,11,11,139474,43838,35.1,Moderado,6
+Norte Matogrossense,Norte,conservador,2028,TRUE,curto prazo,69200,9572,1186,15,18.9,53.9,25,8,6,130,60,11,11,139987,44123,35.6,Moderado,6
+Norte Matogrossense,Norte,conservador,2029,FALSE,médio prazo,69255,9855,1241,15.1,18.9,53.9,25,8,6,132,62,11,11,140443,44393,36.1,Moderado,6
+Norte Matogrossense,Norte,conservador,2030,FALSE,médio prazo,69277,10134,1300,15.2,18.9,53.9,26,9,6,132,62,11,11,140833,44642,36.5,Moderado,6
+Norte Matogrossense,Norte,conservador,2031,FALSE,médio prazo,69262,10408,1362,15.3,18.9,53.9,26,9,6,132,62,11,11,141147,44866,37,Moderado,6
+Norte Matogrossense,Norte,conservador,2032,FALSE,médio prazo,69209,10680,1431,15.4,19,53.9,26,9,6,133,63,11,11,141391,45069,37.6,Moderado,6
+Norte Matogrossense,Norte,conservador,2033,FALSE,médio prazo,69116,10945,1500,15.4,18.9,53.9,26,9,6,132,62,11,11,141548,45246,38.1,Moderado,6
+Norte Matogrossense,Norte,conservador,2034,FALSE,médio prazo,68984,11204,1574,15.5,19,53.9,25,8,6,132,62,11,11,141628,45399,38.6,Moderado,6
+Norte Matogrossense,Norte,conservador,2035,TRUE,médio prazo,68815,11463,1651,15.6,19,53.9,25,8,6,133,63,11,11,141639,45530,39.2,Moderado,6
+Norte Matogrossense,Norte,conservador,2036,FALSE,longo prazo,68609,11727,1732,15.7,19,53.9,25,8,6,133,63,11,11,141588,45648,39.8,Moderado,6
+Norte Matogrossense,Norte,conservador,2037,FALSE,longo prazo,68368,11996,1815,15.7,19,53.9,25,8,6,133,63,11,11,141479,45751,40.3,Moderado,6
+Norte Matogrossense,Norte,conservador,2038,FALSE,longo prazo,68092,12274,1899,15.8,19,53.9,25,8,6,132,62,11,11,141315,45844,40.9,Moderado,6
+Norte Matogrossense,Norte,conservador,2039,FALSE,longo prazo,67782,12556,1986,15.8,19,53.9,25,8,6,131,61,11,11,141095,45921,41.6,Moderado,6
+Norte Matogrossense,Norte,conservador,2040,FALSE,longo prazo,67441,12837,2077,15.8,19,53.9,25,8,6,132,62,11,11,140815,45984,42.2,Moderado,6
+Norte Matogrossense,Norte,conservador,2041,TRUE,longo prazo,67069,13109,2167,15.8,19,53.9,25,8,6,130,61,11,11,140466,46022,42.8,Moderado,6
+Norte Matogrossense,Norte,provavel,2026,TRUE,curto prazo,68997,8998,1089,14.8,18.9,53.9,25,8,6,132,62,11,11,138895,43529,34.7,Baixo,6
+Norte Matogrossense,Norte,provavel,2027,FALSE,curto prazo,68557,9211,1126,14.9,18.9,53.9,25,8,6,130,60,11,11,138348,43482,35.1,Moderado,6
+Norte Matogrossense,Norte,provavel,2028,TRUE,curto prazo,68069,9416,1167,14.9,18.9,53.9,25,8,6,129,59,11,11,137701,43402,35.5,Moderado,6
+Norte Matogrossense,Norte,provavel,2029,FALSE,médio prazo,67540,9611,1210,15,18.9,53.9,25,8,6,129,59,11,11,136966,43293,35.9,Moderado,6
+Norte Matogrossense,Norte,provavel,2030,FALSE,médio prazo,66973,9797,1256,15.1,18.9,53.9,25,8,6,128,58,11,11,136150,43157,36.4,Moderado,6
+Norte Matogrossense,Norte,provavel,2031,FALSE,médio prazo,66361,9973,1305,15.1,18.9,53.9,25,8,6,126,56,11,11,135237,42988,36.8,Moderado,6
+Norte Matogrossense,Norte,provavel,2032,FALSE,médio prazo,65703,10138,1357,15.1,18.9,53.9,25,8,6,125,56,11,11,134225,42785,37.3,Moderado,6
+Norte Matogrossense,Norte,provavel,2033,FALSE,médio prazo,65003,10294,1411,15.2,18.9,53.9,25,8,6,124,56,11,11,133125,42554,37.8,Moderado,6
+Norte Matogrossense,Norte,provavel,2034,FALSE,médio prazo,64261,10437,1466,15.2,18.9,53.9,24,7,6,124,57,11,11,131933,42291,38.3,Moderado,6
+Norte Matogrossense,Norte,provavel,2035,TRUE,médio prazo,63486,10576,1522,15.2,18.9,53.9,23,6,5,123,57,11,11,130671,42005,38.8,Moderado,6
+Norte Matogrossense,Norte,provavel,2036,FALSE,longo prazo,62675,10711,1581,15.1,18.8,53.9,23,6,5,122,57,10,10,129341,41700,39.2,Moderado,6
+Norte Matogrossense,Norte,provavel,2037,FALSE,longo prazo,61831,10851,1640,15.2,18.6,53.9,23,6,5,120,57,9,9,127954,41378,39.8,Moderado,6
+Norte Matogrossense,Norte,provavel,2038,FALSE,longo prazo,60955,10988,1700,15.2,18.6,53.9,23,6,5,120,58,9,9,126504,41040,40.3,Moderado,6
+Norte Matogrossense,Norte,provavel,2039,FALSE,longo prazo,60056,11125,1761,15.2,18.8,53.9,22,5,4,117,56,10,10,125012,40688,40.9,Moderado,6
+Norte Matogrossense,Norte,provavel,2040,FALSE,longo prazo,59131,11255,1820,15.1,18.8,53.9,22,5,4,116,56,10,10,123465,40319,41.5,Moderado,6
+Norte Matogrossense,Norte,provavel,2041,TRUE,longo prazo,58188,11374,1880,15.2,18.8,53.9,23,6,4,113,55,10,10,121868,39928,42.1,Moderado,6
+Oeste Matogrossense,Oeste,acelerado,2026,TRUE,curto prazo,183726,25375,3070,14,19.7,56.6,67,24,12,346,127,28,17,371617,117112,34.2,Moderado,12
+Oeste Matogrossense,Oeste,acelerado,2027,FALSE,curto prazo,179023,25482,3116,13.7,19.7,56.5,65,22,12,338,123,28,17,363052,114757,34.3,Baixo,12
+Oeste Matogrossense,Oeste,acelerado,2028,TRUE,curto prazo,174176,25526,3164,13.4,19.7,56.5,64,21,11,329,117,27,17,354139,112274,34.4,Baixo,12
+Oeste Matogrossense,Oeste,acelerado,2029,FALSE,médio prazo,169201,25510,3211,13.1,19.6,56.5,62,19,11,323,115,26,16,344915,109675,34.5,Baixo,12
+Oeste Matogrossense,Oeste,acelerado,2030,FALSE,médio prazo,164121,25437,3263,12.8,19.5,56.5,62,19,11,314,110,25,15,335426,106972,34.6,Baixo,12
+Oeste Matogrossense,Oeste,acelerado,2031,FALSE,médio prazo,158933,25307,3315,12.5,19.5,56.5,60,17,11,303,104,25,15,325666,104162,34.8,Baixo,12
+Oeste Matogrossense,Oeste,acelerado,2032,FALSE,médio prazo,153644,25123,3364,12.2,19.4,56.5,57,14,10,294,99,24,15,315651,101256,34.9,Baixo,12
+Oeste Matogrossense,Oeste,acelerado,2033,FALSE,médio prazo,148278,24883,3410,11.8,19.4,56.4,56,13,10,285,95,24,15,305424,98262,35.1,Baixo,12
+Oeste Matogrossense,Oeste,acelerado,2034,FALSE,médio prazo,142852,24590,3453,11.5,19.4,56.4,55,12,10,277,91,24,15,295020,95189,35.3,Baixo,12
+Oeste Matogrossense,Oeste,acelerado,2035,TRUE,médio prazo,137391,24258,3493,11.2,19.4,56.4,53,10,8,265,84,24,15,284499,92068,35.5,Baixo,12
+Oeste Matogrossense,Oeste,acelerado,2036,FALSE,longo prazo,131912,23900,3528,10.8,19.4,56.4,50,7,6,258,81,23,15,273918,88916,35.8,Baixo,12
+Oeste Matogrossense,Oeste,acelerado,2037,FALSE,longo prazo,126428,23517,3556,10.5,19.4,56.4,49,6,5,249,77,23,15,263294,85739,36,Baixo,12
+Oeste Matogrossense,Oeste,acelerado,2038,FALSE,longo prazo,120966,23118,3576,10.2,19.3,56.4,46,3,3,238,71,23,15,252690,82558,36.3,Baixo,12
+Oeste Matogrossense,Oeste,acelerado,2039,FALSE,longo prazo,115543,22694,3591,9.9,19.2,56.3,45,2,2,227,65,21,14,242128,79378,36.6,Baixo,12
+Oeste Matogrossense,Oeste,acelerado,2040,FALSE,longo prazo,110171,22235,3596,9.6,19.2,56.3,42,1,1,217,59,21,14,231618,76196,36.9,Baixo,12
+Oeste Matogrossense,Oeste,acelerado,2041,TRUE,longo prazo,104875,21739,3595,9.3,19.1,56.3,40,0,0,210,57,20,13,221199,73019,37.3,Baixo,12
+Oeste Matogrossense,Oeste,conservador,2026,TRUE,curto prazo,183726,25375,3070,14,19.7,56.6,67,24,12,346,127,28,17,371617,117112,34.2,Moderado,12
+Oeste Matogrossense,Oeste,conservador,2027,FALSE,curto prazo,182801,26021,3184,13.9,19.7,56.6,67,24,12,344,125,28,17,370715,117179,34.5,Baixo,12
+Oeste Matogrossense,Oeste,conservador,2028,TRUE,curto prazo,181777,26640,3301,13.8,19.7,56.6,66,23,12,343,124,28,17,369592,117173,34.8,Baixo,12
+Oeste Matogrossense,Oeste,conservador,2029,FALSE,médio prazo,180654,27238,3428,13.7,19.7,56.5,66,23,12,342,123,28,17,368263,117099,35.1,Baixo,12
+Oeste Matogrossense,Oeste,conservador,2030,FALSE,médio prazo,179437,27816,3568,13.6,19.7,56.5,66,23,12,342,124,28,17,366734,116958,35.5,Baixo,12
+Oeste Matogrossense,Oeste,conservador,2031,FALSE,médio prazo,178119,28366,3716,13.5,19.7,56.5,65,22,12,340,122,28,17,364983,116739,35.8,Baixo,12
+Oeste Matogrossense,Oeste,conservador,2032,FALSE,médio prazo,176684,28896,3868,13.4,19.7,56.5,65,22,12,338,121,28,17,362993,116442,36.1,Baixo,12
+Oeste Matogrossense,Oeste,conservador,2033,FALSE,médio prazo,175136,29397,4031,13.3,19.7,56.5,64,21,12,337,121,28,17,360753,116064,36.5,Baixo,12
+Oeste Matogrossense,Oeste,conservador,2034,FALSE,médio prazo,173488,29872,4196,13.2,19.6,56.5,63,20,11,335,119,27,16,358300,115610,36.9,Baixo,12
+Oeste Matogrossense,Oeste,conservador,2035,TRUE,médio prazo,171739,30332,4367,13,19.6,56.5,63,20,11,332,117,27,16,355636,115094,37.3,Baixo,12
+Oeste Matogrossense,Oeste,conservador,2036,FALSE,longo prazo,169898,30792,4546,12.9,19.6,56.5,63,20,11,329,115,27,16,352806,114528,37.7,Baixo,12
+Oeste Matogrossense,Oeste,conservador,2037,FALSE,longo prazo,167962,31257,4726,12.8,19.6,56.5,63,20,11,326,113,27,16,349807,113914,38.1,Baixo,12
+Oeste Matogrossense,Oeste,conservador,2038,FALSE,longo prazo,165940,31724,4908,12.7,19.6,56.5,61,18,11,323,111,27,16,346652,113260,38.6,Baixo,12
+Oeste Matogrossense,Oeste,conservador,2039,FALSE,longo prazo,163836,32190,5094,12.5,19.6,56.5,61,18,11,320,110,26,16,343340,112563,39,Baixo,12
+Oeste Matogrossense,Oeste,conservador,2040,FALSE,longo prazo,161660,32642,5280,12.3,19.6,56.5,60,17,11,317,108,26,16,339878,111814,39.5,Baixo,12
+Oeste Matogrossense,Oeste,conservador,2041,TRUE,longo prazo,159415,33059,5463,12.2,19.6,56.5,59,16,11,314,106,26,16,336248,111002,40,Baixo,12
+Oeste Matogrossense,Oeste,provavel,2026,TRUE,curto prazo,183726,25375,3070,14,19.7,56.6,67,24,12,346,127,28,17,371617,117112,34.2,Moderado,12
+Oeste Matogrossense,Oeste,provavel,2027,FALSE,curto prazo,180503,25696,3144,13.7,19.7,56.5,66,23,12,341,124,28,17,366056,115708,34.3,Baixo,12
+Oeste Matogrossense,Oeste,provavel,2028,TRUE,curto prazo,177162,25968,3220,13.5,19.7,56.5,65,22,12,335,120,28,17,360216,114203,34.5,Baixo,12
+Oeste Matogrossense,Oeste,provavel,2029,FALSE,médio prazo,173711,26198,3297,13.2,19.7,56.5,63,20,11,331,118,28,17,354121,112603,34.6,Baixo,12
+Oeste Matogrossense,Oeste,provavel,2030,FALSE,médio prazo,170168,26386,3384,13,19.6,56.5,63,20,11,323,113,26,16,347799,110923,34.9,Baixo,12
+Oeste Matogrossense,Oeste,provavel,2031,FALSE,médio prazo,166517,26530,3474,12.8,19.5,56.5,62,19,11,318,110,25,15,341225,109145,35,Baixo,12
+Oeste Matogrossense,Oeste,provavel,2032,FALSE,médio prazo,162762,26632,3566,12.5,19.5,56.5,61,18,11,311,106,25,15,334406,107281,35.2,Baixo,12
+Oeste Matogrossense,Oeste,provavel,2033,FALSE,médio prazo,158915,26689,3659,12.2,19.5,56.5,59,16,11,305,103,25,15,327358,105326,35.5,Baixo,12
+Oeste Matogrossense,Oeste,provavel,2034,FALSE,médio prazo,154990,26702,3749,12,19.4,56.5,59,16,11,298,98,25,15,320114,103298,35.8,Baixo,12
+Oeste Matogrossense,Oeste,provavel,2035,TRUE,médio prazo,150995,26687,3842,11.8,19.4,56.5,58,15,10,291,94,25,15,312706,101207,36,Baixo,12
+Oeste Matogrossense,Oeste,provavel,2036,FALSE,longo prazo,146947,26651,3933,11.5,19.4,56.4,55,12,9,284,91,24,15,305172,99072,36.3,Baixo,12
+Oeste Matogrossense,Oeste,provavel,2037,FALSE,longo prazo,142850,26604,4023,11.2,19.4,56.4,54,11,8,278,88,24,15,297533,96901,36.6,Baixo,12
+Oeste Matogrossense,Oeste,provavel,2038,FALSE,longo prazo,138719,26543,4108,10.9,19.4,56.4,52,9,7,272,85,24,15,289815,94701,37,Baixo,12
+Oeste Matogrossense,Oeste,provavel,2039,FALSE,longo prazo,134565,26462,4187,10.7,19.4,56.4,51,8,6,263,79,24,15,282028,92473,37.3,Baixo,12
+Oeste Matogrossense,Oeste,provavel,2040,FALSE,longo prazo,130392,26352,4262,10.4,19.4,56.4,49,6,4,257,77,24,15,274171,90209,37.7,Baixo,12
+Oeste Matogrossense,Oeste,provavel,2041,TRUE,longo prazo,126225,26204,4331,10.2,19.3,56.4,47,4,3,249,72,22,14,266277,87916,38.1,Baixo,12
+Sudoeste Matogrossense,Oeste,acelerado,2026,TRUE,curto prazo,131184,18002,2178,13.2,20.6,56.6,48,15,9,250,120,21,21,265197,83522,35.1,Alto,10
+Sudoeste Matogrossense,Oeste,acelerado,2027,FALSE,curto prazo,132342,18733,2292,13.1,20.5,56.6,48,15,9,250,120,20,20,268254,84747,35.4,Alto,10
+Sudoeste Matogrossense,Oeste,acelerado,2028,TRUE,curto prazo,133437,19465,2412,13.1,20.6,56.7,50,17,10,253,123,21,21,271195,85938,35.7,Alto,10
+Sudoeste Matogrossense,Oeste,acelerado,2029,FALSE,médio prazo,134464,20196,2542,13,20.6,56.7,50,17,10,254,124,21,21,274009,87094,36,Alto,10
+Sudoeste Matogrossense,Oeste,acelerado,2030,FALSE,médio prazo,135417,20927,2685,12.9,20.6,56.7,50,17,9,258,128,21,21,276686,88211,36.4,Alto,10
+Sudoeste Matogrossense,Oeste,acelerado,2031,FALSE,médio prazo,136284,21655,2837,12.8,20.6,56.7,50,17,9,262,132,20,20,279199,89279,36.7,Moderado,10
+Sudoeste Matogrossense,Oeste,acelerado,2032,FALSE,médio prazo,137054,22382,2997,12.8,20.6,56.7,51,18,9,263,133,20,20,281531,90297,37.1,Alto,10
+Sudoeste Matogrossense,Oeste,acelerado,2033,FALSE,médio prazo,137719,23097,3167,12.6,20.6,56.7,50,17,8,265,135,20,20,283657,91252,37.5,Alto,10
+Sudoeste Matogrossense,Oeste,acelerado,2034,FALSE,médio prazo,138281,23806,3343,12.6,20.8,56.7,51,18,9,267,137,22,22,285583,92147,37.9,Alto,10
+Sudoeste Matogrossense,Oeste,acelerado,2035,TRUE,médio prazo,138741,24514,3530,12.5,20.8,56.7,51,18,9,266,136,22,22,287319,92987,38.3,Alto,10
+Sudoeste Matogrossense,Oeste,acelerado,2036,FALSE,longo prazo,139094,25232,3727,12.4,20.8,56.7,51,18,9,268,138,22,22,288868,93782,38.8,Alto,10
+Sudoeste Matogrossense,Oeste,acelerado,2037,FALSE,longo prazo,139331,25967,3926,12.2,20.9,56.7,50,17,7,270,140,22,22,290225,94527,39.2,Alto,10
+Sudoeste Matogrossense,Oeste,acelerado,2038,FALSE,longo prazo,139458,26714,4134,12.2,20.9,56.7,51,18,7,269,139,22,22,291395,95230,39.7,Alto,10
+Sudoeste Matogrossense,Oeste,acelerado,2039,FALSE,longo prazo,139474,27469,4347,12.1,20.9,56.7,51,18,7,272,142,22,22,292367,95880,40.2,Alto,10
+Sudoeste Matogrossense,Oeste,acelerado,2040,FALSE,longo prazo,139383,28220,4563,11.9,20.9,56.7,50,17,7,275,145,22,22,293139,96471,40.7,Alto,10
+Sudoeste Matogrossense,Oeste,acelerado,2041,TRUE,longo prazo,139179,28949,4785,11.8,20.9,56.7,51,18,7,273,143,22,22,293672,96985,41.2,Alto,10
+Sudoeste Matogrossense,Oeste,conservador,2026,TRUE,curto prazo,131184,18002,2178,13.2,20.6,56.6,48,15,9,250,120,21,21,265197,83522,35.1,Alto,10
+Sudoeste Matogrossense,Oeste,conservador,2027,FALSE,curto prazo,132547,18752,2293,13.2,20.6,56.6,48,15,9,252,122,21,21,268655,84869,35.5,Alto,10
+Sudoeste Matogrossense,Oeste,conservador,2028,TRUE,curto prazo,133878,19509,2419,13.2,20.6,56.6,48,15,9,255,125,21,21,272067,86203,35.9,Alto,10
+Sudoeste Matogrossense,Oeste,conservador,2029,FALSE,médio prazo,135169,20272,2552,13.3,20.6,56.7,50,17,10,258,128,21,21,275406,87525,36.3,Alto,10
+Sudoeste Matogrossense,Oeste,conservador,2030,FALSE,médio prazo,136427,21042,2698,13.3,20.7,56.7,51,18,10,261,131,21,21,278698,88833,36.8,Alto,10
+Sudoeste Matogrossense,Oeste,conservador,2031,FALSE,médio prazo,137638,21821,2857,13.3,20.7,56.7,52,19,10,264,134,21,21,281912,90123,37.2,Alto,10
+Sudoeste Matogrossense,Oeste,conservador,2032,FALSE,médio prazo,138787,22603,3028,13.3,20.7,56.7,52,19,10,267,137,21,21,285015,91388,37.7,Alto,10
+Sudoeste Matogrossense,Oeste,conservador,2033,FALSE,médio prazo,139880,23389,3207,13.3,20.7,56.7,52,19,10,267,137,21,21,288019,92624,38.2,Alto,10
+Sudoeste Matogrossense,Oeste,conservador,2034,FALSE,médio prazo,140917,24178,3396,13.3,20.7,56.7,53,20,10,269,139,21,21,290922,93833,38.7,Alto,10
+Sudoeste Matogrossense,Oeste,conservador,2035,TRUE,médio prazo,141894,24981,3599,13.3,20.7,56.7,52,19,9,272,142,21,21,293735,95024,39.2,Alto,10
+Sudoeste Matogrossense,Oeste,conservador,2036,FALSE,longo prazo,142810,25809,3810,13.3,20.9,56.7,52,19,9,275,145,22,22,296465,96203,39.7,Alto,10
+Sudoeste Matogrossense,Oeste,conservador,2037,FALSE,longo prazo,143666,26667,4031,13.3,20.9,56.7,54,21,10,277,147,22,22,299122,97377,40.3,Alto,10
+Sudoeste Matogrossense,Oeste,conservador,2038,FALSE,longo prazo,144462,27558,4265,13.3,20.9,56.7,53,20,10,280,150,22,22,301707,98550,40.8,Alto,10
+Sudoeste Matogrossense,Oeste,conservador,2039,FALSE,longo prazo,145197,28474,4505,13.2,20.9,56.7,53,20,10,282,152,22,22,304211,99711,41.4,Alto,10
+Sudoeste Matogrossense,Oeste,conservador,2040,FALSE,longo prazo,145873,29406,4757,13.2,21,56.7,53,20,10,284,154,22,22,306628,100854,42,Alto,10
+Sudoeste Matogrossense,Oeste,conservador,2041,TRUE,longo prazo,146494,30339,5015,13.2,21.1,56.8,54,21,10,286,156,23,23,308943,101970,42.6,Alto,10
+Sudoeste Matogrossense,Oeste,provavel,2026,TRUE,curto prazo,131184,18002,2178,13.2,20.6,56.6,48,15,9,250,120,21,21,265197,83522,35.1,Alto,10
+Sudoeste Matogrossense,Oeste,provavel,2027,FALSE,curto prazo,132225,18713,2290,13.2,20.6,56.6,48,15,9,252,122,21,21,268010,84667,35.4,Alto,10
+Sudoeste Matogrossense,Oeste,provavel,2028,TRUE,curto prazo,133219,19426,2407,13.1,20.5,56.6,49,16,10,254,124,20,20,270742,85790,35.7,Alto,10
+Sudoeste Matogrossense,Oeste,provavel,2029,FALSE,médio prazo,134165,20142,2536,13.1,20.6,56.7,50,17,10,255,125,21,21,273388,86891,36.1,Alto,10
+Sudoeste Matogrossense,Oeste,provavel,2030,FALSE,médio prazo,135061,20859,2675,13,20.6,56.7,49,16,9,256,126,21,21,275940,87967,36.5,Alto,10
+Sudoeste Matogrossense,Oeste,provavel,2031,FALSE,médio prazo,135898,21577,2826,12.9,20.6,56.7,50,17,9,260,130,21,21,278387,89012,36.8,Alto,10
+Sudoeste Matogrossense,Oeste,provavel,2032,FALSE,médio prazo,136661,22298,2987,12.8,20.7,56.7,49,16,9,262,132,21,21,280701,90022,37.2,Alto,10
+Sudoeste Matogrossense,Oeste,provavel,2033,FALSE,médio prazo,137352,23010,3153,12.8,20.7,56.7,50,17,9,264,134,21,21,282869,90986,37.6,Alto,10
+Sudoeste Matogrossense,Oeste,provavel,2034,FALSE,médio prazo,137970,23727,3333,12.7,20.7,56.7,50,17,8,266,136,21,21,284909,91917,38,Alto,10
+Sudoeste Matogrossense,Oeste,provavel,2035,TRUE,médio prazo,138513,24445,3521,12.6,20.8,56.7,50,17,8,268,138,22,22,286810,92810,38.5,Alto,10
+Sudoeste Matogrossense,Oeste,provavel,2036,FALSE,longo prazo,138979,25184,3719,12.6,20.8,56.7,51,18,9,269,139,22,22,288597,93681,38.9,Alto,10
+Sudoeste Matogrossense,Oeste,provavel,2037,FALSE,longo prazo,139370,25944,3923,12.5,20.9,56.7,51,18,9,270,140,23,23,290270,94531,39.4,Alto,10
+Sudoeste Matogrossense,Oeste,provavel,2038,FALSE,longo prazo,139683,26727,4136,12.4,21,56.7,50,17,8,272,142,23,23,291828,95357,40,Alto,10
+Sudoeste Matogrossense,Oeste,provavel,2039,FALSE,longo prazo,139919,27527,4356,12.3,21,56.7,51,18,8,272,142,23,23,293263,96161,40.5,Alto,10
+Sudoeste Matogrossense,Oeste,provavel,2040,FALSE,longo prazo,140077,28330,4583,12.2,21,56.7,51,18,8,274,144,23,23,294559,96925,41,Alto,10
+Sudoeste Matogrossense,Oeste,provavel,2041,TRUE,longo prazo,140162,29125,4815,12.1,21,56.7,51,18,8,275,145,23,23,295709,97646,41.5,Alto,10
+Sul Matogrossense,Sul,acelerado,2026,TRUE,curto prazo,624313,78638,9514,14.6,20.6,55.3,216,75,31,1159,406,82,51,1253285,391495,34.4,Crítico,19
+Sul Matogrossense,Sul,acelerado,2027,FALSE,curto prazo,635652,82399,10082,14.6,20.7,55.3,220,79,34,1182,425,83,52,1278962,400587,34.7,Crítico,19
+Sul Matogrossense,Sul,acelerado,2028,TRUE,curto prazo,646957,86224,10686,14.7,20.8,55.3,223,82,35,1203,443,85,53,1304660,409717,35.1,Alto,19
+Sul Matogrossense,Sul,acelerado,2029,FALSE,médio prazo,658235,90119,11344,14.7,21,55.4,228,87,36,1228,465,86,54,1330393,418893,35.5,Crítico,19
+Sul Matogrossense,Sul,acelerado,2030,FALSE,médio prazo,669492,94087,12065,14.8,21.1,55.4,233,92,38,1249,484,88,56,1356178,428120,35.9,Crítico,19
+Sul Matogrossense,Sul,acelerado,2031,FALSE,médio prazo,680676,98126,12852,14.8,21.3,55.4,236,95,39,1273,507,90,58,1381916,437367,36.3,Crítico,19
+Sul Matogrossense,Sul,acelerado,2032,FALSE,médio prazo,691732,102237,13693,14.8,21.4,55.5,241,100,41,1299,532,91,59,1407510,446613,36.7,Crítico,19
+Sul Matogrossense,Sul,acelerado,2033,FALSE,médio prazo,702669,106407,14587,14.8,21.6,55.5,244,103,42,1321,555,93,61,1432955,455841,37.2,Crítico,19
+Sul Matogrossense,Sul,acelerado,2034,FALSE,médio prazo,713491,110644,15540,14.9,21.8,55.5,249,108,44,1342,578,95,63,1458271,465072,37.7,Alto,19
+Sul Matogrossense,Sul,acelerado,2035,TRUE,médio prazo,724201,114994,16559,14.8,21.9,55.6,249,108,42,1368,606,95,63,1483525,474337,38.1,Alto,19
+Sul Matogrossense,Sul,acelerado,2036,FALSE,longo prazo,734803,119515,17643,14.9,22.1,55.6,255,114,44,1391,632,98,66,1508789,483694,38.6,Alto,19
+Sul Matogrossense,Sul,acelerado,2037,FALSE,longo prazo,745287,124238,18786,14.9,22.2,55.6,259,118,44,1413,658,97,66,1534089,493159,39.2,Alto,19
+Sul Matogrossense,Sul,acelerado,2038,FALSE,longo prazo,755661,129174,19990,14.9,22.5,55.6,261,120,44,1435,685,100,69,1559449,502750,39.7,Alto,19
+Sul Matogrossense,Sul,acelerado,2039,FALSE,longo prazo,765933,134310,21250,14.9,22.7,55.7,264,123,44,1460,715,102,71,1584875,512458,40.3,Alto,19
+Sul Matogrossense,Sul,acelerado,2040,FALSE,longo prazo,776101,139593,22577,15,22.8,55.7,268,127,46,1482,743,102,72,1610287,522236,40.9,Alto,19
+Sul Matogrossense,Sul,acelerado,2041,TRUE,longo prazo,786186,144949,23960,15,23,55.8,273,132,47,1506,774,104,74,1635640,532031,41.5,Alto,19
+Sul Matogrossense,Sul,conservador,2026,TRUE,curto prazo,624313,78638,9514,14.6,20.6,55.3,216,75,31,1159,406,82,51,1253285,391495,34.4,Crítico,19
+Sul Matogrossense,Sul,conservador,2027,FALSE,curto prazo,634903,82360,10077,14.7,20.7,55.3,222,81,35,1179,419,84,52,1277529,400164,34.8,Crítico,19
+Sul Matogrossense,Sul,conservador,2028,TRUE,curto prazo,645435,86146,10675,14.8,20.8,55.3,225,84,35,1202,435,84,52,1301746,408862,35.2,Crítico,19
+Sul Matogrossense,Sul,conservador,2029,FALSE,médio prazo,655919,90004,11327,14.9,20.9,55.4,229,88,37,1222,448,85,53,1325966,417592,35.7,Crítico,19
+Sul Matogrossense,Sul,conservador,2030,FALSE,médio prazo,666350,93930,12047,15,20.9,55.4,232,91,37,1246,465,86,53,1350168,426351,36.2,Crítico,19
+Sul Matogrossense,Sul,conservador,2031,FALSE,médio prazo,676674,97930,12825,15.1,21,55.4,237,96,38,1269,481,87,54,1374269,435120,36.6,Alto,19
+Sul Matogrossense,Sul,conservador,2032,FALSE,médio prazo,686829,101999,13658,15.2,21.2,55.5,238,97,39,1288,494,91,57,1398144,443860,37.1,Crítico,19
+Sul Matogrossense,Sul,conservador,2033,FALSE,médio prazo,696813,106126,14549,15.2,21.4,55.5,240,99,40,1311,511,92,58,1421772,452557,37.7,Crítico,19
+Sul Matogrossense,Sul,conservador,2034,FALSE,médio prazo,706632,110317,15493,15.3,21.5,55.5,244,103,42,1332,527,93,59,1445175,461227,38.2,Crítico,19
+Sul Matogrossense,Sul,conservador,2035,TRUE,médio prazo,716287,114615,16505,15.4,21.5,55.5,248,107,42,1351,540,94,59,1468409,469900,38.8,Crítico,19
+Sul Matogrossense,Sul,conservador,2036,FALSE,longo prazo,725763,119077,17577,15.5,21.6,55.6,252,111,44,1374,558,94,59,1491517,478624,39.3,Crítico,19
+Sul Matogrossense,Sul,conservador,2037,FALSE,longo prazo,735051,123730,18712,15.5,21.7,55.6,254,113,45,1395,575,95,60,1514519,487407,39.9,Crítico,19
+Sul Matogrossense,Sul,conservador,2038,FALSE,longo prazo,744154,128596,19900,15.6,21.9,55.6,258,117,45,1415,590,98,62,1537441,496275,40.5,Alto,19
+Sul Matogrossense,Sul,conservador,2039,FALSE,longo prazo,753071,133638,21144,15.7,22,55.7,262,121,48,1436,607,99,63,1560236,505199,41.1,Alto,19
+Sul Matogrossense,Sul,conservador,2040,FALSE,longo prazo,761802,138814,22451,15.7,22.2,55.7,264,123,50,1456,623,100,64,1582861,514138,41.8,Alto,19
+Sul Matogrossense,Sul,conservador,2041,TRUE,longo prazo,770358,144048,23811,15.8,22.2,55.7,268,127,50,1478,641,101,64,1605229,523036,42.4,Alto,19
+Sul Matogrossense,Sul,provavel,2026,TRUE,curto prazo,624313,78638,9514,14.6,20.6,55.3,216,75,31,1159,406,82,51,1253285,391495,34.4,Crítico,19
+Sul Matogrossense,Sul,provavel,2027,FALSE,curto prazo,636030,82476,10089,14.7,20.7,55.3,222,81,34,1183,423,84,52,1279759,400850,34.7,Crítico,19
+Sul Matogrossense,Sul,provavel,2028,TRUE,curto prazo,647715,86382,10704,14.7,20.8,55.3,225,84,36,1207,441,85,53,1306258,410245,35.1,Crítico,19
+Sul Matogrossense,Sul,provavel,2029,FALSE,médio prazo,659372,90370,11376,14.8,20.9,55.4,228,87,37,1228,456,86,54,1332811,419698,35.5,Alto,19
+Sul Matogrossense,Sul,provavel,2030,FALSE,médio prazo,670998,94436,12111,14.8,21,55.4,232,91,37,1253,475,87,54,1359399,429199,36,Crítico,19
+Sul Matogrossense,Sul,provavel,2031,FALSE,médio prazo,682548,98581,12911,14.9,21.2,55.4,239,98,39,1279,496,89,56,1385949,438727,36.4,Crítico,19
+Sul Matogrossense,Sul,provavel,2032,FALSE,médio prazo,693956,102802,13768,14.9,21.3,55.5,241,100,40,1302,515,90,57,1412330,448249,36.8,Crítico,19
+Sul Matogrossense,Sul,provavel,2033,FALSE,médio prazo,705222,107087,14682,15,21.4,55.5,246,105,41,1326,535,91,58,1438527,457749,37.3,Crítico,19
+Sul Matogrossense,Sul,provavel,2034,FALSE,médio prazo,716359,111449,15656,15,21.7,55.5,250,109,42,1349,555,95,61,1464584,467247,37.8,Crítico,19
+Sul Matogrossense,Sul,provavel,2035,TRUE,médio prazo,727362,115928,16693,15.1,21.8,55.6,253,112,43,1374,577,96,62,1490538,476777,38.3,Alto,19
+Sul Matogrossense,Sul,provavel,2036,FALSE,longo prazo,738227,120584,17799,15.1,21.9,55.6,257,116,45,1397,598,97,63,1516458,486383,38.9,Alto,19
+Sul Matogrossense,Sul,provavel,2037,FALSE,longo prazo,748942,125445,18970,15.1,22,55.6,261,120,46,1419,619,98,64,1542358,496087,39.4,Alto,19
+Sul Matogrossense,Sul,provavel,2038,FALSE,longo prazo,759514,130527,20196,15.2,22.2,55.7,263,122,46,1445,644,100,66,1568268,505904,40,Alto,19
+Sul Matogrossense,Sul,provavel,2039,FALSE,longo prazo,769940,135804,21489,15.2,22.4,55.7,264,123,45,1470,668,101,67,1594153,515810,40.6,Alto,19
+Sul Matogrossense,Sul,provavel,2040,FALSE,longo prazo,780231,141234,22843,15.2,22.6,55.7,267,126,46,1492,690,104,70,1619976,525781,41.2,Alto,19
+Sul Matogrossense,Sul,provavel,2041,TRUE,longo prazo,790391,146739,24255,15.2,22.8,55.8,272,131,47,1514,713,105,71,1645653,535743,41.8,Alto,19
+Teles Pires,Norte,acelerado,2026,TRUE,curto prazo,628406,72146,8728,16.5,17.7,51.7,216,77,33,1155,189,80,25,1252740,388103,34,Alto,15
+Teles Pires,Norte,acelerado,2027,FALSE,curto prazo,666648,78750,9635,16.9,17.9,51.8,230,91,37,1230,235,85,26,1331743,413602,34.5,Alto,15
+Teles Pires,Norte,acelerado,2028,TRUE,curto prazo,706713,85827,10639,17.2,18.1,51.9,242,103,43,1303,297,89,26,1414710,440451,35.1,Alto,15
+Teles Pires,Norte,acelerado,2029,FALSE,médio prazo,748619,93401,11756,17.6,18.4,52,257,118,47,1384,378,94,26,1501703,468680,35.7,Alto,15
+Teles Pires,Norte,acelerado,2030,FALSE,médio prazo,792367,101501,13018,18,18.7,52.1,272,133,53,1467,461,99,26,1592761,498311,36.4,Crítico,15
+Teles Pires,Norte,acelerado,2031,FALSE,médio prazo,837875,110133,14424,18.4,19,52.3,287,148,57,1554,548,103,26,1687741,529314,37,Crítico,15
+Teles Pires,Norte,acelerado,2032,FALSE,médio prazo,885029,119321,15979,18.8,19.3,52.4,302,163,62,1644,638,108,26,1786462,561645,37.7,Crítico,15
+Teles Pires,Norte,acelerado,2033,FALSE,médio prazo,933779,129063,17695,19.2,19.7,52.6,319,180,67,1736,730,113,26,1888826,595278,38.4,Crítico,15
+Teles Pires,Norte,acelerado,2034,FALSE,médio prazo,984064,139378,19575,19.6,20.1,52.7,335,196,72,1834,828,121,27,1994747,630192,39.1,Crítico,15
+Teles Pires,Norte,acelerado,2035,TRUE,médio prazo,1035810,150335,21650,20.1,20.6,52.9,353,214,77,1935,929,127,29,2104176,666413,39.9,Crítico,15
+Teles Pires,Norte,acelerado,2036,FALSE,longo prazo,1088912,162024,23917,20.5,21.2,53,370,231,82,2037,1031,134,33,2217024,703962,40.7,Crítico,15
+Teles Pires,Norte,acelerado,2037,FALSE,longo prazo,1143258,174514,26391,21,21.9,53.2,387,248,88,2145,1139,138,37,2333176,742839,41.6,Crítico,15
+Teles Pires,Norte,acelerado,2038,FALSE,longo prazo,1198738,187840,29067,21.4,22.9,53.4,406,267,94,2252,1246,147,46,2452471,783016,42.5,Crítico,15
+Teles Pires,Norte,acelerado,2039,FALSE,longo prazo,1255239,201989,31960,21.9,23.7,53.6,425,286,100,2362,1356,154,53,2574685,824422,43.4,Crítico,15
+Teles Pires,Norte,acelerado,2040,FALSE,longo prazo,1312629,216912,35081,22.3,24.6,53.7,444,305,106,2477,1471,161,60,2699512,866948,44.3,Crítico,15
+Teles Pires,Norte,acelerado,2041,TRUE,longo prazo,1370794,232489,38427,22.8,25.6,53.9,463,325,113,2594,1588,169,68,2826588,910437,45.3,Crítico,15
+Teles Pires,Norte,conservador,2026,TRUE,curto prazo,628406,72146,8728,16.5,17.7,51.7,216,77,33,1155,189,80,25,1252740,388103,34,Alto,15
+Teles Pires,Norte,conservador,2027,FALSE,curto prazo,649961,76841,9402,16.8,17.8,51.7,225,86,37,1198,215,83,25,1298488,403303,34.5,Alto,15
+Teles Pires,Norte,conservador,2028,TRUE,curto prazo,671979,81733,10129,17,18,51.8,232,93,38,1240,242,86,27,1345334,418908,35,Alto,15
+Teles Pires,Norte,conservador,2029,FALSE,médio prazo,694467,86833,10931,17.3,18.1,51.9,239,100,40,1282,276,88,26,1393312,434937,35.6,Alto,15
+Teles Pires,Norte,conservador,2030,FALSE,médio prazo,717426,92152,11820,17.6,18.2,51.9,249,110,43,1329,323,90,26,1442435,451400,36.2,Alto,15
+Teles Pires,Norte,conservador,2031,FALSE,médio prazo,740793,97693,12793,17.9,18.5,52,256,117,46,1375,369,94,27,1492591,468259,36.8,Alto,15
+Teles Pires,Norte,conservador,2032,FALSE,médio prazo,764493,103459,13856,18.1,18.6,52.1,264,125,48,1420,414,96,26,1543643,485482,37.3,Alto,15
+Teles Pires,Norte,conservador,2033,FALSE,médio prazo,788523,109442,15004,18.3,18.8,52.2,271,132,50,1467,461,99,26,1595576,503066,38,Alto,15
+Teles Pires,Norte,conservador,2034,FALSE,médio prazo,812877,115658,16244,18.6,19,52.2,279,140,54,1515,509,102,27,1648402,521012,38.6,Crítico,15
+Teles Pires,Norte,conservador,2035,TRUE,médio prazo,837539,122152,17591,18.9,19.3,52.3,287,148,56,1564,558,106,28,1702143,539355,39.3,Crítico,15
+Teles Pires,Norte,conservador,2036,FALSE,longo prazo,862491,129002,19042,19.1,19.4,52.4,296,157,59,1617,611,107,27,1756868,558156,39.9,Crítico,15
+Teles Pires,Norte,conservador,2037,FALSE,longo prazo,887706,136242,20602,19.4,19.6,52.5,304,165,62,1667,661,111,27,1812568,577421,40.6,Crítico,15
+Teles Pires,Norte,conservador,2038,FALSE,longo prazo,913177,143906,22269,19.6,19.9,52.6,312,173,65,1719,713,114,28,1869267,597178,41.3,Crítico,15
+Teles Pires,Norte,conservador,2039,FALSE,longo prazo,938887,151971,24045,19.9,20.2,52.7,321,182,67,1771,765,118,28,1926913,617402,42.1,Crítico,15
+Teles Pires,Norte,conservador,2040,FALSE,longo prazo,964822,160397,25943,20.1,20.4,52.8,330,191,70,1825,819,121,28,1985423,638053,42.8,Crítico,15
+Teles Pires,Norte,conservador,2041,TRUE,longo prazo,990982,169102,27952,20.4,20.7,52.9,340,201,74,1878,872,124,29,2044703,659055,43.6,Crítico,15
+Teles Pires,Norte,provavel,2026,TRUE,curto prazo,628406,72146,8728,16.5,17.7,51.7,216,77,33,1155,189,80,25,1252740,388103,34,Alto,15
+Teles Pires,Norte,provavel,2027,FALSE,curto prazo,658161,77775,9517,16.8,17.7,51.7,228,89,37,1215,226,83,24,1314824,408359,34.5,Alto,15
+Teles Pires,Norte,provavel,2028,TRUE,curto prazo,688959,83723,10376,17.1,18,51.8,238,99,40,1271,265,87,26,1379234,429430,35,Alto,15
+Teles Pires,Norte,provavel,2029,FALSE,médio prazo,720816,90016,11332,17.4,18.2,51.9,250,111,44,1330,324,90,25,1446036,451345,35.6,Alto,15
+Teles Pires,Norte,provavel,2030,FALSE,médio prazo,753727,96663,12399,17.7,18.4,52,260,121,48,1396,390,95,26,1515230,474108,36.2,Alto,15
+Teles Pires,Norte,provavel,2031,FALSE,médio prazo,787624,103671,13577,18,18.6,52.2,271,132,51,1459,453,98,25,1586702,497694,36.8,Alto,15
+Teles Pires,Norte,provavel,2032,FALSE,médio prazo,822422,111054,14873,18.4,18.9,52.3,283,144,55,1529,523,101,25,1660306,522064,37.4,Crítico,15
+Teles Pires,Norte,provavel,2033,FALSE,médio prazo,858096,118808,16288,18.7,19.2,52.4,296,157,59,1596,590,106,26,1735995,547204,38.1,Crítico,15
+Teles Pires,Norte,provavel,2034,FALSE,médio prazo,894633,126946,17830,19,19.5,52.5,308,169,63,1669,663,110,26,1813760,573121,38.7,Crítico,15
+Teles Pires,Norte,provavel,2035,TRUE,médio prazo,931999,135539,19519,19.3,19.8,52.6,320,181,67,1742,736,115,27,1893631,599854,39.4,Crítico,15
+Teles Pires,Norte,provavel,2036,FALSE,longo prazo,970156,144659,21354,19.6,20.1,52.7,332,193,70,1815,809,120,27,1975619,627449,40.1,Crítico,15
+Teles Pires,Norte,provavel,2037,FALSE,longo prazo,1009041,154366,23343,20,20.5,52.8,345,206,75,1893,887,126,29,2059690,655921,40.9,Crítico,15
+Teles Pires,Norte,provavel,2038,FALSE,longo prazo,1048626,164688,25484,20.3,21,52.9,357,218,78,1971,965,131,31,2145824,685278,41.6,Crítico,15
+Teles Pires,Norte,provavel,2039,FALSE,longo prazo,1088875,175624,27789,20.6,21.6,53.1,371,232,82,2052,1046,135,35,2233955,715501,42.4,Crítico,15
+Teles Pires,Norte,provavel,2040,FALSE,longo prazo,1129734,187127,30265,20.9,22.2,53.2,383,244,85,2133,1127,141,40,2323924,746525,43.3,Crítico,15
+Teles Pires,Norte,provavel,2041,TRUE,longo prazo,1171175,199102,32911,21.3,22.9,53.4,398,259,89,2218,1212,147,46,2415561,778256,44.1,Crítico,15
+Vale do Arinos,Norte,acelerado,2026,TRUE,curto prazo,54721,7135,863,15.2,17.6,50.7,20,7,4,103,34,9,9,110154,34521,32.6,Baixo,4
+Vale do Arinos,Norte,acelerado,2027,FALSE,curto prazo,53895,7242,886,14.9,17.6,50.7,20,7,4,102,33,9,9,108760,34184,32.8,Baixo,4
+Vale do Arinos,Norte,acelerado,2028,TRUE,curto prazo,53002,7333,909,14.7,17.5,50.7,19,6,3,100,31,9,9,107222,33796,33,Baixo,4
+Vale do Arinos,Norte,acelerado,2029,FALSE,médio prazo,52044,7405,933,14.5,17.3,50.7,19,6,3,99,30,8,8,105540,33359,33.2,Baixo,4
+Vale do Arinos,Norte,acelerado,2030,FALSE,médio prazo,51025,7463,958,14.3,17.3,50.7,19,6,3,98,29,8,8,103726,32878,33.4,Baixo,4
+Vale do Arinos,Norte,acelerado,2031,FALSE,médio prazo,49946,7506,983,14,17.2,50.6,18,5,3,95,26,8,8,101784,32353,33.6,Baixo,4
+Vale do Arinos,Norte,acelerado,2032,FALSE,médio prazo,48805,7530,1009,13.7,17.2,50.6,17,4,3,93,24,8,8,99704,31782,33.8,Baixo,4
+Vale do Arinos,Norte,acelerado,2033,FALSE,médio prazo,47606,7539,1034,13.5,17.2,50.6,17,4,3,91,24,8,8,97497,31165,34,Baixo,4
+Vale do Arinos,Norte,acelerado,2034,FALSE,médio prazo,46359,7530,1058,13.2,17,50.6,17,4,3,90,24,7,7,95179,30510,34.3,Baixo,4
+Vale do Arinos,Norte,acelerado,2035,TRUE,médio prazo,45068,7507,1081,12.9,17,50.6,16,3,3,87,23,7,7,92762,29818,34.5,Baixo,4
+Vale do Arinos,Norte,acelerado,2036,FALSE,longo prazo,43734,7475,1103,12.7,17,50.6,16,3,3,85,22,7,7,90254,29098,34.8,Baixo,4
+Vale do Arinos,Norte,acelerado,2037,FALSE,longo prazo,42367,7435,1124,12.3,17,50.6,16,3,3,81,20,7,7,87674,28353,35.1,Baixo,4
+Vale do Arinos,Norte,acelerado,2038,FALSE,longo prazo,40973,7386,1143,12.1,17,50.5,15,2,2,80,20,7,7,85033,27585,35.4,Baixo,4
+Vale do Arinos,Norte,acelerado,2039,FALSE,longo prazo,39556,7328,1160,11.7,17,50.5,15,2,2,78,20,7,7,82341,26800,35.7,Baixo,4
+Vale do Arinos,Norte,acelerado,2040,FALSE,longo prazo,38122,7257,1173,11.4,16.8,50.5,15,2,2,75,19,6,6,79599,25995,36,Baixo,4
+Vale do Arinos,Norte,acelerado,2041,TRUE,longo prazo,36679,7170,1185,11.2,16.8,50.5,15,2,2,73,18,6,6,76820,25170,36.4,Baixo,4
+Vale do Arinos,Norte,conservador,2026,TRUE,curto prazo,54721,7135,863,15.2,17.6,50.7,20,7,4,103,34,9,9,110154,34521,32.6,Baixo,4
+Vale do Arinos,Norte,conservador,2027,FALSE,curto prazo,54854,7371,901,15.2,17.6,50.7,21,8,5,103,34,9,9,110696,34792,33,Baixo,4
+Vale do Arinos,Norte,conservador,2028,TRUE,curto prazo,54952,7602,942,15.2,17.6,50.7,21,8,5,103,34,9,9,111165,35039,33.3,Baixo,4
+Vale do Arinos,Norte,conservador,2029,FALSE,médio prazo,55020,7831,986,15.2,17.6,50.7,21,8,5,104,35,9,9,111577,35268,33.8,Baixo,4
+Vale do Arinos,Norte,conservador,2030,FALSE,médio prazo,55056,8053,1034,15.2,17.6,50.7,20,7,4,104,35,9,9,111922,35477,34.2,Baixo,4
+Vale do Arinos,Norte,conservador,2031,FALSE,médio prazo,55057,8273,1083,15.1,17.6,50.7,20,7,4,104,35,9,9,112199,35664,34.6,Baixo,4
+Vale do Arinos,Norte,conservador,2032,FALSE,médio prazo,55019,8490,1137,15.1,17.6,50.7,20,7,4,104,35,9,9,112399,35828,35,Baixo,4
+Vale do Arinos,Norte,conservador,2033,FALSE,médio prazo,54943,8700,1193,15.1,17.6,50.7,20,7,4,104,35,9,9,112521,35968,35.4,Baixo,4
+Vale do Arinos,Norte,conservador,2034,FALSE,médio prazo,54829,8905,1251,15,17.6,50.7,20,7,4,105,36,9,9,112567,36082,35.9,Baixo,4
+Vale do Arinos,Norte,conservador,2035,TRUE,médio prazo,54678,9109,1312,15,17.6,50.7,20,7,4,106,37,9,9,112542,36178,36.3,Baixo,4
+Vale do Arinos,Norte,conservador,2036,FALSE,longo prazo,54492,9313,1374,14.9,17.6,50.7,20,7,4,105,36,9,9,112454,36253,36.8,Baixo,4
+Vale do Arinos,Norte,conservador,2037,FALSE,longo prazo,54268,9522,1440,14.8,17.6,50.7,19,6,3,104,35,9,9,112300,36315,37.3,Baixo,4
+Vale do Arinos,Norte,conservador,2038,FALSE,longo prazo,54010,9736,1506,14.8,17.6,50.7,19,6,3,104,35,9,9,112091,36363,37.8,Baixo,4
+Vale do Arinos,Norte,conservador,2039,FALSE,longo prazo,53719,9951,1574,14.7,17.6,50.7,19,6,3,104,35,9,9,111821,36394,38.3,Baixo,4
+Vale do Arinos,Norte,conservador,2040,FALSE,longo prazo,53395,10165,1643,14.6,17.7,50.7,19,6,3,104,35,9,9,111488,36408,38.8,Baixo,4
+Vale do Arinos,Norte,conservador,2041,TRUE,longo prazo,53040,10368,1714,14.5,17.7,50.7,19,6,3,104,35,9,9,111085,36396,39.4,Baixo,4
+Vale do Arinos,Norte,provavel,2026,TRUE,curto prazo,54721,7135,863,15.2,17.6,50.7,20,7,4,103,34,9,9,110154,34521,32.6,Baixo,4
+Vale do Arinos,Norte,provavel,2027,FALSE,curto prazo,54432,7313,895,15.1,17.6,50.7,20,7,4,103,34,9,9,109841,34523,32.9,Baixo,4
+Vale do Arinos,Norte,provavel,2028,TRUE,curto prazo,54092,7483,927,14.9,17.6,50.7,19,6,3,102,33,9,9,109426,34491,33.1,Baixo,4
+Vale do Arinos,Norte,provavel,2029,FALSE,médio prazo,53698,7642,962,14.8,17.6,50.7,19,6,3,102,33,9,9,108896,34420,33.4,Baixo,4
+Vale do Arinos,Norte,provavel,2030,FALSE,médio prazo,53256,7790,998,14.7,17.6,50.7,19,6,3,102,33,9,9,108264,34316,33.8,Baixo,4
+Vale do Arinos,Norte,provavel,2031,FALSE,médio prazo,52758,7929,1039,14.6,17.6,50.7,19,6,3,101,32,9,9,107515,34175,34.1,Baixo,4
+Vale do Arinos,Norte,provavel,2032,FALSE,médio prazo,52207,8055,1079,14.4,17.5,50.7,19,6,3,99,30,9,9,106653,33997,34.4,Baixo,4
+Vale do Arinos,Norte,provavel,2033,FALSE,médio prazo,51602,8171,1121,14.3,17.3,50.7,19,6,3,98,29,8,8,105679,33779,34.6,Baixo,4
+Vale do Arinos,Norte,provavel,2034,FALSE,médio prazo,50947,8276,1162,14.2,17.3,50.7,19,6,3,98,29,8,8,104599,33528,35,Baixo,4
+Vale do Arinos,Norte,provavel,2035,TRUE,médio prazo,50246,8370,1205,14,17.3,50.7,19,6,3,97,28,8,8,103419,33244,35.4,Baixo,4
+Vale do Arinos,Norte,provavel,2036,FALSE,longo prazo,49497,8460,1249,13.8,17.3,50.7,18,5,3,96,27,8,8,102146,32931,35.7,Baixo,4
+Vale do Arinos,Norte,provavel,2037,FALSE,longo prazo,48706,8547,1293,13.6,17.3,50.7,18,5,3,95,26,8,8,100792,32594,36.1,Baixo,4
+Vale do Arinos,Norte,provavel,2038,FALSE,longo prazo,47875,8629,1336,13.3,17.2,50.7,17,4,3,92,23,8,8,99357,32230,36.5,Baixo,4
+Vale do Arinos,Norte,provavel,2039,FALSE,longo prazo,47006,8707,1378,13.2,17.3,50.6,17,4,3,91,23,8,8,97846,31845,36.9,Baixo,4
+Vale do Arinos,Norte,provavel,2040,FALSE,longo prazo,46104,8777,1419,13,17.3,50.6,17,4,3,90,23,8,8,96266,31436,37.3,Baixo,4
+Vale do Arinos,Norte,provavel,2041,TRUE,longo prazo,45170,8830,1459,12.8,17.3,50.6,17,4,3,89,23,8,8,94604,30996,37.8,Baixo,4
+Vale do Peixoto,Norte,acelerado,2026,TRUE,curto prazo,103162,13452,1627,15.6,18.2,50.9,38,14,7,193,88,14,14,207668,65082,33.4,Alto,5
+Vale do Peixoto,Norte,acelerado,2027,FALSE,curto prazo,102243,13739,1681,15.3,18.2,51,35,11,5,191,86,14,14,206325,64847,33.7,Alto,5
+Vale do Peixoto,Norte,acelerado,2028,TRUE,curto prazo,101282,14011,1736,15.3,18.2,50.9,36,12,6,190,85,14,14,204888,64578,34,Alto,5
+Vale do Peixoto,Norte,acelerado,2029,FALSE,médio prazo,100286,14271,1796,15.2,18.3,50.9,36,12,6,189,84,15,15,203370,64282,34.3,Alto,5
+Vale do Peixoto,Norte,acelerado,2030,FALSE,médio prazo,99259,14520,1863,15,18.4,50.9,35,11,6,187,83,15,15,201781,63959,34.6,Alto,5
+Vale do Peixoto,Norte,acelerado,2031,FALSE,médio prazo,98192,14755,1933,14.9,18.2,50.9,35,11,6,185,83,14,14,200100,63605,34.9,Alto,5
+Vale do Peixoto,Norte,acelerado,2032,FALSE,médio prazo,97082,14981,2006,14.7,18.2,50.9,35,11,6,185,84,14,14,198330,63219,35.2,Alto,5
+Vale do Peixoto,Norte,acelerado,2033,FALSE,médio prazo,95935,15191,2081,14.6,18.2,50.9,35,11,6,182,83,14,14,196470,62802,35.6,Alto,5
+Vale do Peixoto,Norte,acelerado,2034,FALSE,médio prazo,94758,15390,2163,14.4,18.2,50.9,34,10,6,180,83,14,14,194542,62359,36,Alto,5
+Vale do Peixoto,Norte,acelerado,2035,TRUE,médio prazo,93547,15583,2243,14.3,18,50.9,35,11,7,179,83,13,13,192544,61892,36.3,Alto,5
+Vale do Peixoto,Norte,acelerado,2036,FALSE,longo prazo,92312,15778,2328,14.1,18.2,50.9,34,10,6,176,82,14,14,190502,61417,36.7,Alto,5
+Vale do Peixoto,Norte,acelerado,2037,FALSE,longo prazo,91053,15978,2417,13.9,18.3,50.9,33,9,5,176,84,14,14,188423,60931,37.2,Alto,5
+Vale do Peixoto,Norte,acelerado,2038,FALSE,longo prazo,89774,16183,2506,13.8,18.2,50.9,34,10,5,172,82,14,14,186314,60440,37.6,Alto,5
+Vale do Peixoto,Norte,acelerado,2039,FALSE,longo prazo,88476,16389,2592,13.6,18.2,50.9,33,10,5,171,82,14,14,184169,59941,38.1,Alto,5
+Vale do Peixoto,Norte,acelerado,2040,FALSE,longo prazo,87164,16592,2683,13.4,18.1,50.9,31,9,4,170,83,13,13,181996,59432,38.5,Alto,5
+Vale do Peixoto,Norte,acelerado,2041,TRUE,longo prazo,85842,16779,2774,13.3,18.1,50.9,32,10,4,166,81,13,13,179784,58903,39,Alto,5
+Vale do Peixoto,Norte,conservador,2026,TRUE,curto prazo,103162,13452,1627,15.6,18.2,50.9,38,14,7,193,88,14,14,207668,65082,33.4,Alto,5
+Vale do Peixoto,Norte,conservador,2027,FALSE,curto prazo,103285,13879,1698,15.6,18.2,50.9,37,13,6,194,89,14,14,208429,65508,33.8,Alto,5
+Vale do Peixoto,Norte,conservador,2028,TRUE,curto prazo,103372,14301,1772,15.5,18.2,51,37,13,7,195,90,14,14,209118,65911,34.2,Alto,5
+Vale do Peixoto,Norte,conservador,2029,FALSE,médio prazo,103424,14717,1852,15.5,18.2,51,36,12,6,194,89,14,14,209733,66292,34.6,Alto,5
+Vale do Peixoto,Norte,conservador,2030,FALSE,médio prazo,103445,15131,1941,15.5,18.2,51,36,12,6,195,90,14,14,210290,66654,35,Alto,5
+Vale do Peixoto,Norte,conservador,2031,FALSE,médio prazo,103425,15542,2035,15.5,18.4,51,36,12,6,195,90,15,15,210767,66995,35.4,Alto,5
+Vale do Peixoto,Norte,conservador,2032,FALSE,médio prazo,103358,15949,2136,15.5,18.5,51,36,12,6,196,91,15,15,211151,67304,35.9,Alto,5
+Vale do Peixoto,Norte,conservador,2033,FALSE,médio prazo,103243,16348,2241,15.5,18.5,51,37,13,6,196,91,15,15,211437,67585,36.4,Alto,5
+Vale do Peixoto,Norte,conservador,2034,FALSE,médio prazo,103086,16744,2352,15.4,18.5,51,36,12,6,196,91,15,15,211642,67840,36.8,Alto,5
+Vale do Peixoto,Norte,conservador,2035,TRUE,médio prazo,102888,17140,2468,15.4,18.5,51,36,12,6,197,92,15,15,211771,68074,37.3,Alto,5
+Vale do Peixoto,Norte,conservador,2036,FALSE,longo prazo,102650,17545,2591,15.3,18.5,51,36,12,6,196,91,15,15,211836,68295,37.8,Alto,5
+Vale do Peixoto,Norte,conservador,2037,FALSE,longo prazo,102369,17963,2716,15.3,18.3,51,37,13,6,196,91,14,14,211839,68502,38.3,Alto,5
+Vale do Peixoto,Norte,conservador,2038,FALSE,longo prazo,102050,18395,2848,15.3,18.4,51,37,13,6,196,91,14,14,211789,68703,38.9,Alto,5
+Vale do Peixoto,Norte,conservador,2039,FALSE,longo prazo,101696,18838,2982,15.2,18.4,51,37,13,6,196,91,14,14,211689,68896,39.4,Alto,5
+Vale do Peixoto,Norte,conservador,2040,FALSE,longo prazo,101304,19283,3119,15.1,18.4,51,35,11,6,195,90,14,14,211519,69070,40,Alto,5
+Vale do Peixoto,Norte,conservador,2041,TRUE,longo prazo,100881,19719,3260,15,18.4,51,35,11,6,195,90,14,14,211281,69222,40.6,Alto,5
+Vale do Peixoto,Norte,provavel,2026,TRUE,curto prazo,103162,13452,1627,15.6,18.2,50.9,38,14,7,193,88,14,14,207668,65082,33.4,Alto,5
+Vale do Peixoto,Norte,provavel,2027,FALSE,curto prazo,102413,13762,1684,15.4,18.2,50.9,35,11,5,191,86,14,14,206668,64954,33.7,Alto,5
+Vale do Peixoto,Norte,provavel,2028,TRUE,curto prazo,101634,14060,1742,15.3,18.2,50.9,36,12,6,190,85,14,14,205600,64804,34,Alto,5
+Vale do Peixoto,Norte,provavel,2029,FALSE,médio prazo,100828,14349,1806,15.2,18.2,50.9,36,12,6,190,85,14,14,204470,64630,34.3,Alto,5
+Vale do Peixoto,Norte,provavel,2030,FALSE,médio prazo,100001,14629,1875,15,18.4,51,35,11,6,189,84,15,15,203291,64438,34.7,Alto,5
+Vale do Peixoto,Norte,provavel,2031,FALSE,médio prazo,99146,14899,1952,15,18.2,50.9,36,12,6,187,82,14,14,202046,64223,35,Alto,5
+Vale do Peixoto,Norte,provavel,2032,FALSE,médio prazo,98256,15162,2030,14.8,18.2,50.9,35,11,6,186,82,14,14,200729,63983,35.3,Alto,5
+Vale do Peixoto,Norte,provavel,2033,FALSE,médio prazo,97336,15413,2114,14.6,18.2,50.9,34,10,6,185,82,14,14,199340,63718,35.7,Alto,5
+Vale do Peixoto,Norte,provavel,2034,FALSE,médio prazo,96391,15656,2199,14.5,18.2,50.9,34,10,6,184,82,14,14,197896,63433,36.1,Alto,5
+Vale do Peixoto,Norte,provavel,2035,TRUE,médio prazo,95422,15895,2289,14.4,18.2,50.9,35,11,6,182,81,14,14,196401,63133,36.5,Alto,5
+Vale do Peixoto,Norte,provavel,2036,FALSE,longo prazo,94429,16140,2382,14.3,18.2,50.9,34,10,5,181,81,14,14,194871,62824,36.9,Alto,5
+Vale do Peixoto,Norte,provavel,2037,FALSE,longo prazo,93417,16392,2480,14.1,18.2,50.9,33,9,5,180,81,14,14,193313,62512,37.4,Alto,5
+Vale do Peixoto,Norte,provavel,2038,FALSE,longo prazo,92386,16653,2577,14,18.2,50.9,34,10,6,179,82,14,14,191734,62198,37.9,Alto,5
+Vale do Peixoto,Norte,provavel,2039,FALSE,longo prazo,91340,16920,2677,13.9,18.2,50.9,34,10,6,176,80,14,14,190131,61881,38.4,Alto,5
+Vale do Peixoto,Norte,provavel,2040,FALSE,longo prazo,90280,17184,2779,13.8,18.3,50.9,33,10,6,175,80,14,14,188500,61554,38.9,Alto,5
+Vale do Peixoto,Norte,provavel,2041,TRUE,longo prazo,89209,17438,2883,13.6,18.1,50.9,32,9,5,173,80,13,13,186837,61214,39.3,Alto,5
